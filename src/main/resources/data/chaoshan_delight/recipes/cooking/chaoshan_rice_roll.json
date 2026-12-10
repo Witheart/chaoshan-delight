@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "chaoshan_delight:rice_roll_fillings"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:chaoshan_rice_roll",
+    "count": 1
+  }
+}

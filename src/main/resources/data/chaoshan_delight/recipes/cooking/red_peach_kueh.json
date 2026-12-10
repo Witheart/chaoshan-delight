@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "tag": "chaoshan_delight:peach_kueh_fillings"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:red_peach_kueh",
+    "count": 2
+  }
+}

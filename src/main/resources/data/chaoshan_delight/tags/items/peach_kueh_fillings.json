@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "vintagedelight:peanut",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:roasted_peanut",
+      "required": false
+    },
+    "minecraft:porkchop",
+    "farmersdelight:minced_beef",
+    "minecraft:dried_kelp"
+  ]
+}

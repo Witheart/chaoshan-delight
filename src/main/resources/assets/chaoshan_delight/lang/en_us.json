@@ -6,7 +6,15 @@
   "item.chaoshan_delight.shacha_sauce": "Shacha Sauce",
   "item.chaoshan_delight.kway_teow": "Raw Kway Teow",
   "item.chaoshan_delight.beef_meatball_kway_teow_soup": "Shacha Beef Meatball Kway Teow Soup",
+  "item.chaoshan_delight.chaoshan_rice_roll": "Chaoshan Steamed Rice Roll",
+  "item.chaoshan_delight.oyster_omelette": "Chaoshan Oyster Omelette",
+  "item.chaoshan_delight.red_peach_kueh": "Red Peach Kueh",
+  "item.chaoshan_delight.chaoshan_raw_marinated_seafood": "Chaoshan Raw Marinated Seafood",
   "tooltip.chaoshan_delight.beef_meatball": "Bouncy and juicy; grants a brief Nourishment effect.",
   "tooltip.chaoshan_delight.shacha_sauce": "Savory Chaoshan condiment for hotpots and noodle soups.",
-  "tooltip.chaoshan_delight.beef_meatball_kway_teow_soup": "A steaming Chaoshan classic; grants Nourishment and Comfort."
+  "tooltip.chaoshan_delight.beef_meatball_kway_teow_soup": "A steaming Chaoshan classic; grants Nourishment and Comfort.",
+  "tooltip.chaoshan_delight.chaoshan_rice_roll": "Silky steamed rice sheets filled with savory meat and soy glaze; grants Nourishment.",
+  "tooltip.chaoshan_delight.oyster_omelette": "Crispy-edged golden oyster pancake; grants Nourishment and Comfort.",
+  "tooltip.chaoshan_delight.red_peach_kueh": "Festive pink peach-shaped rice cake; grants Regeneration and Comfort.",
+  "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood": "The legendary 'Chaoshan Poison'! Grants Strength, Speed, and Nourishment (15% chance of mild Nausea)."
 }

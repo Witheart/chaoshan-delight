@@ -83,6 +83,68 @@ public final class ModItems {
             )
     );
 
+    public static final RegistryObject<Item> CHAOSHAN_RICE_ROLL = ITEMS.register(
+            "chaoshan_rice_roll",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder().nutrition(10).saturationMod(0.85F).build()),
+                    Items.BOWL,
+                    2400,
+                    0,
+                    "tooltip.chaoshan_delight.chaoshan_rice_roll"
+            )
+    );
+
+    public static final RegistryObject<Item> OYSTER_OMELETTE = ITEMS.register(
+            "oyster_omelette",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .food(new FoodProperties.Builder().nutrition(11).saturationMod(0.85F).build()),
+                    null,
+                    2400,
+                    1800,
+                    "tooltip.chaoshan_delight.oyster_omelette"
+            )
+    );
+
+    public static final RegistryObject<Item> RED_PEACH_KUEH = ITEMS.register(
+            "red_peach_kueh",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .food(new FoodProperties.Builder()
+                                    .nutrition(8)
+                                    .saturationMod(0.8F)
+                                    .effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 200, 0), 1.0F)
+                                    .build()),
+                    null,
+                    0,
+                    2400,
+                    "tooltip.chaoshan_delight.red_peach_kueh"
+            )
+    );
+
+    public static final RegistryObject<Item> CHAOSHAN_RAW_MARINATED_SEAFOOD = ITEMS.register(
+            "chaoshan_raw_marinated_seafood",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder()
+                                    .nutrition(14)
+                                    .saturationMod(1.0F)
+                                    .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_BOOST, 3600, 0), 1.0F)
+                                    .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 3600, 0), 1.0F)
+                                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 240, 0), 0.15F)
+                                    .build()),
+                    Items.BOWL,
+                    3600,
+                    0,
+                    "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood"
+            )
+    );
+
     private ModItems() {
     }
 

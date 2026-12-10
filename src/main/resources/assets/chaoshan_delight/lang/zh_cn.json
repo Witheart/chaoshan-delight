@@ -6,7 +6,15 @@
   "item.chaoshan_delight.shacha_sauce": "沙茶酱",
   "item.chaoshan_delight.kway_teow": "生粿条",
   "item.chaoshan_delight.beef_meatball_kway_teow_soup": "沙茶牛肉丸粿条汤",
+  "item.chaoshan_delight.chaoshan_rice_roll": "潮汕肠粉",
+  "item.chaoshan_delight.oyster_omelette": "潮汕蚝烙",
+  "item.chaoshan_delight.red_peach_kueh": "红桃粿",
+  "item.chaoshan_delight.chaoshan_raw_marinated_seafood": "潮汕生腌",
   "tooltip.chaoshan_delight.beef_meatball": "Q弹爆汁，提供短暂滋养效果。",
   "tooltip.chaoshan_delight.shacha_sauce": "潮汕火锅与粿条汤的灵魂酱料。",
-  "tooltip.chaoshan_delight.beef_meatball_kway_teow_soup": "热气腾腾的潮汕经典，提供滋养与舒适效果。"
+  "tooltip.chaoshan_delight.beef_meatball_kway_teow_soup": "热气腾腾的潮汕经典，提供滋养与舒适效果。",
+  "tooltip.chaoshan_delight.chaoshan_rice_roll": "滑嫩米皮裹鲜肉淋酱汁，提供滋养效果。",
+  "tooltip.chaoshan_delight.oyster_omelette": "外酥里嫩的鲜香蚝烙，提供滋养与舒适效果。",
+  "tooltip.chaoshan_delight.red_peach_kueh": "喜庆软糯的红桃粿，提供短暂生命恢复与舒适效果。",
+  "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood": "传说中的“潮汕毒药”！附带力量、速度与滋养（15%概率轻微反胃）。"
 }
