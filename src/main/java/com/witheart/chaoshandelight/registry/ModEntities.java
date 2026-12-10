@@ -19,7 +19,7 @@ public final class ModEntities {
     public static final RegistryObject<EntityType<LionHeadGooseEntity>> LION_HEAD_GOOSE = ENTITY_TYPES.register(
             "lion_head_goose",
             () -> EntityType.Builder.of(LionHeadGooseEntity::new, MobCategory.CREATURE)
-                    .sized(0.8F, 1.0F)
+                    .sized(0.85F, 1.35F)
                     .build(new ResourceLocation(ChaoshanDelight.MOD_ID, "lion_head_goose").toString())
     );
 

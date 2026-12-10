@@ -16,7 +16,8 @@ import net.minecraft.util.Mth;
 import java.util.List;
 
 /**
- * Model for Chenghai Lion-Head Goose (狮头鹅) featuring an oversized head, forehead knob, and chin dewlap.
+ * Refined Chenghai Lion-Head Goose (狮头鹅) model (~1.45 blocks tall) with long S-curved neck,
+ * sculpted chest, layered wings, big head, double-tier forehead knob, cheek pouches, and hanging dewlap.
  */
 public class LionHeadGooseModel extends AgeableListModel<LionHeadGooseEntity> {
     public static final ModelLayerLocation LAYER_LOCATION = new ModelLayerLocation(
@@ -25,6 +26,8 @@ public class LionHeadGooseModel extends AgeableListModel<LionHeadGooseEntity> {
     );
 
     private final ModelPart head;
+    private final ModelPart neckLower;
+    private final ModelPart headPivot;
     private final ModelPart body;
     private final ModelPart leftWing;
     private final ModelPart rightWing;
@@ -32,8 +35,11 @@ public class LionHeadGooseModel extends AgeableListModel<LionHeadGooseEntity> {
     private final ModelPart rightLeg;
 
     public LionHeadGooseModel(ModelPart root) {
-        super(true, 10.0F, 2.0F);
+        super(true, 10.5F, 2.0F);
         this.head = root.getChild("head");
+        this.neckLower = this.head.getChild("neck_lower");
+        ModelPart neckUpper = this.neckLower.getChild("neck_upper");
+        this.headPivot = neckUpper.getChild("head_pivot");
         this.body = root.getChild("body");
         this.leftWing = root.getChild("left_wing");
         this.rightWing = root.getChild("right_wing");
@@ -45,82 +51,151 @@ public class LionHeadGooseModel extends AgeableListModel<LionHeadGooseEntity> {
         MeshDefinition mesh = new MeshDefinition();
         PartDefinition root = mesh.getRoot();
 
-        PartDefinition head = root.addOrReplaceChild(
-                "head",
-                CubeListBuilder.create(),
-                PartPose.offset(0.0F, 12.0F, -5.0F)
-        );
-        head.addOrReplaceChild(
-                "neck",
-                CubeListBuilder.create().texOffs(26, 21).addBox(-1.5F, -6.0F, -1.5F, 3.0F, 7.0F, 3.0F),
-                PartPose.ZERO
-        );
-        head.addOrReplaceChild(
-                "head_main",
-                CubeListBuilder.create().texOffs(0, 21).addBox(-3.0F, -11.0F, -4.0F, 6.0F, 6.0F, 7.0F),
-                PartPose.ZERO
-        );
-        head.addOrReplaceChild(
-                "lion_knob",
-                CubeListBuilder.create().texOffs(38, 21).addBox(-2.0F, -13.0F, -5.0F, 4.0F, 3.0F, 4.0F),
-                PartPose.ZERO
-        );
-        head.addOrReplaceChild(
-                "beak",
-                CubeListBuilder.create().texOffs(38, 28).addBox(-2.0F, -8.5F, -7.5F, 4.0F, 2.0F, 4.0F),
-                PartPose.ZERO
-        );
-        head.addOrReplaceChild(
-                "dewlap",
-                CubeListBuilder.create().texOffs(26, 31).addBox(-1.5F, -6.0F, -4.5F, 3.0F, 3.0F, 3.0F),
-                PartPose.ZERO
-        );
-
+        // Body (y=11.5..18.5) with proud rounded chest, rump, and two-segment upturned tail
         PartDefinition body = root.addOrReplaceChild(
                 "body",
-                CubeListBuilder.create().texOffs(0, 0).addBox(-4.5F, -4.0F, -6.5F, 9.0F, 8.0F, 13.0F),
-                PartPose.offset(0.0F, 14.0F, 0.0F)
+                CubeListBuilder.create().texOffs(0, 0).addBox(-4.5F, -3.5F, -6.5F, 9.0F, 7.0F, 13.0F),
+                PartPose.offset(0.0F, 15.0F, 0.0F)
         );
         body.addOrReplaceChild(
-                "tail",
-                CubeListBuilder.create().texOffs(44, 0).addBox(-2.5F, -1.5F, 0.0F, 5.0F, 3.0F, 4.0F),
-                PartPose.offsetAndRotation(0.0F, -2.0F, 6.0F, 0.35F, 0.0F, 0.0F)
+                "chest",
+                CubeListBuilder.create().texOffs(44, 0).addBox(-3.5F, -3.0F, -9.0F, 7.0F, 6.0F, 3.0F),
+                PartPose.ZERO
+        );
+        body.addOrReplaceChild(
+                "rump",
+                CubeListBuilder.create().texOffs(44, 9).addBox(-3.5F, -3.0F, 6.0F, 7.0F, 5.0F, 3.0F),
+                PartPose.ZERO
+        );
+        PartDefinition tailBase = body.addOrReplaceChild(
+                "tail_base",
+                CubeListBuilder.create().texOffs(64, 0).addBox(-2.5F, -1.0F, 0.0F, 5.0F, 2.0F, 4.0F),
+                PartPose.offsetAndRotation(0.0F, -2.0F, 8.5F, 0.35F, 0.0F, 0.0F)
+        );
+        tailBase.addOrReplaceChild(
+                "tail_tip",
+                CubeListBuilder.create().texOffs(64, 6).addBox(-1.5F, -0.5F, 0.0F, 3.0F, 1.0F, 3.0F),
+                PartPose.offsetAndRotation(0.0F, -0.5F, 3.5F, 0.20F, 0.0F, 0.0F)
         );
 
-        root.addOrReplaceChild(
+        // Long S-curved neck (2 segments, ~9 units tall) + sculpted Lion-Head Goose head
+        PartDefinition headRoot = root.addOrReplaceChild(
+                "head",
+                CubeListBuilder.create(),
+                PartPose.offset(0.0F, 13.0F, -7.0F)
+        );
+        PartDefinition neckLower = headRoot.addOrReplaceChild(
+                "neck_lower",
+                CubeListBuilder.create().texOffs(0, 20).addBox(-1.5F, -5.0F, -1.5F, 3.0F, 5.5F, 3.0F),
+                PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, 0.22F, 0.0F, 0.0F)
+        );
+        PartDefinition neckUpper = neckLower.addOrReplaceChild(
+                "neck_upper",
+                CubeListBuilder.create().texOffs(12, 20).addBox(-1.5F, -5.0F, -1.5F, 3.0F, 5.5F, 3.0F),
+                PartPose.offsetAndRotation(0.0F, -4.6F, 0.0F, -0.25F, 0.0F, 0.0F)
+        );
+        PartDefinition headPivot = neckUpper.addOrReplaceChild(
+                "head_pivot",
+                CubeListBuilder.create().texOffs(24, 20).addBox(-2.5F, -4.2F, -4.0F, 5.0F, 5.0F, 6.0F),
+                PartPose.offsetAndRotation(0.0F, -4.8F, 0.0F, 0.03F, 0.0F, 0.0F)
+        );
+        headPivot.addOrReplaceChild(
+                "cheek_left",
+                CubeListBuilder.create().texOffs(46, 20).addBox(2.2F, -2.5F, -3.2F, 1.0F, 3.0F, 3.0F),
+                PartPose.ZERO
+        );
+        headPivot.addOrReplaceChild(
+                "cheek_right",
+                CubeListBuilder.create().texOffs(46, 20).mirror().addBox(-3.2F, -2.5F, -3.2F, 1.0F, 3.0F, 3.0F),
+                PartPose.ZERO
+        );
+        headPivot.addOrReplaceChild(
+                "lion_knob_base",
+                CubeListBuilder.create().texOffs(54, 20).addBox(-2.0F, -5.8F, -5.2F, 4.0F, 3.0F, 3.0F),
+                PartPose.ZERO
+        );
+        headPivot.addOrReplaceChild(
+                "lion_knob_crest",
+                CubeListBuilder.create().texOffs(68, 20).addBox(-1.5F, -7.0F, -4.7F, 3.0F, 2.0F, 2.0F),
+                PartPose.ZERO
+        );
+        headPivot.addOrReplaceChild(
+                "beak_upper",
+                CubeListBuilder.create().texOffs(54, 26).addBox(-1.5F, -2.8F, -7.5F, 3.0F, 2.0F, 4.0F),
+                PartPose.ZERO
+        );
+        headPivot.addOrReplaceChild(
+                "beak_lower",
+                CubeListBuilder.create().texOffs(68, 26).addBox(-1.0F, -1.0F, -7.0F, 2.0F, 1.0F, 3.0F),
+                PartPose.ZERO
+        );
+        headPivot.addOrReplaceChild(
+                "dewlap_upper",
+                CubeListBuilder.create().texOffs(0, 32).addBox(-1.5F, -0.4F, -4.5F, 3.0F, 3.0F, 3.0F),
+                PartPose.ZERO
+        );
+        headPivot.addOrReplaceChild(
+                "dewlap_lower",
+                CubeListBuilder.create().texOffs(12, 32).addBox(-1.0F, 2.0F, -3.5F, 2.0F, 2.5F, 2.0F),
+                PartPose.ZERO
+        );
+
+        // Layered folded wings with primary tips
+        PartDefinition leftWing = root.addOrReplaceChild(
                 "left_wing",
-                CubeListBuilder.create().texOffs(0, 34).addBox(0.0F, 0.0F, 0.0F, 2.0F, 6.0F, 10.0F),
-                PartPose.offset(4.5F, 11.5F, -4.0F)
+                CubeListBuilder.create().texOffs(82, 0).addBox(0.0F, 0.0F, 0.0F, 2.0F, 6.0F, 10.0F),
+                PartPose.offset(4.5F, 12.2F, -4.5F)
         );
-        root.addOrReplaceChild(
+        leftWing.addOrReplaceChild(
+                "left_wing_tip",
+                CubeListBuilder.create().texOffs(82, 16).addBox(0.3F, 1.5F, 9.2F, 1.0F, 4.0F, 4.0F),
+                PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, -0.10F, 0.0F, 0.0F)
+        );
+        PartDefinition rightWing = root.addOrReplaceChild(
                 "right_wing",
-                CubeListBuilder.create().texOffs(0, 34).mirror().addBox(-2.0F, 0.0F, 0.0F, 2.0F, 6.0F, 10.0F),
-                PartPose.offset(-4.5F, 11.5F, -4.0F)
+                CubeListBuilder.create().texOffs(82, 0).mirror().addBox(-2.0F, 0.0F, 0.0F, 2.0F, 6.0F, 10.0F),
+                PartPose.offset(-4.5F, 12.2F, -4.5F)
+        );
+        rightWing.addOrReplaceChild(
+                "right_wing_tip",
+                CubeListBuilder.create().texOffs(82, 16).mirror().addBox(-1.3F, 1.5F, 9.2F, 1.0F, 4.0F, 4.0F),
+                PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, -0.10F, 0.0F, 0.0F)
         );
 
+        // Feathered thighs, orange shanks, and webbed feet touching ground at y=24
         PartDefinition leftLeg = root.addOrReplaceChild(
                 "left_leg",
-                CubeListBuilder.create().texOffs(24, 38).addBox(-1.0F, 0.0F, -1.0F, 2.0F, 5.0F, 2.0F),
-                PartPose.offset(2.0F, 18.0F, 0.5F)
+                CubeListBuilder.create().texOffs(24, 34).addBox(-1.5F, -0.5F, -1.5F, 3.0F, 2.5F, 3.0F),
+                PartPose.offset(2.2F, 18.0F, 0.5F)
+        );
+        leftLeg.addOrReplaceChild(
+                "left_shank",
+                CubeListBuilder.create().texOffs(36, 34).addBox(-1.0F, 1.5F, -1.0F, 2.0F, 3.5F, 2.0F),
+                PartPose.ZERO
         );
         leftLeg.addOrReplaceChild(
                 "left_foot",
-                CubeListBuilder.create().texOffs(32, 38).addBox(-1.5F, 5.0F, -3.0F, 3.0F, 1.0F, 4.0F),
+                CubeListBuilder.create().texOffs(44, 34).addBox(-2.0F, 5.0F, -3.5F, 4.0F, 1.0F, 5.0F),
                 PartPose.ZERO
         );
 
         PartDefinition rightLeg = root.addOrReplaceChild(
                 "right_leg",
-                CubeListBuilder.create().texOffs(24, 38).addBox(-1.0F, 0.0F, -1.0F, 2.0F, 5.0F, 2.0F),
-                PartPose.offset(-2.0F, 18.0F, 0.5F)
+                CubeListBuilder.create().texOffs(24, 34).addBox(-1.5F, -0.5F, -1.5F, 3.0F, 2.5F, 3.0F),
+                PartPose.offset(-2.2F, 18.0F, 0.5F)
+        );
+        rightLeg.addOrReplaceChild(
+                "right_shank",
+                CubeListBuilder.create().texOffs(36, 34).addBox(-1.0F, 1.5F, -1.0F, 2.0F, 3.5F, 2.0F),
+                PartPose.ZERO
         );
         rightLeg.addOrReplaceChild(
                 "right_foot",
-                CubeListBuilder.create().texOffs(32, 38).addBox(-1.5F, 5.0F, -3.0F, 3.0F, 1.0F, 4.0F),
+                CubeListBuilder.create().texOffs(44, 34).addBox(-2.0F, 5.0F, -3.5F, 4.0F, 1.0F, 5.0F),
                 PartPose.ZERO
         );
 
-        return LayerDefinition.create(mesh, 64, 64);
+        return LayerDefinition.create(mesh, 128, 64);
     }
 
     @Override
@@ -142,10 +217,11 @@ public class LionHeadGooseModel extends AgeableListModel<LionHeadGooseEntity> {
             float netHeadYaw,
             float headPitch
     ) {
-        this.head.xRot = headPitch * ((float) Math.PI / 180.0F);
-        this.head.yRot = netHeadYaw * ((float) Math.PI / 180.0F);
-        this.leftLeg.xRot = Mth.cos(limbSwing * 0.6662F) * 1.2F * limbSwingAmount;
-        this.rightLeg.xRot = Mth.cos(limbSwing * 0.6662F + (float) Math.PI) * 1.2F * limbSwingAmount;
+        this.neckLower.xRot = 0.22F + Mth.sin(ageInTicks * 0.08F) * 0.04F;
+        this.headPivot.xRot = 0.03F + headPitch * ((float) Math.PI / 180.0F);
+        this.headPivot.yRot = netHeadYaw * ((float) Math.PI / 180.0F);
+        this.leftLeg.xRot = Mth.cos(limbSwing * 0.6662F) * 1.15F * limbSwingAmount;
+        this.rightLeg.xRot = Mth.cos(limbSwing * 0.6662F + (float) Math.PI) * 1.15F * limbSwingAmount;
         float wingFlap = entity.onGround() ? 0.0F : (Mth.sin(ageInTicks * 0.6F) * 0.5F + 0.5F);
         this.leftWing.zRot = -wingFlap;
         this.rightWing.zRot = wingFlap;
