@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "chaoshan_delight:chaoshan_beef_hotpot",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "chaoshan_delight:chaoshan_beef_hotpot",
+                  "properties": {
+                    "servings": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:copper_ingot"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

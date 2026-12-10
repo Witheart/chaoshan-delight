@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "tag": "forge:raw_pork"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "chaoshan_delight:fish_sauce"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:xiao_mi",
+    "count": 3
+  }
+}

@@ -17,7 +17,7 @@ import org.jetbrains.annotations.Nullable;
 import java.util.List;
 
 /**
- * Food item supporting container return (bowl/bottle), Farmer's Delight buffs, and localized tooltips.
+ * Food item supporting container return, Farmer's Delight buffs, fire extinguishing, and localized tooltips.
  */
 public class ChaoshanFoodItem extends Item {
     private static final ResourceLocation FD_NOURISHMENT = new ResourceLocation("farmersdelight", "nourishment");
@@ -29,6 +29,7 @@ public class ChaoshanFoodItem extends Item {
     private final int comfortTicks;
     @Nullable
     private final String tooltipKey;
+    private final boolean extinguishesFire;
 
     public ChaoshanFoodItem(
             Properties properties,
@@ -37,17 +38,32 @@ public class ChaoshanFoodItem extends Item {
             int comfortTicks,
             @Nullable String tooltipKey
     ) {
+        this(properties, containerItem, nourishmentTicks, comfortTicks, tooltipKey, false);
+    }
+
+    public ChaoshanFoodItem(
+            Properties properties,
+            @Nullable Item containerItem,
+            int nourishmentTicks,
+            int comfortTicks,
+            @Nullable String tooltipKey,
+            boolean extinguishesFire
+    ) {
         super(properties);
         this.containerItem = containerItem;
         this.nourishmentTicks = nourishmentTicks;
         this.comfortTicks = comfortTicks;
         this.tooltipKey = tooltipKey;
+        this.extinguishesFire = extinguishesFire;
     }
 
     @Override
     public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity entity) {
         ItemStack result = super.finishUsingItem(stack, level, entity);
         if (!level.isClientSide) {
+            if (extinguishesFire) {
+                entity.clearFire();
+            }
             applyOptionalEffect(entity, FD_NOURISHMENT, nourishmentTicks);
             applyOptionalEffect(entity, FD_COMFORT, comfortTicks);
         }

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "chaoshan_delight:beef_meatball"
+    },
+    {
+      "item": "chaoshan_delight:beef_meatball"
+    },
+    {
+      "tag": "forge:raw_beef"
+    },
+    {
+      "item": "chaoshan_delight:shacha_sauce"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "chaoshan_delight:chaoshan_beef_hotpot",
+    "count": 1
+  }
+}

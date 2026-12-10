@@ -5,8 +5,10 @@ import com.witheart.chaoshandelight.item.ChaoshanFoodItem;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
+import net.minecraftforge.common.ForgeSpawnEggItem;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
@@ -142,6 +144,204 @@ public final class ModItems {
                     3600,
                     0,
                     "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood"
+            )
+    );
+
+    public static final RegistryObject<Item> RAW_GOOSE = ITEMS.register(
+            "raw_goose",
+            () -> new Item(new Item.Properties().food(rawMeatFood(3, 0.3F)))
+    );
+
+    public static final RegistryObject<Item> BRAISED_GOOSE = ITEMS.register(
+            "braised_goose",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(12).saturationMod(0.95F).meat().build()
+                    ),
+                    null,
+                    3600,
+                    2400,
+                    "tooltip.chaoshan_delight.braised_goose"
+            )
+    );
+
+    public static final RegistryObject<Item> LION_HEAD_GOOSE_SPAWN_EGG = ITEMS.register(
+            "lion_head_goose_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.LION_HEAD_GOOSE, 0x8C7B6B, 0x3A2E28, new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> SUGAR_SCALLION_PANCAKE = ITEMS.register(
+            "sugar_scallion_pancake",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .food(new FoodProperties.Builder()
+                                    .nutrition(7)
+                                    .saturationMod(0.75F)
+                                    .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 1200, 0), 1.0F)
+                                    .effect(() -> new MobEffectInstance(ModEffects.STICKY_TEETH.get(), 300, 0), 1.0F)
+                                    .build()),
+                    null,
+                    0,
+                    0,
+                    "tooltip.chaoshan_delight.sugar_scallion_pancake"
+            )
+    );
+
+    public static final RegistryObject<Item> KWAY_TEOW_ROLL = ITEMS.register(
+            "kway_teow_roll",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(9).saturationMod(0.8F).build()
+                    ),
+                    null,
+                    1800,
+                    0,
+                    "tooltip.chaoshan_delight.kway_teow_roll"
+            )
+    );
+
+    public static final RegistryObject<Item> XIAO_MI = ITEMS.register(
+            "xiao_mi",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(7).saturationMod(0.8F).fast().build()
+                    ),
+                    null,
+                    1200,
+                    0,
+                    "tooltip.chaoshan_delight.xiao_mi"
+            )
+    );
+
+    public static final RegistryObject<Item> CHAOSHAN_BEEF_HOTPOT = ITEMS.register(
+            "chaoshan_beef_hotpot",
+            () -> new BlockItem(ModBlocks.CHAOSHAN_BEEF_HOTPOT.get(), new Item.Properties().stacksTo(1))
+    );
+
+    public static final RegistryObject<Item> CHAOSHAN_BEEF_HOTPOT_BOWL = ITEMS.register(
+            "chaoshan_beef_hotpot_bowl",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder().nutrition(14).saturationMod(1.0F).build()),
+                    Items.BOWL,
+                    4800,
+                    4800,
+                    "tooltip.chaoshan_delight.chaoshan_beef_hotpot_bowl"
+            )
+    );
+
+    public static final RegistryObject<Item> SHACHA_KWAY_TEOW = ITEMS.register(
+            "shacha_kway_teow",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder().nutrition(12).saturationMod(0.9F).build()),
+                    Items.BOWL,
+                    3000,
+                    1800,
+                    "tooltip.chaoshan_delight.shacha_kway_teow"
+            )
+    );
+
+    public static final RegistryObject<Item> FISH_SAUCE = ITEMS.register(
+            "fish_sauce",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.GLASS_BOTTLE)
+                            .food(new FoodProperties.Builder().nutrition(1).saturationMod(0.2F).build()),
+                    Items.GLASS_BOTTLE,
+                    0,
+                    0,
+                    "tooltip.chaoshan_delight.fish_sauce"
+            )
+    );
+
+    public static final RegistryObject<Item> GRASS_JELLY = ITEMS.register(
+            "grass_jelly",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder()
+                                    .nutrition(6)
+                                    .saturationMod(0.6F)
+                                    .effect(() -> new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 1200, 0), 1.0F)
+                                    .build()),
+                    Items.BOWL,
+                    0,
+                    1200,
+                    "tooltip.chaoshan_delight.grass_jelly",
+                    true
+            )
+    );
+
+    public static final RegistryObject<Item> CLAYPOT_CONGEE = ITEMS.register(
+            "claypot_congee",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder().nutrition(14).saturationMod(0.95F).build()),
+                    Items.BOWL,
+                    3600,
+                    4800,
+                    "tooltip.chaoshan_delight.claypot_congee"
+            )
+    );
+
+    public static final RegistryObject<Item> RADISH_CAKE = ITEMS.register(
+            "radish_cake",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(8).saturationMod(0.8F).build()
+                    ),
+                    null,
+                    1800,
+                    0,
+                    "tooltip.chaoshan_delight.radish_cake"
+            )
+    );
+
+    public static final RegistryObject<Item> FISH_RICE = ITEMS.register(
+            "fish_rice",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(10).saturationMod(0.9F).build()
+                    ),
+                    null,
+                    2400,
+                    1200,
+                    "tooltip.chaoshan_delight.fish_rice"
+            )
+    );
+
+    public static final RegistryObject<Item> DUAL_FLAVOR_ZONGZI = ITEMS.register(
+            "dual_flavor_zongzi",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(12).saturationMod(0.95F).build()
+                    ),
+                    null,
+                    3600,
+                    3600,
+                    "tooltip.chaoshan_delight.dual_flavor_zongzi"
+            )
+    );
+
+    public static final RegistryObject<Item> CHAOSHAN_PORK_ROLL = ITEMS.register(
+            "chaoshan_pork_roll",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(10).saturationMod(0.85F).meat().build()
+                    ),
+                    null,
+                    2400,
+                    0,
+                    "tooltip.chaoshan_delight.chaoshan_pork_roll"
             )
     );
 

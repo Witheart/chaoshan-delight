@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:fern",
+    "minecraft:seagrass",
+    "minecraft:kelp",
+    "minecraft:vine",
+    "minecraft:sugar_cane"
+  ]
+}

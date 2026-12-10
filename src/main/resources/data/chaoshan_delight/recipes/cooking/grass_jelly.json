@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "chaoshan_delight:grass_jelly_herbs"
+    },
+    {
+      "tag": "chaoshan_delight:grass_jelly_herbs"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "chaoshan_delight:grass_jelly",
+    "count": 1
+  }
+}

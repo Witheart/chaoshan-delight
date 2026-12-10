@@ -1,0 +1,130 @@
+package com.witheart.chaoshandelight.block;
+
+import com.witheart.chaoshandelight.registry.ModItems;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.network.chat.Component;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.block.Rotation;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.DirectionProperty;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.VoxelShape;
+
+/**
+ * Placeable Chaoshan beef hotpot feast block holding up to 4 servings scooped with bowls.
+ */
+public class ChaoshanHotpotBlock extends Block {
+    public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
+    public static final IntegerProperty SERVINGS = IntegerProperty.create("servings", 0, 4);
+    private static final VoxelShape SHAPE = Block.box(2.0D, 0.0D, 2.0D, 14.0D, 9.0D, 14.0D);
+
+    public ChaoshanHotpotBlock(Properties properties) {
+        super(properties);
+        this.registerDefaultState(
+                this.stateDefinition.any()
+                        .setValue(FACING, Direction.NORTH)
+                        .setValue(SERVINGS, 4)
+        );
+    }
+
+    @Override
+    public BlockState getStateForPlacement(BlockPlaceContext context) {
+        return this.defaultBlockState()
+                .setValue(FACING, context.getHorizontalDirection().getOpposite())
+                .setValue(SERVINGS, 4);
+    }
+
+    @Override
+    public InteractionResult use(
+            BlockState state,
+            Level level,
+            BlockPos pos,
+            Player player,
+            InteractionHand hand,
+            BlockHitResult hit
+    ) {
+        int servings = state.getValue(SERVINGS);
+        if (servings <= 0) {
+            if (!level.isClientSide) {
+                level.destroyBlock(pos, true);
+            }
+            return InteractionResult.sidedSuccess(level.isClientSide);
+        }
+
+        ItemStack heldStack = player.getItemInHand(hand);
+        if (heldStack.is(Items.BOWL)) {
+            if (!level.isClientSide) {
+                if (!player.getAbilities().instabuild) {
+                    heldStack.shrink(1);
+                }
+                ItemStack bowl = new ItemStack(ModItems.CHAOSHAN_BEEF_HOTPOT_BOWL.get());
+                if (!player.getInventory().add(bowl)) {
+                    player.drop(bowl, false);
+                }
+                level.playSound(null, pos, SoundEvents.GENERIC_SPLASH, SoundSource.BLOCKS, 0.7F, 1.1F);
+                level.setBlock(pos, state.setValue(SERVINGS, servings - 1), 3);
+            }
+            return InteractionResult.sidedSuccess(level.isClientSide);
+        }
+
+        if (!level.isClientSide) {
+            player.displayClientMessage(Component.translatable("message.chaoshan_delight.hotpot_need_bowl"), true);
+        }
+        return InteractionResult.SUCCESS;
+    }
+
+    @Override
+    public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
+        if (state.getValue(SERVINGS) > 0 && random.nextFloat() < 0.35F) {
+            double offsetX = (random.nextDouble() - 0.5D) * 0.3D;
+            double offsetZ = (random.nextDouble() - 0.5D) * 0.3D;
+            level.addParticle(
+                    ParticleTypes.CAMPFIRE_COSY_SMOKE,
+                    pos.getX() + 0.5D + offsetX,
+                    pos.getY() + 0.62D,
+                    pos.getZ() + 0.5D + offsetZ,
+                    0.0D,
+                    0.025D,
+                    0.0D
+            );
+        }
+    }
+
+    @Override
+    public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+        return SHAPE;
+    }
+
+    @Override
+    public BlockState rotate(BlockState state, Rotation rotation) {
+        return state.setValue(FACING, rotation.rotate(state.getValue(FACING)));
+    }
+
+    @Override
+    public BlockState mirror(BlockState state, Mirror mirror) {
+        return state.rotate(mirror.getRotation(state.getValue(FACING)));
+    }
+
+    @Override
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+        builder.add(FACING, SERVINGS);
+    }
+}

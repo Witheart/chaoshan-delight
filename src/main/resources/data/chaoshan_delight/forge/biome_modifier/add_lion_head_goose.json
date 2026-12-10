@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#chaoshan_delight:spawns_lion_head_goose",
+  "spawners": {
+    "type": "chaoshan_delight:lion_head_goose",
+    "weight": 10,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}

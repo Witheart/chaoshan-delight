@@ -1,0 +1,98 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "chaoshan_delight:block/hotpot_side",
+    "side": "chaoshan_delight:block/hotpot_side",
+    "rim": "chaoshan_delight:block/hotpot_rim",
+    "stove": "chaoshan_delight:block/hotpot_stove",
+    "contents": "chaoshan_delight:block/hotpot_broth"
+  },
+  "elements": [
+    {
+      "from": [3, 0, 3],
+      "to": [13, 4, 13],
+      "faces": {
+        "north": { "texture": "#stove" },
+        "east":  { "texture": "#stove" },
+        "south": { "texture": "#stove" },
+        "west":  { "texture": "#stove" },
+        "down":  { "texture": "#stove" },
+        "up":    { "texture": "#stove" }
+      }
+    },
+    {
+      "from": [2, 4, 2],
+      "to": [14, 9, 3],
+      "faces": {
+        "north": { "texture": "#side" },
+        "east":  { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "west":  { "texture": "#side" },
+        "up":    { "texture": "#rim" },
+        "down":  { "texture": "#stove" }
+      }
+    },
+    {
+      "from": [2, 4, 13],
+      "to": [14, 9, 14],
+      "faces": {
+        "north": { "texture": "#side" },
+        "east":  { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "west":  { "texture": "#side" },
+        "up":    { "texture": "#rim" },
+        "down":  { "texture": "#stove" }
+      }
+    },
+    {
+      "from": [2, 4, 3],
+      "to": [3, 9, 13],
+      "faces": {
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "up":   { "texture": "#rim" },
+        "down": { "texture": "#stove" }
+      }
+    },
+    {
+      "from": [13, 4, 3],
+      "to": [14, 9, 13],
+      "faces": {
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "up":   { "texture": "#rim" },
+        "down": { "texture": "#stove" }
+      }
+    },
+    {
+      "from": [1, 7, 6],
+      "to": [2, 8, 10],
+      "faces": {
+        "north": { "texture": "#rim" },
+        "south": { "texture": "#rim" },
+        "west":  { "texture": "#rim" },
+        "up":    { "texture": "#rim" },
+        "down":  { "texture": "#rim" }
+      }
+    },
+    {
+      "from": [14, 7, 6],
+      "to": [15, 8, 10],
+      "faces": {
+        "north": { "texture": "#rim" },
+        "east":  { "texture": "#rim" },
+        "south": { "texture": "#rim" },
+        "up":    { "texture": "#rim" },
+        "down":  { "texture": "#rim" }
+      }
+    },
+    {
+      "from": [3, 4, 3],
+      "to": [13, 8.3, 13],
+      "faces": {
+        "up":   { "texture": "#contents" },
+        "down": { "texture": "#stove" }
+      }
+    }
+  ]
+}
