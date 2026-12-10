@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "chaoshan_delight:pounded_beef_paste"
+    }
+  ],
+  "result": {
+    "item": "chaoshan_delight:raw_beef_meatball",
+    "count": 2
+  }
+}

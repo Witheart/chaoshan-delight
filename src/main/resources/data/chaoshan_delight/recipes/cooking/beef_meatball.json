@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 100,
+  "experience": 0.5,
+  "ingredients": [
+    {
+      "item": "chaoshan_delight:raw_beef_meatball"
+    },
+    {
+      "item": "chaoshan_delight:raw_beef_meatball"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "chaoshan_delight:beef_meatball",
+    "count": 2
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "chaoshan_delight:raw_beef_meatball"
+  },
+  "result": "chaoshan_delight:beef_meatball"
+}

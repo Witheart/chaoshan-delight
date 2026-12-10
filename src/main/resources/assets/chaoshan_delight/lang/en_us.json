@@ -1,0 +1,12 @@
+{
+  "itemGroup.chaoshan_delight": "Chaoshan's Delight",
+  "item.chaoshan_delight.pounded_beef_paste": "Pounded Beef Paste",
+  "item.chaoshan_delight.raw_beef_meatball": "Raw Beef Meatball",
+  "item.chaoshan_delight.beef_meatball": "Chaoshan Beef Meatball",
+  "item.chaoshan_delight.shacha_sauce": "Shacha Sauce",
+  "item.chaoshan_delight.kway_teow": "Raw Kway Teow",
+  "item.chaoshan_delight.beef_meatball_kway_teow_soup": "Shacha Beef Meatball Kway Teow Soup",
+  "tooltip.chaoshan_delight.beef_meatball": "Bouncy and juicy; grants a brief Nourishment effect.",
+  "tooltip.chaoshan_delight.shacha_sauce": "Savory Chaoshan condiment for hotpots and noodle soups.",
+  "tooltip.chaoshan_delight.beef_meatball_kway_teow_soup": "A steaming Chaoshan classic; grants Nourishment and Comfort."
+}

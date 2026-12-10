@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "farmersdelight:minced_beef"
+    }
+  ],
+  "result": [
+    {
+      "item": "chaoshan_delight:pounded_beef_paste",
+      "count": 1
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

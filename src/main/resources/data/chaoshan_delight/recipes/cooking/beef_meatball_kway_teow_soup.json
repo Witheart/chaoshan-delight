@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "chaoshan_delight:raw_beef_meatball"
+    },
+    {
+      "item": "chaoshan_delight:raw_beef_meatball"
+    },
+    {
+      "item": "chaoshan_delight:kway_teow"
+    },
+    {
+      "item": "chaoshan_delight:shacha_sauce"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:beef_meatball_kway_teow_soup",
+    "count": 1
+  }
+}
