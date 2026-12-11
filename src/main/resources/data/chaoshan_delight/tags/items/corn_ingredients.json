@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "corn_delight:corn",
+      "required": false
+    },
+    {
+      "id": "corn_delight:corn_seeds",
+      "required": false
+    },
+    {
+      "id": "#forge:crops/corn",
+      "required": false
+    },
+    {
+      "id": "#forge:grain/corn",
+      "required": false
+    },
+    "minecraft:golden_carrot"
+  ]
+}

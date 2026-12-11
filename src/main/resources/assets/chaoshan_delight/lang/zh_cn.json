@@ -29,6 +29,8 @@
   "item.chaoshan_delight.fish_rice": "鱼饭（盐水鱼）",
   "item.chaoshan_delight.dual_flavor_zongzi": "双拼粽子",
   "item.chaoshan_delight.chaoshan_pork_roll": "潮汕猪肉卷",
+  "item.chaoshan_delight.corn_pancake": "玉米烙",
+  "item.chaoshan_delight.chaoshan_pork_rice_vermicelli": "潮汕猪肉米粉",
   "block.chaoshan_delight.chaoshan_beef_hotpot": "潮汕牛肉火锅",
   "block.chaoshan_delight.chaoshan_raw_marinated_seafood_platter": "潮汕生腌拼盘",
   "entity.chaoshan_delight.lion_head_goose": "狮头鹅",
@@ -42,7 +44,7 @@
   "tooltip.chaoshan_delight.chaoshan_rice_roll": "滑嫩米皮裹鲜肉淋酱汁，提供滋养效果。",
   "tooltip.chaoshan_delight.oyster_omelette": "外酥里嫩的鲜香蚝烙，提供滋养与舒适效果。",
   "tooltip.chaoshan_delight.red_peach_kueh": "喜庆软糯的红桃粿，提供短暂生命恢复与舒适效果。",
-  "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood": "传说中的“潮汕毒药”！附带力量、速度与滋养（15%概率轻微反胃）。",
+  "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood": "传说中的“潮汕毒药”！附带力量、速度与滋养（25%概率反胃）。",
   "tooltip.chaoshan_delight.braised_goose": "澄海狮头鹅卤制切片，咸香入骨，提供滋养与舒适效果。",
   "tooltip.chaoshan_delight.sugar_scallion_pancake": "薄饼卷雪白糖葱，酥甜粘牙（嘴角会沾上糖屑，附带迅捷）。",
   "tooltip.chaoshan_delight.kway_teow_roll": "软韧粿条皮紧裹咸香肉馅，提供滋养效果。",
@@ -56,5 +58,7 @@
   "tooltip.chaoshan_delight.radish_cake": "外焦里嫩的白萝卜米粿，提供滋养效果。",
   "tooltip.chaoshan_delight.fish_rice": "名为鱼饭却无一粒米，浓盐水浸煮晾凉的潮汕打冷招牌。",
   "tooltip.chaoshan_delight.dual_flavor_zongzi": "咸肉咸蛋黄与甜豆沙一粽双味，提供长效滋养与舒适。",
-  "tooltip.chaoshan_delight.chaoshan_pork_roll": "腐皮裹五香肉泥与马蹄碎炸至酥脆，提供滋养效果。"
+  "tooltip.chaoshan_delight.chaoshan_pork_roll": "腐皮裹五香肉泥与马蹄碎炸至酥脆，提供滋养效果。",
+  "tooltip.chaoshan_delight.corn_pancake": "八瓣放射状金黄脆玉米烙，香甜酥脆，提供迅捷与舒适效果。",
+  "tooltip.chaoshan_delight.chaoshan_pork_rice_vermicelli": "浓白猪骨清汤配细滑米粉与现灼嫩瘦肉片，鲜甜暖胃，提供滋养与舒适。"
 }

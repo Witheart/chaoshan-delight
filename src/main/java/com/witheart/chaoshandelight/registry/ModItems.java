@@ -152,7 +152,7 @@ public final class ModItems {
                                     .saturationMod(1.0F)
                                     .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_BOOST, 3600, 0), 1.0F)
                                     .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 3600, 0), 1.0F)
-                                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 240, 0), 0.15F)
+                                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 0.25F)
                                     .build()),
                     Items.BOWL,
                     3600,
@@ -380,6 +380,37 @@ public final class ModItems {
                     2400,
                     0,
                     "tooltip.chaoshan_delight.chaoshan_pork_roll"
+            )
+    );
+
+    public static final RegistryObject<Item> CORN_PANCAKE = ITEMS.register(
+            "corn_pancake",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder()
+                                    .nutrition(9)
+                                    .saturationMod(0.8F)
+                                    .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 1200, 0), 1.0F)
+                                    .build()
+                    ),
+                    null,
+                    0,
+                    1800,
+                    "tooltip.chaoshan_delight.corn_pancake"
+            )
+    );
+
+    public static final RegistryObject<Item> CHAOSHAN_PORK_RICE_VERMICELLI = ITEMS.register(
+            "chaoshan_pork_rice_vermicelli",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder().nutrition(12).saturationMod(0.9F).meat().build()),
+                    Items.BOWL,
+                    3000,
+                    3000,
+                    "tooltip.chaoshan_delight.chaoshan_pork_rice_vermicelli"
             )
     );
 

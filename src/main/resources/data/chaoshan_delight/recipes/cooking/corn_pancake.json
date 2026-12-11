@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "chaoshan_delight:corn_ingredients"
+    },
+    {
+      "tag": "chaoshan_delight:corn_ingredients"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:wheat"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "chaoshan_delight:corn_pancake",
+    "count": 2
+  }
+}
