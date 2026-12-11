@@ -85,6 +85,20 @@ public final class ModItems {
             )
     );
 
+    public static final RegistryObject<Item> CLEAR_BEEF_MEATBALL_KWAY_TEOW_SOUP = ITEMS.register(
+            "clear_beef_meatball_kway_teow_soup",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder().nutrition(12).saturationMod(0.9F).build()),
+                    Items.BOWL,
+                    3000,
+                    3000,
+                    "tooltip.chaoshan_delight.clear_beef_meatball_kway_teow_soup"
+            )
+    );
+
     public static final RegistryObject<Item> CHAOSHAN_RICE_ROLL = ITEMS.register(
             "chaoshan_rice_roll",
             () -> new ChaoshanFoodItem(
@@ -277,6 +291,30 @@ public final class ModItems {
                     "tooltip.chaoshan_delight.grass_jelly",
                     true
             )
+    );
+
+    public static final RegistryObject<Item> WHITE_SUGAR_GRASS_JELLY = ITEMS.register(
+            "white_sugar_grass_jelly",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder()
+                                    .nutrition(6)
+                                    .saturationMod(0.6F)
+                                    .effect(() -> new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 1200, 0), 1.0F)
+                                    .build()),
+                    Items.BOWL,
+                    0,
+                    1200,
+                    "tooltip.chaoshan_delight.white_sugar_grass_jelly",
+                    true
+            )
+    );
+
+    public static final RegistryObject<Item> CHAOSHAN_RAW_MARINATED_SEAFOOD_PLATTER = ITEMS.register(
+            "chaoshan_raw_marinated_seafood_platter",
+            () -> new BlockItem(ModBlocks.CHAOSHAN_RAW_MARINATED_SEAFOOD_PLATTER.get(), new Item.Properties().stacksTo(1))
     );
 
     public static final RegistryObject<Item> CLAYPOT_CONGEE = ITEMS.register(

@@ -29,6 +29,7 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.BEEF_MEATBALL.get());
                         output.accept(ModItems.KWAY_TEOW.get());
                         output.accept(ModItems.BEEF_MEATBALL_KWAY_TEOW_SOUP.get());
+                        output.accept(ModItems.CLEAR_BEEF_MEATBALL_KWAY_TEOW_SOUP.get());
                         output.accept(ModItems.SHACHA_KWAY_TEOW.get());
 
                         // Condiments
@@ -51,8 +52,10 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.CHAOSHAN_PORK_ROLL.get());
                         output.accept(ModItems.SUGAR_SCALLION_PANCAKE.get());
                         output.accept(ModItems.GRASS_JELLY.get());
+                        output.accept(ModItems.WHITE_SUGAR_GRASS_JELLY.get());
                         output.accept(ModItems.CLAYPOT_CONGEE.get());
                         output.accept(ModItems.FISH_RICE.get());
+                        output.accept(ModItems.CHAOSHAN_RAW_MARINATED_SEAFOOD_PLATTER.get());
                         output.accept(ModItems.CHAOSHAN_RAW_MARINATED_SEAFOOD.get());
                     })
                     .build()

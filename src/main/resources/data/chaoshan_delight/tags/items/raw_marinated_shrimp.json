@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "crabbersdelight:shrimp",
+      "required": false
+    },
+    {
+      "id": "oceanic_delight:shrimp",
+      "required": false
+    },
+    "#forge:raw_fishes"
+  ]
+}

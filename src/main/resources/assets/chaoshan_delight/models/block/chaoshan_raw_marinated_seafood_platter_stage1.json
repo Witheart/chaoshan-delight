@@ -1,0 +1,41 @@
+{
+  "parent": "chaoshan_delight:block/chaoshan_raw_marinated_seafood_platter_stage0",
+  "textures": {
+    "crab": "chaoshan_delight:block/platter_crab",
+    "shrimp": "chaoshan_delight:block/platter_shrimp"
+  },
+  "elements": [
+    {
+      "from": [1, 0, 1], "to": [15, 1.2, 15],
+      "faces": { "north": { "texture": "#porcelain" }, "east": { "texture": "#porcelain" }, "south": { "texture": "#porcelain" }, "west": { "texture": "#porcelain" }, "up": { "texture": "#porcelain" }, "down": { "texture": "#porcelain" } }
+    },
+    {
+      "from": [1, 1.2, 1], "to": [15, 2.5, 2],
+      "faces": { "north": { "texture": "#porcelain" }, "east": { "texture": "#porcelain" }, "south": { "texture": "#porcelain" }, "west": { "texture": "#porcelain" }, "up": { "texture": "#porcelain" } }
+    },
+    {
+      "from": [1, 1.2, 14], "to": [15, 2.5, 15],
+      "faces": { "north": { "texture": "#porcelain" }, "east": { "texture": "#porcelain" }, "south": { "texture": "#porcelain" }, "west": { "texture": "#porcelain" }, "up": { "texture": "#porcelain" } }
+    },
+    {
+      "from": [1, 1.2, 2], "to": [2, 2.5, 14],
+      "faces": { "east": { "texture": "#porcelain" }, "west": { "texture": "#porcelain" }, "up": { "texture": "#porcelain" } }
+    },
+    {
+      "from": [14, 1.2, 2], "to": [15, 2.5, 14],
+      "faces": { "east": { "texture": "#porcelain" }, "west": { "texture": "#porcelain" }, "up": { "texture": "#porcelain" } }
+    },
+    {
+      "from": [2, 1.2, 2], "to": [14, 2.0, 14],
+      "faces": { "up": { "texture": "#marinade" } }
+    },
+    {
+      "from": [3.5, 1.8, 3.5], "to": [8.5, 4.0, 8.0],
+      "faces": { "north": { "texture": "#crab" }, "east": { "texture": "#crab" }, "south": { "texture": "#crab" }, "west": { "texture": "#crab" }, "up": { "texture": "#crab" } }
+    },
+    {
+      "from": [9.5, 1.9, 5.0], "to": [12.5, 3.2, 8.5],
+      "faces": { "north": { "texture": "#shrimp" }, "east": { "texture": "#shrimp" }, "south": { "texture": "#shrimp" }, "west": { "texture": "#shrimp" }, "up": { "texture": "#shrimp" } }
+    }
+  ]
+}

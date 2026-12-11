@@ -1,0 +1,69 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "chaoshan_delight:block/platter_porcelain",
+    "porcelain": "chaoshan_delight:block/platter_porcelain",
+    "marinade": "chaoshan_delight:block/platter_marinade"
+  },
+  "elements": [
+    {
+      "from": [1, 0, 1],
+      "to": [15, 1.2, 15],
+      "faces": {
+        "north": { "texture": "#porcelain" },
+        "east":  { "texture": "#porcelain" },
+        "south": { "texture": "#porcelain" },
+        "west":  { "texture": "#porcelain" },
+        "up":    { "texture": "#porcelain" },
+        "down":  { "texture": "#porcelain" }
+      }
+    },
+    {
+      "from": [1, 1.2, 1],
+      "to": [15, 2.5, 2],
+      "faces": {
+        "north": { "texture": "#porcelain" },
+        "east":  { "texture": "#porcelain" },
+        "south": { "texture": "#porcelain" },
+        "west":  { "texture": "#porcelain" },
+        "up":    { "texture": "#porcelain" }
+      }
+    },
+    {
+      "from": [1, 1.2, 14],
+      "to": [15, 2.5, 15],
+      "faces": {
+        "north": { "texture": "#porcelain" },
+        "east":  { "texture": "#porcelain" },
+        "south": { "texture": "#porcelain" },
+        "west":  { "texture": "#porcelain" },
+        "up":    { "texture": "#porcelain" }
+      }
+    },
+    {
+      "from": [1, 1.2, 2],
+      "to": [2, 2.5, 14],
+      "faces": {
+        "east": { "texture": "#porcelain" },
+        "west": { "texture": "#porcelain" },
+        "up":   { "texture": "#porcelain" }
+      }
+    },
+    {
+      "from": [14, 1.2, 2],
+      "to": [15, 2.5, 14],
+      "faces": {
+        "east": { "texture": "#porcelain" },
+        "west": { "texture": "#porcelain" },
+        "up":   { "texture": "#porcelain" }
+      }
+    },
+    {
+      "from": [2, 1.2, 2],
+      "to": [14, 1.45, 14],
+      "faces": {
+        "up": { "texture": "#marinade" }
+      }
+    }
+  ]
+}

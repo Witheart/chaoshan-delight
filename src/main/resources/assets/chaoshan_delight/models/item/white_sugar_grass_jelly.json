@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "chaoshan_delight:item/white_sugar_grass_jelly"
+  }
+}

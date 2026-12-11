@@ -2,6 +2,7 @@ package com.witheart.chaoshandelight.registry;
 
 import com.witheart.chaoshandelight.ChaoshanDelight;
 import com.witheart.chaoshandelight.block.ChaoshanHotpotBlock;
+import com.witheart.chaoshandelight.block.ChaoshanRawMarinatedPlatterBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -24,6 +25,17 @@ public final class ModBlocks {
                             .mapColor(MapColor.COLOR_ORANGE)
                             .strength(0.8F)
                             .sound(SoundType.COPPER)
+                            .noOcclusion()
+            )
+    );
+
+    public static final RegistryObject<Block> CHAOSHAN_RAW_MARINATED_SEAFOOD_PLATTER = BLOCKS.register(
+            "chaoshan_raw_marinated_seafood_platter",
+            () -> new ChaoshanRawMarinatedPlatterBlock(
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.TERRACOTTA_WHITE)
+                            .strength(0.5F)
+                            .sound(SoundType.GLASS)
                             .noOcclusion()
             )
     );

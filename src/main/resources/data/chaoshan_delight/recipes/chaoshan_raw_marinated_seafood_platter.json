@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "chaoshan_delight:raw_marinated_crab"
+    },
+    {
+      "tag": "chaoshan_delight:raw_marinated_shrimp"
+    },
+    {
+      "tag": "chaoshan_delight:oyster_ingredients"
+    },
+    {
+      "item": "chaoshan_delight:fish_sauce"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "chaoshan_delight:chaoshan_raw_marinated_seafood_platter",
+    "count": 1
+  }
+}
