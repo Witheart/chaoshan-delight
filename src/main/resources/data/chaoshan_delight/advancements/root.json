@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "chaoshan_delight:beef_meatball"
+    },
+    "title": {
+      "translate": "advancement.chaoshan_delight.root.title"
+    },
+    "description": {
+      "translate": "advancement.chaoshan_delight.root.description"
+    },
+    "background": "minecraft:textures/block/terracotta.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "chaoshan_food": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "chaoshan_delight:chaoshan_foods"
+          }
+        ]
+      }
+    }
+  }
+}

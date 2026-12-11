@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "chaoshan_delight:item/fenghuang_dancong_tea"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "parent": "chaoshan_delight:hotpot_feast",
+  "display": {
+    "icon": {
+      "item": "chaoshan_delight:braised_goose"
+    },
+    "title": {
+      "translate": "advancement.chaoshan_delight.chaoshan_grand_feast.title"
+    },
+    "description": {
+      "translate": "advancement.chaoshan_delight.chaoshan_grand_feast.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "rewards": {
+    "experience": 250
+  },
+  "criteria": {
+    "beef_meatball": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:beef_meatball"] } } },
+    "shacha_sauce": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:shacha_sauce"] } } },
+    "beef_meatball_kway_teow_soup": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:beef_meatball_kway_teow_soup"] } } },
+    "clear_beef_meatball_kway_teow_soup": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:clear_beef_meatball_kway_teow_soup"] } } },
+    "chaoshan_rice_roll": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:chaoshan_rice_roll"] } } },
+    "oyster_omelette": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:oyster_omelette"] } } },
+    "red_peach_kueh": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:red_peach_kueh"] } } },
+    "chaoshan_raw_marinated_seafood": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:chaoshan_raw_marinated_seafood"] } } },
+    "braised_goose": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:braised_goose"] } } },
+    "sugar_scallion_pancake": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:sugar_scallion_pancake"] } } },
+    "kway_teow_roll": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:kway_teow_roll"] } } },
+    "xiao_mi": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:xiao_mi"] } } },
+    "chaoshan_beef_hotpot_bowl": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:chaoshan_beef_hotpot_bowl"] } } },
+    "shacha_kway_teow": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:shacha_kway_teow"] } } },
+    "fish_sauce": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:fish_sauce"] } } },
+    "grass_jelly": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:grass_jelly"] } } },
+    "white_sugar_grass_jelly": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:white_sugar_grass_jelly"] } } },
+    "claypot_congee": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:claypot_congee"] } } },
+    "radish_cake": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:radish_cake"] } } },
+    "fish_rice": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:fish_rice"] } } },
+    "dual_flavor_zongzi": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:dual_flavor_zongzi"] } } },
+    "chaoshan_pork_roll": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:chaoshan_pork_roll"] } } },
+    "corn_pancake": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:corn_pancake"] } } },
+    "chaoshan_pork_rice_vermicelli": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:chaoshan_pork_rice_vermicelli"] } } },
+    "fenghuang_dancong_tea": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:fenghuang_dancong_tea"] } } },
+    "yashixiang_tea": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:yashixiang_tea"] } } }
+  }
+}

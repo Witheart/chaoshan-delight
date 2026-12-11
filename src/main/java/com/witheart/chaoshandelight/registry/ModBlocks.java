@@ -3,6 +3,7 @@ package com.witheart.chaoshandelight.registry;
 import com.witheart.chaoshandelight.ChaoshanDelight;
 import com.witheart.chaoshandelight.block.ChaoshanHotpotBlock;
 import com.witheart.chaoshandelight.block.ChaoshanRawMarinatedPlatterBlock;
+import com.witheart.chaoshandelight.block.GongfuTeaSetBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -34,6 +35,17 @@ public final class ModBlocks {
             () -> new ChaoshanRawMarinatedPlatterBlock(
                     BlockBehaviour.Properties.of()
                             .mapColor(MapColor.TERRACOTTA_WHITE)
+                            .strength(0.5F)
+                            .sound(SoundType.GLASS)
+                            .noOcclusion()
+            )
+    );
+
+    public static final RegistryObject<Block> CHAOSHAN_GONGFU_TEA_SET = BLOCKS.register(
+            "chaoshan_gongfu_tea_set",
+            () -> new GongfuTeaSetBlock(
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.QUARTZ)
                             .strength(0.5F)
                             .sound(SoundType.GLASS)
                             .noOcclusion()

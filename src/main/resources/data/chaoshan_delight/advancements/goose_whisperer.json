@@ -1,0 +1,27 @@
+{
+  "parent": "chaoshan_delight:root",
+  "display": {
+    "icon": {
+      "item": "chaoshan_delight:goose_egg"
+    },
+    "title": {
+      "translate": "advancement.chaoshan_delight.goose_whisperer.title"
+    },
+    "description": {
+      "translate": "advancement.chaoshan_delight.goose_whisperer.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "bred_goose": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "child": {
+          "type": "chaoshan_delight:lion_head_goose"
+        }
+      }
+    }
+  }
+}

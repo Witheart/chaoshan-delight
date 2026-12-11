@@ -1,0 +1,29 @@
+{
+  "parent": "chaoshan_delight:hand_pounded_master",
+  "display": {
+    "icon": {
+      "item": "chaoshan_delight:chaoshan_beef_hotpot"
+    },
+    "title": {
+      "translate": "advancement.chaoshan_delight.hotpot_feast.title"
+    },
+    "description": {
+      "translate": "advancement.chaoshan_delight.hotpot_feast.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "ate_hotpot": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "chaoshan_delight:chaoshan_beef_hotpot_bowl"
+          ]
+        }
+      }
+    }
+  }
+}

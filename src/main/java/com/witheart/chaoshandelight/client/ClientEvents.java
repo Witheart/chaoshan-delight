@@ -6,6 +6,7 @@ import com.witheart.chaoshandelight.client.render.LionHeadGooseRenderer;
 import com.witheart.chaoshandelight.client.render.StickyTeethMouthLayer;
 import com.witheart.chaoshandelight.registry.ModEntities;
 import net.minecraft.client.model.geom.ModelPart;
+import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraft.client.renderer.entity.player.PlayerRenderer;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.ClientPlayerNetworkEvent;
@@ -30,6 +31,7 @@ public final class ClientEvents {
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModEntities.LION_HEAD_GOOSE.get(), LionHeadGooseRenderer::new);
+        event.registerEntityRenderer(ModEntities.THROWN_GOOSE_EGG.get(), ThrownItemRenderer::new);
     }
 
     @SubscribeEvent

@@ -2,6 +2,8 @@ package com.witheart.chaoshandelight.registry;
 
 import com.witheart.chaoshandelight.ChaoshanDelight;
 import com.witheart.chaoshandelight.item.ChaoshanFoodItem;
+import com.witheart.chaoshandelight.item.ChaoshanTeaItem;
+import com.witheart.chaoshandelight.item.GooseEggItem;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
@@ -412,6 +414,44 @@ public final class ModItems {
                     3000,
                     "tooltip.chaoshan_delight.chaoshan_pork_rice_vermicelli"
             )
+    );
+
+    public static final RegistryObject<Item> GOOSE_EGG = ITEMS.register(
+            "goose_egg",
+            () -> new GooseEggItem(new Item.Properties().stacksTo(16))
+    );
+
+    public static final RegistryObject<Item> FENGHUANG_DANCONG_TEA = ITEMS.register(
+            "fenghuang_dancong_tea",
+            () -> new ChaoshanTeaItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.GLASS_BOTTLE)
+                            .food(new FoodProperties.Builder().nutrition(2).saturationMod(0.6F).alwaysEat().build()),
+                    2400,
+                    0,
+                    2400,
+                    "tooltip.chaoshan_delight.fenghuang_dancong_tea"
+            )
+    );
+
+    public static final RegistryObject<Item> YASHIXIANG_TEA = ITEMS.register(
+            "yashixiang_tea",
+            () -> new ChaoshanTeaItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.GLASS_BOTTLE)
+                            .food(new FoodProperties.Builder().nutrition(3).saturationMod(0.7F).alwaysEat().build()),
+                    2400,
+                    1200,
+                    3000,
+                    "tooltip.chaoshan_delight.yashixiang_tea"
+            )
+    );
+
+    public static final RegistryObject<Item> CHAOSHAN_GONGFU_TEA_SET = ITEMS.register(
+            "chaoshan_gongfu_tea_set",
+            () -> new BlockItem(ModBlocks.CHAOSHAN_GONGFU_TEA_SET.get(), new Item.Properties().stacksTo(1))
     );
 
     private ModItems() {

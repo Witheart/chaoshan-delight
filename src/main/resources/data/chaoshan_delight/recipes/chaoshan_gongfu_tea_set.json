@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:flower_pot"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "chaoshan_delight:gongfu_teas"
+    }
+  ],
+  "result": {
+    "item": "chaoshan_delight:chaoshan_gongfu_tea_set",
+    "count": 1
+  }
+}

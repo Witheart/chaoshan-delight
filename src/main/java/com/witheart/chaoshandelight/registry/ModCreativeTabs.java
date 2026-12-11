@@ -39,6 +39,7 @@ public final class ModCreativeTabs {
 
                         // Lion-Head Goose
                         output.accept(ModItems.LION_HEAD_GOOSE_SPAWN_EGG.get());
+                        output.accept(ModItems.GOOSE_EGG.get());
                         output.accept(ModItems.RAW_GOOSE.get());
                         output.accept(ModItems.BRAISED_GOOSE.get());
 
@@ -59,6 +60,11 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.FISH_RICE.get());
                         output.accept(ModItems.CHAOSHAN_RAW_MARINATED_SEAFOOD_PLATTER.get());
                         output.accept(ModItems.CHAOSHAN_RAW_MARINATED_SEAFOOD.get());
+
+                        // Gongfu Tea
+                        output.accept(ModItems.CHAOSHAN_GONGFU_TEA_SET.get());
+                        output.accept(ModItems.FENGHUANG_DANCONG_TEA.get());
+                        output.accept(ModItems.YASHIXIANG_TEA.get());
                     })
                     .build()
     );

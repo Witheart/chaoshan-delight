@@ -1,0 +1,31 @@
+{
+  "parent": "chaoshan_delight:chaoshan_poison",
+  "display": {
+    "icon": {
+      "item": "chaoshan_delight:chaoshan_gongfu_tea_set"
+    },
+    "title": {
+      "translate": "advancement.chaoshan_delight.gongfu_tea_master.title"
+    },
+    "description": {
+      "translate": "advancement.chaoshan_delight.gongfu_tea_master.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_tea_set": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "chaoshan_delight:chaoshan_gongfu_tea_set"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

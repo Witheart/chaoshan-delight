@@ -1,0 +1,31 @@
+{
+  "parent": "chaoshan_delight:root",
+  "display": {
+    "icon": {
+      "item": "chaoshan_delight:beef_meatball"
+    },
+    "title": {
+      "translate": "advancement.chaoshan_delight.hand_pounded_master.title"
+    },
+    "description": {
+      "translate": "advancement.chaoshan_delight.hand_pounded_master.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "got_meatball": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "chaoshan_delight:beef_meatball"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
