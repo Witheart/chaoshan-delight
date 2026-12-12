@@ -6,6 +6,7 @@ import com.witheart.chaoshandelight.registry.ModCreativeTabs;
 import com.witheart.chaoshandelight.registry.ModEffects;
 import com.witheart.chaoshandelight.registry.ModEntities;
 import com.witheart.chaoshandelight.registry.ModItems;
+import com.witheart.chaoshandelight.registry.ModSounds;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
@@ -24,6 +25,7 @@ public class ChaoshanDelight {
         ModItems.ITEMS.register(modEventBus);
         ModEffects.MOB_EFFECTS.register(modEventBus);
         ModEntities.ENTITY_TYPES.register(modEventBus);
+        ModSounds.SOUND_EVENTS.register(modEventBus);
         ModCreativeTabs.CREATIVE_MODE_TABS.register(modEventBus);
         modEventBus.addListener(this::commonSetup);
     }

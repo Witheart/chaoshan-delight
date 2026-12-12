@@ -89,5 +89,11 @@
   "advancement.chaoshan_delight.goose_whisperer.title": "Flock Keeper",
   "advancement.chaoshan_delight.goose_whisperer.description": "Successfully breed a pair of territorial Lion-Head Geese.",
   "advancement.chaoshan_delight.chaoshan_grand_feast.title": "Chaoshan Grand Feast",
-  "advancement.chaoshan_delight.chaoshan_grand_feast.description": "Taste all 26 ready-to-eat Chaoshan dishes, condiments, and Gongfu teas!"
+  "advancement.chaoshan_delight.chaoshan_grand_feast.description": "Taste all 26 ready-to-eat Chaoshan dishes, condiments, and Gongfu teas!",
+  "subtitles.chaoshan_delight.goose_ambient": "Lion-Head Goose honks",
+  "subtitles.chaoshan_delight.goose_hurt": "Lion-Head Goose hurts",
+  "subtitles.chaoshan_delight.goose_death": "Lion-Head Goose dies",
+  "subtitles.chaoshan_delight.gosling_ambient": "Gosling peeps",
+  "subtitles.chaoshan_delight.gosling_hurt": "Gosling hurts",
+  "subtitles.chaoshan_delight.gosling_death": "Gosling dies"
 }

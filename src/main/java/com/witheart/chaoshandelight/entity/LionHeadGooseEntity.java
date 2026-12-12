@@ -3,6 +3,7 @@ package com.witheart.chaoshandelight.entity;
 import com.witheart.chaoshandelight.ChaoshanDelight;
 import com.witheart.chaoshandelight.registry.ModEntities;
 import com.witheart.chaoshandelight.registry.ModItems;
+import com.witheart.chaoshandelight.registry.ModSounds;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.syncher.EntityDataAccessor;
@@ -20,6 +21,7 @@ import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.AgeableMob;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.NeutralMob;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
@@ -47,6 +49,7 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.jetbrains.annotations.Nullable;
 
+import java.util.List;
 import java.util.UUID;
 
 /**
@@ -130,9 +133,9 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
                 }
                 if (--this.angryHonkCooldown <= 0) {
                     this.playSound(
-                            SoundEvents.CHICKEN_AMBIENT,
-                            0.95F,
-                            0.52F + this.random.nextFloat() * 0.12F
+                            ModSounds.GOOSE_AMBIENT.get(),
+                            1.0F,
+                            0.85F + this.random.nextFloat() * 0.18F
                     );
                     this.angryHonkCooldown = 35;
                 }
@@ -178,6 +181,26 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
         boolean result = super.hurt(source, amount);
         if (result && !this.level().isClientSide) {
             this.triggerWingFlap(30);
+            if (source.getEntity() instanceof LivingEntity attacker
+                    && !(attacker instanceof Player p && (p.isCreative() || p.isSpectator()))) {
+                List<LionHeadGooseEntity> nearby = this.level().getEntitiesOfClass(
+                        LionHeadGooseEntity.class,
+                        this.getBoundingBox().inflate(24.0D, 10.0D, 24.0D)
+                );
+                boolean playedAlertHonk = false;
+                for (LionHeadGooseEntity other : nearby) {
+                    if (other.isAlive() && !other.isBaby() && other != attacker) {
+                        other.setTarget(attacker);
+                        other.setPersistentAngerTarget(attacker.getUUID());
+                        other.startPersistentAngerTimer();
+                        other.triggerWingFlap(30);
+                        if (this.isBaby() && !playedAlertHonk) {
+                            other.playSound(ModSounds.GOOSE_AMBIENT.get(), 1.0F, 0.85F);
+                            playedAlertHonk = true;
+                        }
+                    }
+                }
+            }
         }
         return result;
     }
@@ -259,17 +282,17 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
 
     @Override
     protected SoundEvent getAmbientSound() {
-        return SoundEvents.CHICKEN_AMBIENT;
+        return this.isBaby() ? ModSounds.GOSLING_AMBIENT.get() : ModSounds.GOOSE_AMBIENT.get();
     }
 
     @Override
     protected SoundEvent getHurtSound(DamageSource source) {
-        return SoundEvents.CHICKEN_HURT;
+        return this.isBaby() ? ModSounds.GOSLING_HURT.get() : ModSounds.GOOSE_HURT.get();
     }
 
     @Override
     protected SoundEvent getDeathSound() {
-        return SoundEvents.CHICKEN_DEATH;
+        return this.isBaby() ? ModSounds.GOSLING_DEATH.get() : ModSounds.GOOSE_DEATH.get();
     }
 
     @Override
@@ -279,7 +302,9 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
 
     @Override
     public float getVoicePitch() {
-        return super.getVoicePitch() * 0.65F;
+        return this.isBaby()
+                ? (0.95F + this.random.nextFloat() * 0.15F)
+                : (0.82F + this.random.nextFloat() * 0.14F);
     }
 
     private static class GooseMeleeAttackGoal extends MeleeAttackGoal {

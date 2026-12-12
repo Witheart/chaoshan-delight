@@ -89,5 +89,11 @@
   "advancement.chaoshan_delight.goose_whisperer.title": "村口鹅司令",
   "advancement.chaoshan_delight.goose_whisperer.description": "成功繁殖一对澄海狮头鹅（小心别惹怒鹅群！）。",
   "advancement.chaoshan_delight.chaoshan_grand_feast.title": "潮汕满汉全席",
-  "advancement.chaoshan_delight.chaoshan_grand_feast.description": "尝遍潮汕乐事的全部 26 种特色美食与工夫茶饮！"
+  "advancement.chaoshan_delight.chaoshan_grand_feast.description": "尝遍潮汕乐事的全部 26 种特色美食与工夫茶饮！",
+  "subtitles.chaoshan_delight.goose_ambient": "狮头鹅：嘎嘎叫",
+  "subtitles.chaoshan_delight.goose_hurt": "狮头鹅：痛叫",
+  "subtitles.chaoshan_delight.goose_death": "狮头鹅：倒下",
+  "subtitles.chaoshan_delight.gosling_ambient": "小狮头鹅：叽叽叫",
+  "subtitles.chaoshan_delight.gosling_hurt": "小狮头鹅：痛叫",
+  "subtitles.chaoshan_delight.gosling_death": "小狮头鹅：倒下"
 }

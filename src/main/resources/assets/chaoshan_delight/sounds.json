@@ -1,0 +1,51 @@
+{
+  "entity.lion_head_goose.ambient": {
+    "category": "neutral",
+    "subtitle": "subtitles.chaoshan_delight.goose_ambient",
+    "sounds": [
+      "chaoshan_delight:entity/goose/honk_1",
+      "chaoshan_delight:entity/goose/honk_2",
+      "chaoshan_delight:entity/goose/honk_3"
+    ]
+  },
+  "entity.lion_head_goose.hurt": {
+    "category": "neutral",
+    "subtitle": "subtitles.chaoshan_delight.goose_hurt",
+    "sounds": [
+      { "name": "chaoshan_delight:entity/goose/honk_1", "pitch": 1.15 },
+      { "name": "chaoshan_delight:entity/goose/honk_2", "pitch": 1.15 },
+      { "name": "chaoshan_delight:entity/goose/honk_3", "pitch": 1.15 }
+    ]
+  },
+  "entity.lion_head_goose.death": {
+    "category": "neutral",
+    "subtitle": "subtitles.chaoshan_delight.goose_death",
+    "sounds": [
+      { "name": "chaoshan_delight:entity/goose/honk_1", "pitch": 1.4, "volume": 0.9 }
+    ]
+  },
+  "entity.lion_head_goose.gosling_ambient": {
+    "category": "neutral",
+    "subtitle": "subtitles.chaoshan_delight.gosling_ambient",
+    "sounds": [
+      "chaoshan_delight:entity/goose/gosling_1",
+      "chaoshan_delight:entity/goose/gosling_2"
+    ]
+  },
+  "entity.lion_head_goose.gosling_hurt": {
+    "category": "neutral",
+    "subtitle": "subtitles.chaoshan_delight.gosling_hurt",
+    "sounds": [
+      { "name": "chaoshan_delight:entity/goose/gosling_1", "pitch": 1.15 },
+      { "name": "chaoshan_delight:entity/goose/gosling_2", "pitch": 1.15 }
+    ]
+  },
+  "entity.lion_head_goose.gosling_death": {
+    "category": "neutral",
+    "subtitle": "subtitles.chaoshan_delight.gosling_death",
+    "sounds": [
+      { "name": "chaoshan_delight:entity/goose/gosling_1", "pitch": 1.35, "volume": 0.85 },
+      { "name": "chaoshan_delight:entity/goose/gosling_2", "pitch": 1.35, "volume": 0.85 }
+    ]
+  }
+}
