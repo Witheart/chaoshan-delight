@@ -1,5 +1,6 @@
 package com.witheart.chaoshandelight.entity;
 
+import com.witheart.chaoshandelight.ChaoshanDelight;
 import com.witheart.chaoshandelight.registry.ModEntities;
 import com.witheart.chaoshandelight.registry.ModItems;
 import net.minecraft.core.BlockPos;
@@ -17,6 +18,7 @@ import net.minecraft.util.TimeUtil;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.AgeableMob;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.NeutralMob;
@@ -41,6 +43,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.jetbrains.annotations.Nullable;
 
@@ -52,6 +55,8 @@ import java.util.UUID;
 public class LionHeadGooseEntity extends Animal implements NeutralMob {
     private static final TagKey<Item> FORGE_SEEDS =
             ItemTags.create(new ResourceLocation("forge", "seeds"));
+    private static final TagKey<Item> GOOSE_TEMPT_ITEMS =
+            ItemTags.create(new ResourceLocation(ChaoshanDelight.MOD_ID, "goose_tempt_items"));
     private static final ResourceLocation FD_RICE =
             new ResourceLocation("farmersdelight", "rice");
     private static final ResourceLocation FD_CABBAGE_LEAF =
@@ -59,9 +64,13 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
 
     private static final EntityDataAccessor<Integer> DATA_REMAINING_ANGER_TIME =
             SynchedEntityData.defineId(LionHeadGooseEntity.class, EntityDataSerializers.INT);
+    private static final EntityDataAccessor<Integer> DATA_WING_FLAP_TICKS =
+            SynchedEntityData.defineId(LionHeadGooseEntity.class, EntityDataSerializers.INT);
     private static final UniformInt PERSISTENT_ANGER_TIME = TimeUtil.rangeOfSeconds(20, 39);
 
     public int eggTime = this.random.nextInt(6000) + 6000;
+    private int idleFlapCooldown = 140 + this.random.nextInt(180);
+    private int angryHonkCooldown = 0;
     @Nullable
     private UUID persistentAngerTarget;
 
@@ -81,6 +90,7 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
     protected void defineSynchedData() {
         super.defineSynchedData();
         this.entityData.define(DATA_REMAINING_ANGER_TIME, 0);
+        this.entityData.define(DATA_WING_FLAP_TICKS, 0);
     }
 
     @Override
@@ -89,12 +99,7 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
         this.goalSelector.addGoal(1, new GooseMeleeAttackGoal(this));
         this.goalSelector.addGoal(2, new GooseBabyPanicGoal(this));
         this.goalSelector.addGoal(3, new BreedGoal(this, 1.0D));
-        this.goalSelector.addGoal(4, new TemptGoal(
-                this,
-                1.1D,
-                Ingredient.of(FORGE_SEEDS),
-                false
-        ));
+        this.goalSelector.addGoal(4, new TemptGoal(this, 1.1D, Ingredient.of(GOOSE_TEMPT_ITEMS), false));
         this.goalSelector.addGoal(5, new FollowParentGoal(this, 1.1D));
         this.goalSelector.addGoal(6, new WaterAvoidingRandomStrollGoal(this, 1.0D));
         this.goalSelector.addGoal(7, new LookAtPlayerGoal(this, Player.class, 6.0F));
@@ -107,14 +112,83 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
     @Override
     public void aiStep() {
         super.aiStep();
+        Vec3 delta = this.getDeltaMovement();
+        if (!this.onGround() && delta.y < 0.0D) {
+            this.setDeltaMovement(delta.multiply(1.0D, 0.6D, 1.0D));
+        }
         if (!this.level().isClientSide) {
             this.updatePersistentAnger((ServerLevel) this.level(), true);
+
+            int flapTicks = this.getWingFlapTicks();
+            if (flapTicks > 0) {
+                this.entityData.set(DATA_WING_FLAP_TICKS, flapTicks - 1);
+            }
+
+            if (!this.isBaby() && this.isAngry()) {
+                if (this.getWingFlapTicks() <= 4) {
+                    this.triggerWingFlap(20);
+                }
+                if (--this.angryHonkCooldown <= 0) {
+                    this.playSound(
+                            SoundEvents.CHICKEN_AMBIENT,
+                            0.95F,
+                            0.52F + this.random.nextFloat() * 0.12F
+                    );
+                    this.angryHonkCooldown = 35;
+                }
+            } else {
+                this.angryHonkCooldown = 0;
+                if (this.onGround() && --this.idleFlapCooldown <= 0) {
+                    this.triggerWingFlap(22 + this.random.nextInt(14));
+                    this.idleFlapCooldown = 160 + this.random.nextInt(200);
+                }
+            }
+
             if (this.isAlive() && !this.isBaby() && --this.eggTime <= 0) {
                 this.playSound(SoundEvents.CHICKEN_EGG, 1.0F, (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 0.75F);
                 this.spawnAtLocation(ModItems.GOOSE_EGG.get());
+                this.triggerWingFlap(26);
                 this.eggTime = this.random.nextInt(6000) + 6000;
             }
         }
+    }
+
+    public int getWingFlapTicks() {
+        return this.entityData.get(DATA_WING_FLAP_TICKS);
+    }
+
+    public boolean isFlappingWings() {
+        return this.getWingFlapTicks() > 0;
+    }
+
+    public void triggerWingFlap(int ticks) {
+        if (!this.level().isClientSide) {
+            int next = Math.max(this.getWingFlapTicks(), ticks);
+            this.entityData.set(DATA_WING_FLAP_TICKS, next);
+            this.playSound(
+                    SoundEvents.PARROT_FLY,
+                    0.55F,
+                    this.isBaby() ? 1.25F : 0.75F
+            );
+        }
+    }
+
+    @Override
+    public boolean hurt(DamageSource source, float amount) {
+        boolean result = super.hurt(source, amount);
+        if (result && !this.level().isClientSide) {
+            this.triggerWingFlap(30);
+        }
+        return result;
+    }
+
+    @Override
+    public boolean doHurtTarget(Entity target) {
+        boolean hit = super.doHurtTarget(target);
+        if (!this.level().isClientSide) {
+            this.triggerWingFlap(30);
+        }
+        return hit;
     }
 
     @Override

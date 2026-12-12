@@ -15,6 +15,10 @@ public class LionHeadGooseRenderer extends MobRenderer<LionHeadGooseEntity, Lion
             ChaoshanDelight.MOD_ID,
             "textures/entity/lion_head_goose.png"
     );
+    private static final ResourceLocation BABY_TEXTURE = new ResourceLocation(
+            ChaoshanDelight.MOD_ID,
+            "textures/entity/lion_head_goose_baby.png"
+    );
 
     public LionHeadGooseRenderer(EntityRendererProvider.Context context) {
         super(context, new LionHeadGooseModel(context.bakeLayer(LionHeadGooseModel.LAYER_LOCATION)), 0.5F);
@@ -22,6 +26,6 @@ public class LionHeadGooseRenderer extends MobRenderer<LionHeadGooseEntity, Lion
 
     @Override
     public ResourceLocation getTextureLocation(LionHeadGooseEntity entity) {
-        return TEXTURE;
+        return entity.isBaby() ? BABY_TEXTURE : TEXTURE;
     }
 }

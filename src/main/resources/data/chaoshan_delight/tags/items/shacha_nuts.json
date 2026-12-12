@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "vintagedelight:peanut",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:roasted_peanut",
+      "required": false
+    },
+    {
+      "id": "#forge:nuts",
+      "required": false
+    },
+    "#forge:seeds"
+  ]
+}

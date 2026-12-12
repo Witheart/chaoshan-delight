@@ -7,13 +7,13 @@
   "experience": 1.0,
   "ingredients": [
     {
-      "tag": "minecraft:leaves"
+      "tag": "chaoshan_delight:tea_leaves"
     },
     {
-      "tag": "minecraft:leaves"
+      "tag": "chaoshan_delight:tea_leaves"
     },
     {
-      "item": "minecraft:sugar"
+      "tag": "chaoshan_delight:tea_leaves"
     }
   ],
   "recipe_book_tab": "drinks",

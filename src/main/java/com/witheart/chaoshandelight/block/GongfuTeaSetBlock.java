@@ -98,7 +98,7 @@ public class GongfuTeaSetBlock extends Block {
         if (!level.isClientSide) {
             player.removeEffect(MobEffects.CONFUSION);
             player.removeEffect(ModEffects.STICKY_TEETH.get());
-            player.getFoodData().eat(2, 0.6F);
+            player.getFoodData().eat(1, 0.6F);
             player.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, 2400, 0));
             MobEffect comfort = ForgeRegistries.MOB_EFFECTS.getValue(FD_COMFORT);
             if (comfort != null) {

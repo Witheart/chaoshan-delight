@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:spices",
+      "required": false
+    },
+    {
+      "id": "vintagedelight:salt_dust",
+      "required": false
+    },
+    "minecraft:dried_kelp",
+    "minecraft:sugar_cane",
+    "#forge:seeds"
+  ]
+}

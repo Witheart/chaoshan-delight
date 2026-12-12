@@ -10,13 +10,13 @@
       "item": "farmersdelight:onion"
     },
     {
-      "item": "minecraft:dried_kelp"
+      "tag": "chaoshan_delight:shacha_seafood"
+    },
+    {
+      "tag": "chaoshan_delight:shacha_nuts"
     },
     {
       "item": "minecraft:sugar"
-    },
-    {
-      "item": "minecraft:brown_mushroom"
     }
   ],
   "recipe_book_tab": "misc",

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dried_kelp",
+    "#forge:raw_fishes",
+    {
+      "id": "crabbersdelight:shrimp",
+      "required": false
+    },
+    {
+      "id": "oceanic_delight:shrimp",
+      "required": false
+    }
+  ]
+}

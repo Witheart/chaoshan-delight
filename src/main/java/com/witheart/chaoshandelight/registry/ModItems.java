@@ -132,8 +132,8 @@ public final class ModItems {
             () -> new ChaoshanFoodItem(
                     new Item.Properties()
                             .food(new FoodProperties.Builder()
-                                    .nutrition(8)
-                                    .saturationMod(0.8F)
+                                    .nutrition(9)
+                                    .saturationMod(0.85F)
                                     .effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 200, 0), 1.0F)
                                     .build()),
                     null,
@@ -150,8 +150,8 @@ public final class ModItems {
                             .stacksTo(16)
                             .craftRemainder(Items.BOWL)
                             .food(new FoodProperties.Builder()
-                                    .nutrition(14)
-                                    .saturationMod(1.0F)
+                                    .nutrition(9)
+                                    .saturationMod(0.85F)
                                     .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_BOOST, 3600, 0), 1.0F)
                                     .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 3600, 0), 1.0F)
                                     .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 0.25F)
@@ -160,6 +160,17 @@ public final class ModItems {
                     3600,
                     0,
                     "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood"
+            )
+    );
+
+    public static final RegistryObject<Item> GOOSE_CARCASS = ITEMS.register(
+            "goose_carcass",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().stacksTo(1),
+                    null,
+                    0,
+                    0,
+                    "tooltip.chaoshan_delight.goose_carcass"
             )
     );
 
@@ -172,7 +183,7 @@ public final class ModItems {
             "braised_goose",
             () -> new ChaoshanFoodItem(
                     new Item.Properties().food(
-                            new FoodProperties.Builder().nutrition(12).saturationMod(0.95F).meat().build()
+                            new FoodProperties.Builder().nutrition(10).saturationMod(0.9F).meat().build()
                     ),
                     null,
                     3600,
@@ -220,7 +231,7 @@ public final class ModItems {
             "xiao_mi",
             () -> new ChaoshanFoodItem(
                     new Item.Properties().food(
-                            new FoodProperties.Builder().nutrition(7).saturationMod(0.8F).fast().build()
+                            new FoodProperties.Builder().nutrition(6).saturationMod(0.75F).fast().build()
                     ),
                     null,
                     1200,
@@ -240,7 +251,7 @@ public final class ModItems {
                     new Item.Properties()
                             .stacksTo(16)
                             .craftRemainder(Items.BOWL)
-                            .food(new FoodProperties.Builder().nutrition(14).saturationMod(1.0F).build()),
+                            .food(new FoodProperties.Builder().nutrition(12).saturationMod(0.95F).build()),
                     Items.BOWL,
                     4800,
                     4800,
@@ -337,7 +348,7 @@ public final class ModItems {
             "radish_cake",
             () -> new ChaoshanFoodItem(
                     new Item.Properties().food(
-                            new FoodProperties.Builder().nutrition(8).saturationMod(0.8F).build()
+                            new FoodProperties.Builder().nutrition(7).saturationMod(0.75F).build()
                     ),
                     null,
                     1800,
@@ -376,7 +387,7 @@ public final class ModItems {
             "chaoshan_pork_roll",
             () -> new ChaoshanFoodItem(
                     new Item.Properties().food(
-                            new FoodProperties.Builder().nutrition(10).saturationMod(0.85F).meat().build()
+                            new FoodProperties.Builder().nutrition(8).saturationMod(0.8F).meat().build()
                     ),
                     null,
                     2400,
@@ -390,8 +401,8 @@ public final class ModItems {
             () -> new ChaoshanFoodItem(
                     new Item.Properties().food(
                             new FoodProperties.Builder()
-                                    .nutrition(9)
-                                    .saturationMod(0.8F)
+                                    .nutrition(7)
+                                    .saturationMod(0.75F)
                                     .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 1200, 0), 1.0F)
                                     .build()
                     ),
@@ -427,7 +438,7 @@ public final class ModItems {
                     new Item.Properties()
                             .stacksTo(16)
                             .craftRemainder(Items.GLASS_BOTTLE)
-                            .food(new FoodProperties.Builder().nutrition(2).saturationMod(0.6F).alwaysEat().build()),
+                            .food(new FoodProperties.Builder().nutrition(1).saturationMod(0.6F).alwaysEat().build()),
                     2400,
                     0,
                     2400,
@@ -441,7 +452,7 @@ public final class ModItems {
                     new Item.Properties()
                             .stacksTo(16)
                             .craftRemainder(Items.GLASS_BOTTLE)
-                            .food(new FoodProperties.Builder().nutrition(3).saturationMod(0.7F).alwaysEat().build()),
+                            .food(new FoodProperties.Builder().nutrition(2).saturationMod(0.65F).alwaysEat().build()),
                     2400,
                     1200,
                     3000,

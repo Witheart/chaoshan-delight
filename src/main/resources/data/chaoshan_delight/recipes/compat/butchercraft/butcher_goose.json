@@ -1,0 +1,325 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "butchercraft"
+        }
+      ],
+      "recipe": {
+        "type": "butchercraft:butcher_block",
+        "carcass": {
+          "item": "chaoshan_delight:goose_carcass"
+        },
+        "group": "",
+        "jei": [
+          {
+            "item": "butchercraft:blood_fluid_bottle"
+          },
+          {
+            "item": "minecraft:feather"
+          },
+          {
+            "item": "butchercraft:heart"
+          },
+          {
+            "item": "butchercraft:liver"
+          },
+          {
+            "item": "butchercraft:stomach"
+          },
+          {
+            "item": "butchercraft:fat"
+          },
+          {
+            "item": "chaoshan_delight:raw_goose"
+          }
+        ],
+        "tools": [
+          {
+            "count": 1,
+            "damage": true,
+            "loot_table": "butchercraft:butcherblock/blood_bottle",
+            "models": [
+              {
+                "IsBlock": true,
+                "animation": {
+                  "location": { "x": { "speed": 1.0 } },
+                  "rotation": {},
+                  "scale": {
+                    "x": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "y": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "z": { "max": 1.0, "min": 1.0, "speed": 1.0 }
+                  }
+                },
+                "location": "chaoshan_delight:meathook/goose"
+              },
+              {
+                "animation": {
+                  "location": {
+                    "x": { "max": 8.0, "min": -8.0 },
+                    "y": { "max": 8.0, "min": -8.0 },
+                    "z": { "max": 8.0, "min": -8.0 }
+                  },
+                  "rotation": {
+                    "z": { "loop": true, "max": 45.0, "min": -45.0, "pingpong": true, "speed": 0.05 }
+                  },
+                  "scale": {
+                    "x": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "y": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "z": { "max": 0.5, "min": -0.5, "speed": 1.0 }
+                  }
+                },
+                "location": "minecraft:glass_bottle"
+              }
+            ],
+            "tool": { "item": "minecraft:glass_bottle" },
+            "uses": 1
+          },
+          {
+            "count": 1,
+            "damage": true,
+            "loot_table": "butchercraft:butcherblock/blood_bottle",
+            "models": [
+              {
+                "IsBlock": true,
+                "animation": {
+                  "location": { "x": { "speed": 1.0 } },
+                  "rotation": {},
+                  "scale": {
+                    "x": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "y": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "z": { "max": 1.0, "min": 1.0, "speed": 1.0 }
+                  }
+                },
+                "location": "chaoshan_delight:meathook/goose"
+              },
+              {
+                "animation": {
+                  "location": {
+                    "x": { "max": 8.0, "min": -8.0 },
+                    "y": { "max": 8.0, "min": -8.0 },
+                    "z": { "max": 8.0, "min": -8.0 }
+                  },
+                  "rotation": {
+                    "z": { "loop": true, "max": 45.0, "min": -45.0, "pingpong": true, "speed": 0.05 }
+                  },
+                  "scale": {
+                    "x": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "y": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "z": { "max": 0.5, "min": -0.5, "speed": 1.0 }
+                  }
+                },
+                "location": "minecraft:glass_bottle"
+              }
+            ],
+            "tool": { "item": "minecraft:glass_bottle" },
+            "uses": 1
+          },
+          {
+            "count": 1,
+            "damage": true,
+            "loot_table": "chaoshan_delight:butcherblock/pluck_goose",
+            "models": [
+              {
+                "IsBlock": true,
+                "animation": {
+                  "location": { "x": { "speed": 1.0 } },
+                  "rotation": {},
+                  "scale": {
+                    "x": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "y": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "z": { "max": 1.0, "min": 1.0, "speed": 1.0 }
+                  }
+                },
+                "location": "chaoshan_delight:meathook/goose"
+              },
+              {
+                "animation": {
+                  "location": {
+                    "x": { "max": 8.0, "min": -8.0 },
+                    "y": { "max": 8.0, "min": -8.0 },
+                    "z": { "max": 8.0, "min": -8.0 }
+                  },
+                  "rotation": {
+                    "z": { "loop": true, "max": 45.0, "min": -45.0, "pingpong": true, "speed": 0.05 }
+                  },
+                  "scale": {
+                    "x": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "y": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "z": { "max": 0.5, "min": -0.5, "speed": 1.0 }
+                  }
+                },
+                "location": "minecraft:shears"
+              }
+            ],
+            "tool": { "tag": "forge:shears" },
+            "uses": 1
+          },
+          {
+            "count": 1,
+            "damage": true,
+            "loot_table": "chaoshan_delight:butcherblock/pluck_goose",
+            "models": [
+              {
+                "IsBlock": true,
+                "animation": {
+                  "location": { "x": { "speed": 1.0 } },
+                  "rotation": {},
+                  "scale": {
+                    "x": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "y": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "z": { "max": 1.0, "min": 1.0, "speed": 1.0 }
+                  }
+                },
+                "location": "chaoshan_delight:meathook/goose"
+              },
+              {
+                "animation": {
+                  "location": {
+                    "x": { "max": 8.0, "min": -8.0 },
+                    "y": { "max": 8.0, "min": -8.0 },
+                    "z": { "max": 8.0, "min": -8.0 }
+                  },
+                  "rotation": {
+                    "z": { "loop": true, "max": 45.0, "min": -45.0, "pingpong": true, "speed": 0.05 }
+                  },
+                  "scale": {
+                    "x": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "y": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "z": { "max": 0.5, "min": -0.5, "speed": 1.0 }
+                  }
+                },
+                "location": "minecraft:shears"
+              }
+            ],
+            "tool": { "tag": "forge:shears" },
+            "uses": 1
+          },
+          {
+            "count": 1,
+            "damage": true,
+            "loot_table": "chaoshan_delight:butcherblock/pluck_goose",
+            "models": [
+              {
+                "IsBlock": true,
+                "animation": {
+                  "location": { "x": { "speed": 1.0 } },
+                  "rotation": {},
+                  "scale": {
+                    "x": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "y": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "z": { "max": 1.0, "min": 1.0, "speed": 1.0 }
+                  }
+                },
+                "location": "chaoshan_delight:meathook/goose"
+              },
+              {
+                "animation": {
+                  "location": {
+                    "x": { "max": 8.0, "min": -8.0 },
+                    "y": { "max": 8.0, "min": -8.0 },
+                    "z": { "max": 8.0, "min": -8.0 }
+                  },
+                  "rotation": {
+                    "z": { "loop": true, "max": 45.0, "min": -45.0, "pingpong": true, "speed": 0.05 }
+                  },
+                  "scale": {
+                    "x": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "y": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "z": { "max": 0.5, "min": -0.5, "speed": 1.0 }
+                  }
+                },
+                "location": "minecraft:shears"
+              }
+            ],
+            "tool": { "tag": "forge:shears" },
+            "uses": 1
+          },
+          {
+            "count": 1,
+            "damage": true,
+            "loot_table": "chaoshan_delight:butcherblock/pluck_goose",
+            "models": [
+              {
+                "IsBlock": true,
+                "animation": {
+                  "location": { "x": { "speed": 1.0 } },
+                  "rotation": {},
+                  "scale": {
+                    "x": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "y": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "z": { "max": 1.0, "min": 1.0, "speed": 1.0 }
+                  }
+                },
+                "location": "chaoshan_delight:meathook/goose"
+              },
+              {
+                "animation": {
+                  "location": {
+                    "x": { "max": 8.0, "min": -8.0 },
+                    "y": { "max": 8.0, "min": -8.0 },
+                    "z": { "max": 8.0, "min": -8.0 }
+                  },
+                  "rotation": {
+                    "z": { "loop": true, "max": 45.0, "min": -45.0, "pingpong": true, "speed": 0.05 }
+                  },
+                  "scale": {
+                    "x": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "y": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "z": { "max": 0.5, "min": -0.5, "speed": 1.0 }
+                  }
+                },
+                "location": "minecraft:shears"
+              }
+            ],
+            "tool": { "tag": "forge:shears" },
+            "uses": 1
+          },
+          {
+            "count": 1,
+            "damage": true,
+            "loot_table": "chaoshan_delight:butcherblock/deoffal_goose",
+            "models": [
+              {
+                "IsBlock": true,
+                "animation": {
+                  "location": { "x": { "speed": 1.0 } },
+                  "rotation": {},
+                  "scale": {
+                    "x": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "y": { "max": 1.0, "min": 1.0, "speed": 1.0 },
+                    "z": { "max": 1.0, "min": 1.0, "speed": 1.0 }
+                  }
+                },
+                "location": "chaoshan_delight:meathook/goose_plucked"
+              },
+              {
+                "animation": {
+                  "location": {
+                    "x": { "max": 8.0, "min": -8.0 },
+                    "y": { "max": 8.0, "min": -8.0 },
+                    "z": { "max": 8.0, "min": -8.0 }
+                  },
+                  "rotation": {
+                    "z": { "loop": true, "max": 45.0, "min": -45.0, "pingpong": true, "speed": 0.05 }
+                  },
+                  "scale": {
+                    "x": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "y": { "max": 0.5, "min": -0.5, "speed": 1.0 },
+                    "z": { "max": 0.5, "min": -0.5, "speed": 1.0 }
+                  }
+                },
+                "location": "butchercraft:gut_knife"
+              }
+            ],
+            "tool": { "item": "butchercraft:gut_knife" },
+            "uses": 6
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "chaoshan_delight:goose_carcass"
+    }
+  ],
+  "result": [
+    {
+      "item": "chaoshan_delight:raw_goose",
+      "count": 2
+    },
+    {
+      "item": "minecraft:feather",
+      "count": 4
+    }
+  ],
+  "tool": {
+    "tag": "forge:shears"
+  }
+}

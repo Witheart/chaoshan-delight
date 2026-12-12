@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:leaves",
+    {
+      "id": "farmersrespite:green_tea_leaves",
+      "required": false
+    },
+    {
+      "id": "farmersrespite:yellow_tea_leaves",
+      "required": false
+    },
+    {
+      "id": "farmersrespite:black_tea_leaves",
+      "required": false
+    }
+  ]
+}

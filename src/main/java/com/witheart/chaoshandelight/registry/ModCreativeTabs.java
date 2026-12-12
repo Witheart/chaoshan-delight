@@ -40,6 +40,7 @@ public final class ModCreativeTabs {
                         // Lion-Head Goose
                         output.accept(ModItems.LION_HEAD_GOOSE_SPAWN_EGG.get());
                         output.accept(ModItems.GOOSE_EGG.get());
+                        output.accept(ModItems.GOOSE_CARCASS.get());
                         output.accept(ModItems.RAW_GOOSE.get());
                         output.accept(ModItems.BRAISED_GOOSE.get());
 

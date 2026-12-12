@@ -27,7 +27,15 @@ public class LionHeadGooseModel extends AgeableListModel<LionHeadGooseEntity> {
 
     private final ModelPart head;
     private final ModelPart neckLower;
+    private final ModelPart neckUpper;
     private final ModelPart headPivot;
+    private final ModelPart beakLower;
+    private final ModelPart cheekLeft;
+    private final ModelPart cheekRight;
+    private final ModelPart lionKnobBase;
+    private final ModelPart lionKnobCrest;
+    private final ModelPart dewlapUpper;
+    private final ModelPart dewlapLower;
     private final ModelPart body;
     private final ModelPart leftWing;
     private final ModelPart rightWing;
@@ -38,8 +46,15 @@ public class LionHeadGooseModel extends AgeableListModel<LionHeadGooseEntity> {
         super(true, 10.5F, 2.0F);
         this.head = root.getChild("head");
         this.neckLower = this.head.getChild("neck_lower");
-        ModelPart neckUpper = this.neckLower.getChild("neck_upper");
-        this.headPivot = neckUpper.getChild("head_pivot");
+        this.neckUpper = this.neckLower.getChild("neck_upper");
+        this.headPivot = this.neckUpper.getChild("head_pivot");
+        this.beakLower = this.headPivot.getChild("beak_lower");
+        this.cheekLeft = this.headPivot.getChild("cheek_left");
+        this.cheekRight = this.headPivot.getChild("cheek_right");
+        this.lionKnobBase = this.headPivot.getChild("lion_knob_base");
+        this.lionKnobCrest = this.headPivot.getChild("lion_knob_crest");
+        this.dewlapUpper = this.headPivot.getChild("dewlap_upper");
+        this.dewlapLower = this.headPivot.getChild("dewlap_lower");
         this.body = root.getChild("body");
         this.leftWing = root.getChild("left_wing");
         this.rightWing = root.getChild("right_wing");
@@ -217,13 +232,58 @@ public class LionHeadGooseModel extends AgeableListModel<LionHeadGooseEntity> {
             float netHeadYaw,
             float headPitch
     ) {
-        this.neckLower.xRot = 0.22F + Mth.sin(ageInTicks * 0.08F) * 0.04F;
+        boolean baby = entity.isBaby();
+        this.cheekLeft.visible = !baby;
+        this.cheekRight.visible = !baby;
+        this.lionKnobBase.visible = !baby;
+        this.lionKnobCrest.visible = !baby;
+        this.dewlapUpper.visible = !baby;
+        this.dewlapLower.visible = !baby;
+
         this.headPivot.xRot = 0.03F + headPitch * ((float) Math.PI / 180.0F);
         this.headPivot.yRot = netHeadYaw * ((float) Math.PI / 180.0F);
         this.leftLeg.xRot = Mth.cos(limbSwing * 0.6662F) * 1.15F * limbSwingAmount;
         this.rightLeg.xRot = Mth.cos(limbSwing * 0.6662F + (float) Math.PI) * 1.15F * limbSwingAmount;
-        float wingFlap = entity.onGround() ? 0.0F : (Mth.sin(ageInTicks * 0.6F) * 0.5F + 0.5F);
-        this.leftWing.zRot = -wingFlap;
-        this.rightWing.zRot = wingFlap;
+
+        boolean angryCharge = !baby && entity.isAngry();
+        boolean airborne = !entity.onGround();
+        boolean flapping = entity.isFlappingWings();
+
+        if (angryCharge) {
+            this.neckLower.xRot = 0.72F;
+            this.neckUpper.xRot = -0.35F;
+            this.beakLower.xRot = 0.22F + Mth.abs(Mth.sin(ageInTicks * 0.55F)) * 0.20F;
+            float flap = 1.05F + Mth.sin(ageInTicks * 1.15F) * 0.48F;
+            this.leftWing.zRot = -flap;
+            this.rightWing.zRot = flap;
+            this.leftWing.yRot = -0.26F;
+            this.rightWing.yRot = 0.26F;
+        } else if (airborne) {
+            this.neckLower.xRot = 0.30F;
+            this.neckUpper.xRot = -0.25F;
+            this.beakLower.xRot = 0.0F;
+            float flap = 1.15F + Mth.sin(ageInTicks * 1.05F) * 0.50F;
+            this.leftWing.zRot = -flap;
+            this.rightWing.zRot = flap;
+            this.leftWing.yRot = -0.15F;
+            this.rightWing.yRot = 0.15F;
+        } else if (flapping) {
+            this.neckLower.xRot = 0.28F + Mth.sin(ageInTicks * 0.6F) * 0.06F;
+            this.neckUpper.xRot = -0.22F;
+            this.beakLower.xRot = 0.12F;
+            float flap = 0.92F + Mth.sin(ageInTicks * 1.35F) * 0.46F;
+            this.leftWing.zRot = -flap;
+            this.rightWing.zRot = flap;
+            this.leftWing.yRot = -0.20F;
+            this.rightWing.yRot = 0.20F;
+        } else {
+            this.neckLower.xRot = 0.22F + Mth.sin(ageInTicks * 0.08F) * 0.04F;
+            this.neckUpper.xRot = -0.25F;
+            this.beakLower.xRot = 0.0F;
+            this.leftWing.zRot = 0.0F;
+            this.rightWing.zRot = 0.0F;
+            this.leftWing.yRot = 0.0F;
+            this.rightWing.yRot = 0.0F;
+        }
     }
 }

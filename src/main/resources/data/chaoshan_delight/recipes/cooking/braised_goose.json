@@ -14,11 +14,14 @@
     },
     {
       "item": "minecraft:sugar"
+    },
+    {
+      "tag": "chaoshan_delight:braised_spices"
     }
   ],
   "recipe_book_tab": "meals",
   "result": {
     "item": "chaoshan_delight:braised_goose",
-    "count": 1
+    "count": 2
   }
 }
