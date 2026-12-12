@@ -71,6 +71,7 @@ public final class ModBlocks {
 
     private static final VoxelShape BOWL_TALL_SHAPE = Block.box(3.5D, 0.0D, 3.5D, 12.5D, 5.2D, 12.5D);
     private static final VoxelShape BOWL_SHALLOW_SHAPE = Block.box(3.5D, 0.0D, 3.5D, 12.5D, 4.4D, 12.5D);
+    private static final VoxelShape WIDE_RICE_BOWL_SHAPE = Block.box(2.8D, 0.0D, 2.8D, 13.2D, 4.4D, 13.2D);
     private static final VoxelShape PLATE_OVAL_SHAPE = Block.box(1.5D, 0.0D, 3.0D, 14.5D, 2.8D, 13.0D);
     private static final VoxelShape SHACHA_JAR_SHAPE = Block.box(5.0D, 0.0D, 5.0D, 11.0D, 7.0D, 11.0D);
     private static final VoxelShape FISH_SAUCE_SHAPE = Block.box(5.5D, 0.0D, 5.5D, 10.5D, 10.2D, 10.5D);
@@ -121,6 +122,9 @@ public final class ModBlocks {
     );
     public static final RegistryObject<Block> PLACED_YASHIXIANG_LEMON_TEA = registerPlaced(
             "placed_yashixiang_lemon_tea", LEMON_TEA_SHAPE, ModItems.YASHIXIANG_LEMON_TEA, false, 0.72D, SoundType.GLASS, MapColor.COLOR_YELLOW
+    );
+    public static final RegistryObject<Block> PLACED_LONGJIANG_PORK_TROTTER_RICE = registerPlaced(
+            "placed_longjiang_pork_trotter_rice", WIDE_RICE_BOWL_SHAPE, ModItems.LONGJIANG_PORK_TROTTER_RICE, true, 0.30D, SoundType.DECORATED_POT, MapColor.QUARTZ
     );
 
     private static RegistryObject<Block> registerPlaced(

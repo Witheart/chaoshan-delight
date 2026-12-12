@@ -32,6 +32,7 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.CLEAR_BEEF_MEATBALL_KWAY_TEOW_SOUP.get());
                         output.accept(ModItems.SHACHA_KWAY_TEOW.get());
                         output.accept(ModItems.CHAOSHAN_PORK_RICE_VERMICELLI.get());
+                        output.accept(ModItems.LONGJIANG_PORK_TROTTER_RICE.get());
 
                         // Condiments
                         output.accept(ModItems.SHACHA_SAUCE.get());

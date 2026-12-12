@@ -433,6 +433,20 @@ public final class ModItems {
             ).placeable(ModBlocks.PLACED_CHAOSHAN_PORK_RICE_VERMICELLI)
     );
 
+    public static final RegistryObject<Item> LONGJIANG_PORK_TROTTER_RICE = ITEMS.register(
+            "longjiang_pork_trotter_rice",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder().nutrition(14).saturationMod(0.95F).meat().build()),
+                    Items.BOWL,
+                    4800,
+                    4800,
+                    "tooltip.chaoshan_delight.longjiang_pork_trotter_rice"
+            ).placeable(ModBlocks.PLACED_LONGJIANG_PORK_TROTTER_RICE)
+    );
+
     public static final RegistryObject<Item> GOOSE_EGG = ITEMS.register(
             "goose_egg",
             () -> new GooseEggItem(new Item.Properties().stacksTo(16))

@@ -1,0 +1,29 @@
+{
+  "parent": "chaoshan_delight:root",
+  "display": {
+    "icon": {
+      "item": "chaoshan_delight:longjiang_pork_trotter_rice"
+    },
+    "title": {
+      "translate": "advancement.chaoshan_delight.mans_romance.title"
+    },
+    "description": {
+      "translate": "advancement.chaoshan_delight.mans_romance.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "ate_longjiang_pork_trotter_rice": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "chaoshan_delight:longjiang_pork_trotter_rice"
+          ]
+        }
+      }
+    }
+  }
+}

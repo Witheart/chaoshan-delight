@@ -136,6 +136,11 @@ public final class ModServerEvents {
                     new ItemStack(ModItems.BRAISED_GOOSE.get(), 2),
                     8, 10, 0.05F
             ));
+            event.getTrades().get(3).add(new BasicItemListing(
+                    new ItemStack(Items.EMERALD, 3),
+                    new ItemStack(ModItems.LONGJIANG_PORK_TROTTER_RICE.get(), 1),
+                    8, 10, 0.05F
+            ));
             event.getTrades().get(4).add(new BasicItemListing(
                     new ItemStack(Items.EMERALD, 10),
                     new ItemStack(ModItems.CHAOSHAN_BEEF_HOTPOT.get(), 1),
