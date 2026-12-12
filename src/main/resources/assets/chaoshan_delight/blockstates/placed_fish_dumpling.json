@@ -1,0 +1,19 @@
+﻿{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "chaoshan_delight:block/placed_fish_dumpling"
+                                      },
+                     "facing=east":  {
+                                         "model":  "chaoshan_delight:block/placed_fish_dumpling",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "chaoshan_delight:block/placed_fish_dumpling",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "chaoshan_delight:block/placed_fish_dumpling",
+                                         "y":  270
+                                     }
+                 }
+}

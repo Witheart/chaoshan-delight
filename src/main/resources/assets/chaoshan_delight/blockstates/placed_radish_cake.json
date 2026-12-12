@@ -1,0 +1,19 @@
+﻿{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "chaoshan_delight:block/placed_radish_cake"
+                                      },
+                     "facing=east":  {
+                                         "model":  "chaoshan_delight:block/placed_radish_cake",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "chaoshan_delight:block/placed_radish_cake",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "chaoshan_delight:block/placed_radish_cake",
+                                         "y":  270
+                                     }
+                 }
+}

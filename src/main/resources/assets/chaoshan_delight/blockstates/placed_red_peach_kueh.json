@@ -1,0 +1,19 @@
+﻿{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "chaoshan_delight:block/placed_red_peach_kueh"
+                                      },
+                     "facing=east":  {
+                                         "model":  "chaoshan_delight:block/placed_red_peach_kueh",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "chaoshan_delight:block/placed_red_peach_kueh",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "chaoshan_delight:block/placed_red_peach_kueh",
+                                         "y":  270
+                                     }
+                 }
+}

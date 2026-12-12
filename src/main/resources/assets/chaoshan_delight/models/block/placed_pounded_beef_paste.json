@@ -1,0 +1,1032 @@
+﻿{
+    "parent":  "minecraft:block/block",
+    "textures":  {
+                     "paste":  "chaoshan_delight:block/dish_raw_beef_paste",
+                     "particle":  "chaoshan_delight:block/claypot_coaster",
+                     "wood":  "chaoshan_delight:block/claypot_coaster"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      4.4,
+                                      0,
+                                      6.509
+                                  ],
+                         "to":  [
+                                    11.6,
+                                    0.75,
+                                    9.491
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.509,
+                                      0,
+                                      4.4
+                                  ],
+                         "to":  [
+                                    9.491,
+                                    0.75,
+                                    11.6
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      4.404,
+                                      0.002,
+                                      6.51
+                                  ],
+                         "to":  [
+                                    11.596,
+                                    0.748,
+                                    9.49
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         0,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      4.404,
+                                      0.004,
+                                      6.51
+                                  ],
+                         "to":  [
+                                    11.596,
+                                    0.746,
+                                    9.49
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         0,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      3.6,
+                                      0.75,
+                                      6.177
+                                  ],
+                         "to":  [
+                                    12.4,
+                                    1.35,
+                                    9.823
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.177,
+                                      0.75,
+                                      3.6
+                                  ],
+                         "to":  [
+                                    9.823,
+                                    1.35,
+                                    12.4
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      3.604,
+                                      0.752,
+                                      6.179
+                                  ],
+                         "to":  [
+                                    12.396,
+                                    1.348,
+                                    9.821
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         0.75,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      3.604,
+                                      0.754,
+                                      6.179
+                                  ],
+                         "to":  [
+                                    12.396,
+                                    1.346,
+                                    9.821
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         0.75,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.024,
+                                      1.15,
+                                      3.35
+                                  ],
+                         "to":  [
+                                    9.976,
+                                    2.75,
+                                    4.15
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.024,
+                                      1.15,
+                                      11.85
+                                  ],
+                         "to":  [
+                                    9.976,
+                                    2.75,
+                                    12.65
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      3.35,
+                                      1.15,
+                                      6.024
+                                  ],
+                         "to":  [
+                                    4.15,
+                                    2.75,
+                                    9.976
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      11.85,
+                                      1.15,
+                                      6.024
+                                  ],
+                         "to":  [
+                                    12.65,
+                                    2.75,
+                                    9.976
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.063,
+                                      1.153,
+                                      3.35
+                                  ],
+                         "to":  [
+                                    9.937,
+                                    2.747,
+                                    4.15
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         1.15,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.063,
+                                      1.153,
+                                      11.85
+                                  ],
+                         "to":  [
+                                    9.937,
+                                    2.747,
+                                    12.65
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         1.15,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      3.35,
+                                      1.153,
+                                      6.063
+                                  ],
+                         "to":  [
+                                    4.15,
+                                    2.747,
+                                    9.937
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         1.15,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      11.85,
+                                      1.153,
+                                      6.063
+                                  ],
+                         "to":  [
+                                    12.65,
+                                    2.747,
+                                    9.937
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         1.15,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "north":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#wood"
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#wood"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#wood"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#wood"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      4.3,
+                                      1.35,
+                                      6.467
+                                  ],
+                         "to":  [
+                                    11.7,
+                                    2.7,
+                                    9.533
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.467,
+                                      1.35,
+                                      4.3
+                                  ],
+                         "to":  [
+                                    9.533,
+                                    2.7,
+                                    11.7
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      4.304,
+                                      1.352,
+                                      6.469
+                                  ],
+                         "to":  [
+                                    11.696,
+                                    2.698,
+                                    9.531
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         1.35,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      4.304,
+                                      1.354,
+                                      6.469
+                                  ],
+                         "to":  [
+                                    11.696,
+                                    2.696,
+                                    9.531
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         1.35,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      5.25,
+                                      2.7,
+                                      6.861
+                                  ],
+                         "to":  [
+                                    10.75,
+                                    3.55,
+                                    9.139
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.861,
+                                      2.7,
+                                      5.25
+                                  ],
+                         "to":  [
+                                    9.139,
+                                    3.55,
+                                    10.75
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      5.253,
+                                      2.702,
+                                      6.862
+                                  ],
+                         "to":  [
+                                    10.747,
+                                    3.548,
+                                    9.138
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         2.7,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      5.253,
+                                      2.704,
+                                      6.862
+                                  ],
+                         "to":  [
+                                    10.747,
+                                    3.546,
+                                    9.138
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         2.7,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.35,
+                                      3.55,
+                                      7.317
+                                  ],
+                         "to":  [
+                                    9.65,
+                                    4.1,
+                                    8.683
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      7.317,
+                                      3.55,
+                                      6.35
+                                  ],
+                         "to":  [
+                                    8.683,
+                                    4.1,
+                                    9.65
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.352,
+                                      3.552,
+                                      7.317
+                                  ],
+                         "to":  [
+                                    9.648,
+                                    4.098,
+                                    8.683
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         3.55,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      6.352,
+                                      3.554,
+                                      7.317
+                                  ],
+                         "to":  [
+                                    9.648,
+                                    4.096,
+                                    8.683
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         3.55,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -45
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#paste"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#paste"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#paste"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#paste"
+                                                }
+                                   }
+                     }
+                 ]
+}

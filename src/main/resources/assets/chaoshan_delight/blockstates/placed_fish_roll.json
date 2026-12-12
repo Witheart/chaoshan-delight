@@ -1,0 +1,19 @@
+﻿{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "chaoshan_delight:block/placed_fish_roll"
+                                      },
+                     "facing=east":  {
+                                         "model":  "chaoshan_delight:block/placed_fish_roll",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "chaoshan_delight:block/placed_fish_roll",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "chaoshan_delight:block/placed_fish_roll",
+                                         "y":  270
+                                     }
+                 }
+}

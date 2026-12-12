@@ -24,12 +24,24 @@ public final class ModItems {
 
     public static final RegistryObject<Item> POUNDED_BEEF_PASTE = ITEMS.register(
             "pounded_beef_paste",
-            () -> new Item(new Item.Properties().food(rawMeatFood(2, 0.3F)))
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(rawMeatFood(2, 0.3F)),
+                    null,
+                    0,
+                    0,
+                    null
+            ).placeable(ModBlocks.PLACED_POUNDED_BEEF_PASTE)
     );
 
     public static final RegistryObject<Item> RAW_BEEF_MEATBALL = ITEMS.register(
             "raw_beef_meatball",
-            () -> new Item(new Item.Properties().food(rawMeatFood(2, 0.3F)))
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(rawMeatFood(2, 0.3F)),
+                    null,
+                    0,
+                    0,
+                    null
+            ).placeable(ModBlocks.PLACED_RAW_BEEF_MEATBALL)
     );
 
     public static final RegistryObject<Item> BEEF_MEATBALL = ITEMS.register(
@@ -47,7 +59,7 @@ public final class ModItems {
                     600,
                     0,
                     "tooltip.chaoshan_delight.beef_meatball"
-            )
+            ).placeable(ModBlocks.PLACED_BEEF_MEATBALL)
     );
 
     public static final RegistryObject<Item> SHACHA_SAUCE = ITEMS.register(
@@ -66,11 +78,15 @@ public final class ModItems {
 
     public static final RegistryObject<Item> KWAY_TEOW = ITEMS.register(
             "kway_teow",
-            () -> new Item(
+            () -> new ChaoshanFoodItem(
                     new Item.Properties().food(
                             new FoodProperties.Builder().nutrition(2).saturationMod(0.2F).build()
-                    )
-            )
+                    ),
+                    null,
+                    0,
+                    0,
+                    null
+            ).placeable(ModBlocks.PLACED_KWAY_TEOW)
     );
 
     public static final RegistryObject<Item> BEEF_MEATBALL_KWAY_TEOW_SOUP = ITEMS.register(
@@ -124,7 +140,7 @@ public final class ModItems {
                     2400,
                     1800,
                     "tooltip.chaoshan_delight.oyster_omelette"
-            )
+            ).placeable(ModBlocks.PLACED_OYSTER_OMELETTE)
     );
 
     public static final RegistryObject<Item> RED_PEACH_KUEH = ITEMS.register(
@@ -140,7 +156,7 @@ public final class ModItems {
                     0,
                     2400,
                     "tooltip.chaoshan_delight.red_peach_kueh"
-            )
+            ).placeable(ModBlocks.PLACED_RED_PEACH_KUEH)
     );
 
     public static final RegistryObject<Item> CHAOSHAN_RAW_MARINATED_SEAFOOD = ITEMS.register(
@@ -177,7 +193,13 @@ public final class ModItems {
 
     public static final RegistryObject<Item> RAW_GOOSE = ITEMS.register(
             "raw_goose",
-            () -> new Item(new Item.Properties().food(rawMeatFood(3, 0.3F)))
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(rawMeatFood(3, 0.3F)),
+                    null,
+                    0,
+                    0,
+                    null
+            ).placeable(ModBlocks.PLACED_RAW_GOOSE)
     );
 
     public static final RegistryObject<Item> BRAISED_GOOSE = ITEMS.register(
@@ -190,7 +212,7 @@ public final class ModItems {
                     3600,
                     2400,
                     "tooltip.chaoshan_delight.braised_goose"
-            )
+            ).placeable(ModBlocks.PLACED_BRAISED_GOOSE)
     );
 
     public static final RegistryObject<Item> BRAISED_GOOSE_HEAD_NECK = ITEMS.register(
@@ -257,7 +279,7 @@ public final class ModItems {
                     0,
                     0,
                     "tooltip.chaoshan_delight.sugar_scallion_pancake"
-            )
+            ).placeable(ModBlocks.PLACED_SUGAR_SCALLION_PANCAKE)
     );
 
     public static final RegistryObject<Item> KWAY_TEOW_ROLL = ITEMS.register(
@@ -270,7 +292,7 @@ public final class ModItems {
                     1800,
                     0,
                     "tooltip.chaoshan_delight.kway_teow_roll"
-            )
+            ).placeable(ModBlocks.PLACED_KWAY_TEOW_ROLL)
     );
 
     public static final RegistryObject<Item> XIAO_MI = ITEMS.register(
@@ -283,7 +305,7 @@ public final class ModItems {
                     1200,
                     0,
                     "tooltip.chaoshan_delight.xiao_mi"
-            )
+            ).placeable(ModBlocks.PLACED_XIAO_MI)
     );
 
     public static final RegistryObject<Item> CHAOSHAN_BEEF_HOTPOT = ITEMS.register(
@@ -405,7 +427,7 @@ public final class ModItems {
                     1800,
                     0,
                     "tooltip.chaoshan_delight.radish_cake"
-            )
+            ).placeable(ModBlocks.PLACED_RADISH_CAKE)
     );
 
     public static final RegistryObject<Item> FISH_RICE = ITEMS.register(
@@ -418,7 +440,7 @@ public final class ModItems {
                     2400,
                     1200,
                     "tooltip.chaoshan_delight.fish_rice"
-            )
+            ).placeable(ModBlocks.PLACED_FISH_RICE)
     );
 
     public static final RegistryObject<Item> FISH_ROLL = ITEMS.register(
@@ -431,7 +453,7 @@ public final class ModItems {
                     1800,
                     0,
                     "tooltip.chaoshan_delight.fish_roll"
-            )
+            ).placeable(ModBlocks.PLACED_FISH_ROLL)
     );
 
     public static final RegistryObject<Item> FISH_DUMPLING = ITEMS.register(
@@ -444,7 +466,7 @@ public final class ModItems {
                     1800,
                     1200,
                     "tooltip.chaoshan_delight.fish_dumpling"
-            )
+            ).placeable(ModBlocks.PLACED_FISH_DUMPLING)
     );
 
     public static final RegistryObject<Item> PUNING_FRIED_TOFU = ITEMS.register(
@@ -470,7 +492,7 @@ public final class ModItems {
                     3600,
                     3600,
                     "tooltip.chaoshan_delight.dual_flavor_zongzi"
-            )
+            ).placeable(ModBlocks.PLACED_DUAL_FLAVOR_ZONGZI)
     );
 
     public static final RegistryObject<Item> CHAOSHAN_PORK_ROLL = ITEMS.register(
@@ -483,7 +505,7 @@ public final class ModItems {
                     2400,
                     0,
                     "tooltip.chaoshan_delight.chaoshan_pork_roll"
-            )
+            ).placeable(ModBlocks.PLACED_CHAOSHAN_PORK_ROLL)
     );
 
     public static final RegistryObject<Item> CORN_PANCAKE = ITEMS.register(
@@ -500,7 +522,7 @@ public final class ModItems {
                     0,
                     1800,
                     "tooltip.chaoshan_delight.corn_pancake"
-            )
+            ).placeable(ModBlocks.PLACED_CORN_PANCAKE)
     );
 
     public static final RegistryObject<Item> CHAOSHAN_PORK_RICE_VERMICELLI = ITEMS.register(

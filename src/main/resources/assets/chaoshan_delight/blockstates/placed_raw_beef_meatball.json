@@ -1,0 +1,19 @@
+﻿{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "chaoshan_delight:block/placed_raw_beef_meatball"
+                                      },
+                     "facing=east":  {
+                                         "model":  "chaoshan_delight:block/placed_raw_beef_meatball",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "chaoshan_delight:block/placed_raw_beef_meatball",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "chaoshan_delight:block/placed_raw_beef_meatball",
+                                         "y":  270
+                                     }
+                 }
+}
