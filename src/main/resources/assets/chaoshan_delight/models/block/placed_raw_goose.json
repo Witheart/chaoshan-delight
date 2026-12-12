@@ -2,18 +2,20 @@
     "parent":  "minecraft:block/block",
     "textures":  {
                      "meat":  "chaoshan_delight:block/dish_raw_goose_meat",
+                     "skin":  "chaoshan_delight:block/dish_raw_goose_skin",
                      "board":  "chaoshan_delight:block/claypot_coaster",
-                     "particle":  "chaoshan_delight:block/claypot_coaster"
+                     "particle":  "chaoshan_delight:block/claypot_coaster",
+                     "bone":  "chaoshan_delight:block/dish_fish_paste_skin"
                  },
     "elements":  [
                      {
                          "from":  [
-                                      2.2,
+                                      2,
                                       0,
                                       3.6
                                   ],
                          "to":  [
-                                    13.8,
+                                    14,
                                     1.05,
                                     12.4
                                 ],
@@ -40,19 +42,19 @@
                      },
                      {
                          "from":  [
-                                      4.6,
+                                      4.8,
                                       1.05,
-                                      5.6
+                                      5.7
                                   ],
                          "to":  [
-                                    11,
-                                    3.45,
-                                    10.4
+                                    10.8,
+                                    3.15,
+                                    10.3
                                 ],
                          "rotation":  {
                                           "origin":  [
                                                          8,
-                                                         2,
+                                                         2.2,
                                                          8
                                                      ],
                                           "axis":  "y",
@@ -60,40 +62,286 @@
                                       },
                          "faces":  {
                                        "down":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 },
                                        "east":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 },
-                                       "up":  {
-                                                  "texture":  "#meat"
-                                              },
                                        "south":  {
-                                                     "texture":  "#meat"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#meat"
+                                                     "texture":  "#skin"
                                                  },
                                        "west":  {
                                                     "texture":  "#meat"
+                                                },
+                                       "north":  {
+                                                     "texture":  "#skin"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#skin"
+                                              }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      5.5,
+                                      3.1,
+                                      6.3
+                                  ],
+                         "to":  [
+                                    9.9,
+                                    3.85,
+                                    9.7
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         2.2,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -22.5
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#skin"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#skin"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#skin"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#skin"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#skin"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#skin"
                                                 }
                                    }
                      },
                      {
                          "from":  [
-                                      8.8,
-                                      1.15,
+                                      10.5,
+                                      1.35,
+                                      6.4
+                                  ],
+                         "to":  [
+                                    11.8,
+                                    2.85,
+                                    9.6
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         2.2,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -22.5
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#skin"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#skin"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#skin"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#skin"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#skin"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#skin"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      8.6,
+                                      1.12,
+                                      4.7
+                                  ],
+                         "to":  [
+                                    11.6,
+                                    2.55,
+                                    6.1
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         2.2,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -22.5
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#skin"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#skin"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#skin"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#skin"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#skin"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#skin"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      11.5,
+                                      1.45,
+                                      4.95
+                                  ],
+                         "to":  [
+                                    12.7,
+                                    2.15,
+                                    5.85
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         2.2,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -22.5
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#bone"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#bone"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#bone"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#bone"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#bone"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#bone"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      8.6,
+                                      1.12,
+                                      9.9
+                                  ],
+                         "to":  [
+                                    11.6,
+                                    2.55,
+                                    11.3
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         2.2,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -22.5
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#skin"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#skin"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#skin"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#skin"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#skin"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#skin"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      11.5,
+                                      1.45,
+                                      10.15
+                                  ],
+                         "to":  [
+                                    12.7,
+                                    2.15,
+                                    11.05
+                                ],
+                         "rotation":  {
+                                          "origin":  [
+                                                         8,
+                                                         2.2,
+                                                         8
+                                                     ],
+                                          "axis":  "y",
+                                          "angle":  -22.5
+                                      },
+                         "faces":  {
+                                       "down":  {
+                                                    "texture":  "#bone"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#bone"
+                                                },
+                                       "up":  {
+                                                  "texture":  "#bone"
+                                              },
+                                       "south":  {
+                                                     "texture":  "#bone"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#bone"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#bone"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      5.8,
+                                      1.5,
                                       4.9
                                   ],
                          "to":  [
-                                    12.2,
-                                    2.55,
-                                    6.4
+                                    9,
+                                    2.65,
+                                    5.75
                                 ],
                          "rotation":  {
                                           "origin":  [
                                                          8,
-                                                         2,
+                                                         2.2,
                                                          8
                                                      ],
                                           "axis":  "y",
@@ -101,40 +349,40 @@
                                       },
                          "faces":  {
                                        "down":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 },
                                        "east":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 },
                                        "up":  {
-                                                  "texture":  "#meat"
+                                                  "texture":  "#skin"
                                               },
                                        "south":  {
-                                                     "texture":  "#meat"
+                                                     "texture":  "#skin"
                                                  },
                                        "north":  {
-                                                     "texture":  "#meat"
+                                                     "texture":  "#skin"
                                                  },
                                        "west":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 }
                                    }
                      },
                      {
                          "from":  [
-                                      8.8,
-                                      1.15,
-                                      9.6
+                                      5.8,
+                                      1.5,
+                                      10.25
                                   ],
                          "to":  [
-                                    12.2,
-                                    2.55,
+                                    9,
+                                    2.65,
                                     11.1
                                 ],
                          "rotation":  {
                                           "origin":  [
                                                          8,
-                                                         2,
+                                                         2.2,
                                                          8
                                                      ],
                                           "axis":  "y",
@@ -142,40 +390,40 @@
                                       },
                          "faces":  {
                                        "down":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 },
                                        "east":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 },
                                        "up":  {
-                                                  "texture":  "#meat"
+                                                  "texture":  "#skin"
                                               },
                                        "south":  {
-                                                     "texture":  "#meat"
+                                                     "texture":  "#skin"
                                                  },
                                        "north":  {
-                                                     "texture":  "#meat"
+                                                     "texture":  "#skin"
                                                  },
                                        "west":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 }
                                    }
                      },
                      {
                          "from":  [
-                                      3.2,
-                                      1.15,
-                                      6.7
+                                      3.4,
+                                      1.12,
+                                      6.8
                                   ],
                          "to":  [
-                                    4.9,
+                                    5,
                                     2.45,
-                                    9.1
+                                    9.2
                                 ],
                          "rotation":  {
                                           "origin":  [
                                                          8,
-                                                         2,
+                                                         2.2,
                                                          8
                                                      ],
                                           "axis":  "y",
@@ -183,105 +431,23 @@
                                       },
                          "faces":  {
                                        "down":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 },
                                        "east":  {
-                                                    "texture":  "#meat"
+                                                    "texture":  "#skin"
                                                 },
-                                       "up":  {
-                                                  "texture":  "#meat"
-                                              },
                                        "south":  {
-                                                     "texture":  "#meat"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#meat"
+                                                     "texture":  "#skin"
                                                  },
                                        "west":  {
                                                     "texture":  "#meat"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6,
-                                      1.55,
-                                      4.9
-                                  ],
-                         "to":  [
-                                    9.4,
-                                    2.75,
-                                    5.8
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         2,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -22.5
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#meat"
                                                 },
-                                       "east":  {
-                                                    "texture":  "#meat"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#meat"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#meat"
-                                                 },
                                        "north":  {
-                                                     "texture":  "#meat"
+                                                     "texture":  "#skin"
                                                  },
-                                       "west":  {
-                                                    "texture":  "#meat"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6,
-                                      1.55,
-                                      10.2
-                                  ],
-                         "to":  [
-                                    9.4,
-                                    2.75,
-                                    11.1
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         2,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -22.5
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#meat"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#meat"
-                                                },
                                        "up":  {
-                                                  "texture":  "#meat"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#meat"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#meat"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#meat"
-                                                }
+                                                  "texture":  "#skin"
+                                              }
                                    }
                      }
                  ]

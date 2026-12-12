@@ -73,7 +73,7 @@ public final class ModItems {
                     0,
                     0,
                     "tooltip.chaoshan_delight.shacha_sauce"
-            ).placeable(ModBlocks.PLACED_SHACHA_SAUCE)
+            ).placeable(ModBlocks.PLACED_SHACHA_SAUCE).placeOnRightClick()
     );
 
     public static final RegistryObject<Item> KWAY_TEOW = ITEMS.register(
@@ -352,7 +352,7 @@ public final class ModItems {
                     0,
                     0,
                     "tooltip.chaoshan_delight.fish_sauce"
-            ).drinkable().placeable(ModBlocks.PLACED_FISH_SAUCE)
+            ).drinkable().placeable(ModBlocks.PLACED_FISH_SAUCE).placeOnRightClick()
     );
 
     public static final RegistryObject<Item> GRASS_JELLY = ITEMS.register(

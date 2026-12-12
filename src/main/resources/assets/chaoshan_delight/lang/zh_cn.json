@@ -101,6 +101,7 @@
   "message.chaoshan_delight.tea_empty": "茶杯已空，手持水瓶（续当前茶）或单丛茶（换茶）右键续茶！",
   "message.chaoshan_delight.placed_dish_pickup_hint": "饱食度已满，潜行+右键或直接破坏可收回摆盘。",
   "tooltip.chaoshan_delight.placeable_hint": "潜行+右键可放置为 3D 摆盘模型",
+  "tooltip.chaoshan_delight.placeable_direct_hint": "右键方块或潜行+右键可放置为 3D 瓶罐模型",
   "tooltip.chaoshan_delight.beef_meatball": "Q弹爆汁，提供短暂滋养效果。",
   "tooltip.chaoshan_delight.shacha_sauce": "潮汕火锅与粿条汤的灵魂酱料。",
   "tooltip.chaoshan_delight.beef_meatball_kway_teow_soup": "热气腾腾的潮汕经典，提供滋养与舒适效果。",

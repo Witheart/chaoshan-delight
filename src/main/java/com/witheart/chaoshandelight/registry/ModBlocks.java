@@ -145,7 +145,7 @@ public final class ModBlocks {
             "placed_corn_pancake", WIDE_ROUND_PLATE_SHAPE, ModItems.CORN_PANCAKE, true, 0.20D, SoundType.DECORATED_POT, MapColor.COLOR_YELLOW
     );
     public static final RegistryObject<Block> PLACED_FISH_RICE = registerPlaced(
-            "placed_fish_rice", PLATE_OVAL_SHAPE, ModItems.FISH_RICE, false, 0.22D, SoundType.BAMBOO, MapColor.SAND
+            "placed_fish_rice", WIDE_ROUND_PLATE_SHAPE, ModItems.FISH_RICE, false, 0.22D, SoundType.BAMBOO, MapColor.SAND
     );
     public static final RegistryObject<Block> PLACED_OYSTER_OMELETTE = registerPlaced(
             "placed_oyster_omelette", WIDE_ROUND_PLATE_SHAPE, ModItems.OYSTER_OMELETTE, true, 0.22D, SoundType.DECORATED_POT, MapColor.QUARTZ
@@ -190,7 +190,7 @@ public final class ModBlocks {
             "placed_raw_beef_meatball", PLATE_OVAL_SHAPE, ModItems.RAW_BEEF_MEATBALL, false, 0.22D, SoundType.DECORATED_POT, MapColor.QUARTZ
     );
     public static final RegistryObject<Block> PLACED_KWAY_TEOW = registerPlaced(
-            "placed_kway_teow", PLATE_OVAL_SHAPE, ModItems.KWAY_TEOW, false, 0.22D, SoundType.BAMBOO, MapColor.SAND
+            "placed_kway_teow", WIDE_ROUND_PLATE_SHAPE, ModItems.KWAY_TEOW, false, 0.22D, SoundType.BAMBOO, MapColor.SAND
     );
     public static final RegistryObject<Block> PLACED_RAW_GOOSE = registerPlaced(
             "placed_raw_goose", PLATE_OVAL_SHAPE, ModItems.RAW_GOOSE, false, 0.22D, SoundType.WOOD, MapColor.WOOD

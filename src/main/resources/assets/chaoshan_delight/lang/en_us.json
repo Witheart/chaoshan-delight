@@ -101,6 +101,7 @@
   "message.chaoshan_delight.tea_empty": "The teacups are empty — right-click with a Water Bottle (keep current) or Dancong/Yashixiang Tea (switch)!",
   "message.chaoshan_delight.placed_dish_pickup_hint": "You are full! Sneak + Right-click or break to pick up.",
   "tooltip.chaoshan_delight.placeable_hint": "Sneak + Right-click to place as a 3D dish",
+  "tooltip.chaoshan_delight.placeable_direct_hint": "Right-click a block (or Sneak + Right-click) to place in 3D",
   "tooltip.chaoshan_delight.beef_meatball": "Bouncy and juicy; grants a brief Nourishment effect.",
   "tooltip.chaoshan_delight.shacha_sauce": "Savory Chaoshan condiment for hotpots and noodle soups.",
   "tooltip.chaoshan_delight.beef_meatball_kway_teow_soup": "A steaming Chaoshan classic; grants Nourishment and Comfort.",

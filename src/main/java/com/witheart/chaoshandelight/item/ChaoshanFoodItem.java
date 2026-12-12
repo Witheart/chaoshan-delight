@@ -51,6 +51,7 @@ public class ChaoshanFoodItem extends Item {
     private final boolean extinguishesFire;
     private final boolean rawMarinatedPoison;
     private boolean drinkable;
+    private boolean placeWithoutSneak;
     @Nullable
     private Supplier<Block> placeableBlock;
 
@@ -103,6 +104,11 @@ public class ChaoshanFoodItem extends Item {
         return this;
     }
 
+    public ChaoshanFoodItem placeOnRightClick() {
+        this.placeWithoutSneak = true;
+        return this;
+    }
+
     public boolean isDrinkable() {
         return this.drinkable;
     }
@@ -110,7 +116,7 @@ public class ChaoshanFoodItem extends Item {
     @Override
     public InteractionResult useOn(UseOnContext context) {
         Player player = context.getPlayer();
-        if (placeableBlock == null || player == null || !player.isSecondaryUseActive()) {
+        if (placeableBlock == null || player == null || (!placeWithoutSneak && !player.isSecondaryUseActive())) {
             return InteractionResult.PASS;
         }
         BlockPlaceContext placeContext = new BlockPlaceContext(context);
@@ -188,7 +194,10 @@ public class ChaoshanFoodItem extends Item {
             tooltip.add(Component.translatable(tooltipKey).withStyle(ChatFormatting.GRAY));
         }
         if (placeableBlock != null) {
-            tooltip.add(Component.translatable("tooltip.chaoshan_delight.placeable_hint").withStyle(ChatFormatting.DARK_AQUA));
+            String hintKey = placeWithoutSneak
+                    ? "tooltip.chaoshan_delight.placeable_direct_hint"
+                    : "tooltip.chaoshan_delight.placeable_hint";
+            tooltip.add(Component.translatable(hintKey).withStyle(ChatFormatting.DARK_AQUA));
         }
         super.appendHoverText(stack, level, tooltip, flag);
     }
