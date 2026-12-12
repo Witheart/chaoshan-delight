@@ -6,6 +6,8 @@ import net.minecraft.advancements.Advancement;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -14,6 +16,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.UseAnim;
 import net.minecraft.world.level.Level;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.jetbrains.annotations.Nullable;
@@ -36,6 +39,7 @@ public class ChaoshanFoodItem extends Item {
     private final String tooltipKey;
     private final boolean extinguishesFire;
     private final boolean rawMarinatedPoison;
+    private boolean drinkable;
 
     public ChaoshanFoodItem(
             Properties properties,
@@ -74,6 +78,26 @@ public class ChaoshanFoodItem extends Item {
         this.tooltipKey = tooltipKey;
         this.extinguishesFire = extinguishesFire;
         this.rawMarinatedPoison = rawMarinatedPoison;
+    }
+
+    public ChaoshanFoodItem drinkable() {
+        this.drinkable = true;
+        return this;
+    }
+
+    @Override
+    public UseAnim getUseAnimation(ItemStack stack) {
+        return this.drinkable ? UseAnim.DRINK : super.getUseAnimation(stack);
+    }
+
+    @Override
+    public SoundEvent getDrinkingSound() {
+        return this.drinkable ? SoundEvents.GENERIC_DRINK : super.getDrinkingSound();
+    }
+
+    @Override
+    public SoundEvent getEatingSound() {
+        return this.drinkable ? SoundEvents.GENERIC_DRINK : super.getEatingSound();
     }
 
     @Override

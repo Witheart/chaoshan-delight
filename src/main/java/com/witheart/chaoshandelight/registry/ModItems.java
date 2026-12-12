@@ -285,7 +285,7 @@ public final class ModItems {
                     0,
                     0,
                     "tooltip.chaoshan_delight.fish_sauce"
-            )
+            ).drinkable()
     );
 
     public static final RegistryObject<Item> GRASS_JELLY = ITEMS.register(
