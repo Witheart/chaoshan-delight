@@ -1,1 +1,15 @@
-﻿{"parent": "chaoshan_delight:block/claypot_congee_pot_stage4"}
+﻿{
+  "parent": "chaoshan_delight:block/claypot_congee_pot_stage4",
+  "display": {
+    "gui": {
+      "rotation": [32, 35, 0],
+      "translation": [0, 2.9, 0],
+      "scale": [1.12, 1.12, 1.12]
+    },
+    "fixed": {
+      "rotation": [-90, 0, 0],
+      "translation": [0, 0, -3.5],
+      "scale": [0.95, 0.95, 0.95]
+    }
+  }
+}

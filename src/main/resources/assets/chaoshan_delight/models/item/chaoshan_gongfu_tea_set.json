@@ -1,3 +1,15 @@
 {
-  "parent": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3"
+  "parent": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3",
+  "display": {
+    "gui": {
+      "rotation": [38, 225, 0],
+      "translation": [0, 4.2, 0],
+      "scale": [1.16, 1.16, 1.16]
+    },
+    "fixed": {
+      "rotation": [-90, 0, 0],
+      "translation": [0, 0, -4.5],
+      "scale": [0.95, 0.95, 0.95]
+    }
+  }
 }
