@@ -20,6 +20,7 @@ import net.minecraftforge.event.LootTableLoadEvent;
 import net.minecraftforge.event.entity.living.MobEffectEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.event.village.VillagerTradesEvent;
+import net.minecraftforge.event.village.WandererTradesEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.network.PacketDistributor;
@@ -150,6 +151,20 @@ public final class ModServerEvents {
     }
 
     @SubscribeEvent
+    public static void onWandererTrades(WandererTradesEvent event) {
+        event.getGenericTrades().add(new BasicItemListing(
+                new ItemStack(Items.EMERALD, 3),
+                new ItemStack(ModItems.GOOSE_EGG.get(), 2),
+                6, 5, 0.05F
+        ));
+        event.getRareTrades().add(new BasicItemListing(
+                new ItemStack(Items.EMERALD, 5),
+                new ItemStack(ModItems.GOOSE_EGG.get(), 4),
+                4, 10, 0.05F
+        ));
+    }
+
+    @SubscribeEvent
     public static void onLootTableLoad(LootTableLoadEvent event) {
         if (!VILLAGE_CHEST_TABLES.contains(event.getName())) {
             return;
@@ -163,7 +178,7 @@ public final class ModServerEvents {
                 .add(LootItem.lootTableItem(ModItems.BEEF_MEATBALL.get()).setWeight(4))
                 .add(LootItem.lootTableItem(ModItems.RED_PEACH_KUEH.get()).setWeight(3))
                 .add(LootItem.lootTableItem(ModItems.FENGHUANG_DANCONG_TEA.get()).setWeight(3))
-                .add(LootItem.lootTableItem(ModItems.GOOSE_EGG.get()).setWeight(2))
+                .add(LootItem.lootTableItem(ModItems.GOOSE_EGG.get()).setWeight(4))
                 .build();
         event.getTable().addPool(extraPool);
     }

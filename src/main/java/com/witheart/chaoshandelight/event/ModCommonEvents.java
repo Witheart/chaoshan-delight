@@ -4,7 +4,6 @@ import com.witheart.chaoshandelight.ChaoshanDelight;
 import com.witheart.chaoshandelight.entity.LionHeadGooseEntity;
 import com.witheart.chaoshandelight.registry.ModEntities;
 import net.minecraft.world.entity.SpawnPlacements;
-import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraftforge.event.entity.EntityAttributeCreationEvent;
 import net.minecraftforge.event.entity.SpawnPlacementRegisterEvent;
@@ -30,7 +29,7 @@ public final class ModCommonEvents {
                 ModEntities.LION_HEAD_GOOSE.get(),
                 SpawnPlacements.Type.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
-                Animal::checkAnimalSpawnRules,
+                LionHeadGooseEntity::checkGooseSpawnRules,
                 SpawnPlacementRegisterEvent.Operation.REPLACE
         );
     }
