@@ -1,0 +1,19 @@
+﻿{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "chaoshan_delight:block/placed_clear_beef_meatball_kway_teow_soup"
+                                      },
+                     "facing=east":  {
+                                         "model":  "chaoshan_delight:block/placed_clear_beef_meatball_kway_teow_soup",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "chaoshan_delight:block/placed_clear_beef_meatball_kway_teow_soup",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "chaoshan_delight:block/placed_clear_beef_meatball_kway_teow_soup",
+                                         "y":  270
+                                     }
+                 }
+}

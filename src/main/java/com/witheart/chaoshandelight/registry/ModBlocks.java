@@ -5,13 +5,18 @@ import com.witheart.chaoshandelight.block.ChaoshanClaypotCongeeBlock;
 import com.witheart.chaoshandelight.block.ChaoshanHotpotBlock;
 import com.witheart.chaoshandelight.block.ChaoshanRawMarinatedPlatterBlock;
 import com.witheart.chaoshandelight.block.GongfuTeaSetBlock;
+import com.witheart.chaoshandelight.block.PlaceableContainerFoodBlock;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
+
+import java.util.function.Supplier;
 
 /**
  * Block registry for Chaoshan's Delight.
@@ -63,6 +68,85 @@ public final class ModBlocks {
                             .noOcclusion()
             )
     );
+
+    private static final VoxelShape BOWL_TALL_SHAPE = Block.box(3.5D, 0.0D, 3.5D, 12.5D, 5.2D, 12.5D);
+    private static final VoxelShape BOWL_SHALLOW_SHAPE = Block.box(3.5D, 0.0D, 3.5D, 12.5D, 4.4D, 12.5D);
+    private static final VoxelShape PLATE_OVAL_SHAPE = Block.box(1.5D, 0.0D, 3.0D, 14.5D, 2.8D, 13.0D);
+    private static final VoxelShape SHACHA_JAR_SHAPE = Block.box(5.0D, 0.0D, 5.0D, 11.0D, 7.0D, 11.0D);
+    private static final VoxelShape FISH_SAUCE_SHAPE = Block.box(5.5D, 0.0D, 5.5D, 10.5D, 10.2D, 10.5D);
+    private static final VoxelShape TEACUP_SHAPE = Block.box(5.0D, 0.0D, 5.0D, 11.0D, 4.5D, 11.0D);
+    private static final VoxelShape LEMON_TEA_SHAPE = Block.box(5.0D, 0.0D, 5.0D, 11.0D, 11.8D, 11.0D);
+
+    public static final RegistryObject<Block> PLACED_BEEF_MEATBALL_KWAY_TEOW_SOUP = registerPlaced(
+            "placed_beef_meatball_kway_teow_soup", BOWL_TALL_SHAPE, ModItems.BEEF_MEATBALL_KWAY_TEOW_SOUP, true, 0.34D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_CLEAR_BEEF_MEATBALL_KWAY_TEOW_SOUP = registerPlaced(
+            "placed_clear_beef_meatball_kway_teow_soup", BOWL_TALL_SHAPE, ModItems.CLEAR_BEEF_MEATBALL_KWAY_TEOW_SOUP, true, 0.34D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_CHAOSHAN_PORK_RICE_VERMICELLI = registerPlaced(
+            "placed_chaoshan_pork_rice_vermicelli", BOWL_TALL_SHAPE, ModItems.CHAOSHAN_PORK_RICE_VERMICELLI, true, 0.34D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_SHACHA_KWAY_TEOW = registerPlaced(
+            "placed_shacha_kway_teow", BOWL_TALL_SHAPE, ModItems.SHACHA_KWAY_TEOW, true, 0.34D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_CHAOSHAN_RICE_ROLL = registerPlaced(
+            "placed_chaoshan_rice_roll", PLATE_OVAL_SHAPE, ModItems.CHAOSHAN_RICE_ROLL, true, 0.22D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_CHAOSHAN_BEEF_HOTPOT_BOWL = registerPlaced(
+            "placed_chaoshan_beef_hotpot_bowl", BOWL_TALL_SHAPE, ModItems.CHAOSHAN_BEEF_HOTPOT_BOWL, true, 0.34D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_CLAYPOT_CONGEE = registerPlaced(
+            "placed_claypot_congee", BOWL_TALL_SHAPE, ModItems.CLAYPOT_CONGEE, true, 0.34D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_CHAOSHAN_RAW_MARINATED_SEAFOOD = registerPlaced(
+            "placed_chaoshan_raw_marinated_seafood", BOWL_SHALLOW_SHAPE, ModItems.CHAOSHAN_RAW_MARINATED_SEAFOOD, false, 0.28D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_GRASS_JELLY = registerPlaced(
+            "placed_grass_jelly", BOWL_SHALLOW_SHAPE, ModItems.GRASS_JELLY, false, 0.28D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_WHITE_SUGAR_GRASS_JELLY = registerPlaced(
+            "placed_white_sugar_grass_jelly", BOWL_SHALLOW_SHAPE, ModItems.WHITE_SUGAR_GRASS_JELLY, false, 0.28D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_SHACHA_SAUCE = registerPlaced(
+            "placed_shacha_sauce", SHACHA_JAR_SHAPE, ModItems.SHACHA_SAUCE, false, 0.45D, SoundType.GLASS, MapColor.TERRACOTTA_BROWN
+    );
+    public static final RegistryObject<Block> PLACED_FISH_SAUCE = registerPlaced(
+            "placed_fish_sauce", FISH_SAUCE_SHAPE, ModItems.FISH_SAUCE, false, 0.65D, SoundType.GLASS, MapColor.COLOR_ORANGE
+    );
+    public static final RegistryObject<Block> PLACED_FENGHUANG_DANCONG_TEA = registerPlaced(
+            "placed_fenghuang_dancong_tea", TEACUP_SHAPE, ModItems.FENGHUANG_DANCONG_TEA, true, 0.30D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_YASHIXIANG_TEA = registerPlaced(
+            "placed_yashixiang_tea", TEACUP_SHAPE, ModItems.YASHIXIANG_TEA, true, 0.30D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_YASHIXIANG_LEMON_TEA = registerPlaced(
+            "placed_yashixiang_lemon_tea", LEMON_TEA_SHAPE, ModItems.YASHIXIANG_LEMON_TEA, false, 0.72D, SoundType.GLASS, MapColor.COLOR_YELLOW
+    );
+
+    private static RegistryObject<Block> registerPlaced(
+            String name,
+            VoxelShape shape,
+            Supplier<Item> foodItem,
+            boolean steaming,
+            double steamY,
+            SoundType soundType,
+            MapColor mapColor
+    ) {
+        return BLOCKS.register(
+                name,
+                () -> new PlaceableContainerFoodBlock(
+                        BlockBehaviour.Properties.of()
+                                .mapColor(mapColor)
+                                .strength(0.3F)
+                                .sound(soundType)
+                                .noOcclusion(),
+                        shape,
+                        foodItem,
+                        steaming,
+                        steamY
+                )
+        );
+    }
 
     private ModBlocks() {
     }

@@ -1,0 +1,19 @@
+﻿{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "chaoshan_delight:block/placed_shacha_kway_teow"
+                                      },
+                     "facing=east":  {
+                                         "model":  "chaoshan_delight:block/placed_shacha_kway_teow",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "chaoshan_delight:block/placed_shacha_kway_teow",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "chaoshan_delight:block/placed_shacha_kway_teow",
+                                         "y":  270
+                                     }
+                 }
+}

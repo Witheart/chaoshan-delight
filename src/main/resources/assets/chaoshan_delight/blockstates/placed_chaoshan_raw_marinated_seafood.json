@@ -1,0 +1,19 @@
+﻿{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "chaoshan_delight:block/placed_chaoshan_raw_marinated_seafood"
+                                      },
+                     "facing=east":  {
+                                         "model":  "chaoshan_delight:block/placed_chaoshan_raw_marinated_seafood",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "chaoshan_delight:block/placed_chaoshan_raw_marinated_seafood",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "chaoshan_delight:block/placed_chaoshan_raw_marinated_seafood",
+                                         "y":  270
+                                     }
+                 }
+}

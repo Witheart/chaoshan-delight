@@ -1,0 +1,19 @@
+﻿{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "chaoshan_delight:block/placed_chaoshan_beef_hotpot_bowl"
+                                      },
+                     "facing=east":  {
+                                         "model":  "chaoshan_delight:block/placed_chaoshan_beef_hotpot_bowl",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "chaoshan_delight:block/placed_chaoshan_beef_hotpot_bowl",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "chaoshan_delight:block/placed_chaoshan_beef_hotpot_bowl",
+                                         "y":  270
+                                     }
+                 }
+}

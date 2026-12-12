@@ -3,11 +3,14 @@ package com.witheart.chaoshandelight.item;
 import com.witheart.chaoshandelight.ChaoshanDelight;
 import net.minecraft.ChatFormatting;
 import net.minecraft.advancements.Advancement;
+import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -17,11 +20,19 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.UseAnim;
+import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.gameevent.GameEvent;
+import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraftforge.registries.ForgeRegistries;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
+import java.util.function.Supplier;
 
 /**
  * Food item supporting container return, Farmer's Delight buffs, fire extinguishing, and localized tooltips.
@@ -40,6 +51,8 @@ public class ChaoshanFoodItem extends Item {
     private final boolean extinguishesFire;
     private final boolean rawMarinatedPoison;
     private boolean drinkable;
+    @Nullable
+    private Supplier<Block> placeableBlock;
 
     public ChaoshanFoodItem(
             Properties properties,
@@ -83,6 +96,44 @@ public class ChaoshanFoodItem extends Item {
     public ChaoshanFoodItem drinkable() {
         this.drinkable = true;
         return this;
+    }
+
+    public ChaoshanFoodItem placeable(Supplier<Block> blockSupplier) {
+        this.placeableBlock = blockSupplier;
+        return this;
+    }
+
+    public boolean isDrinkable() {
+        return this.drinkable;
+    }
+
+    @Override
+    public InteractionResult useOn(UseOnContext context) {
+        Player player = context.getPlayer();
+        if (placeableBlock == null || player == null || !player.isSecondaryUseActive()) {
+            return InteractionResult.PASS;
+        }
+        BlockPlaceContext placeContext = new BlockPlaceContext(context);
+        if (!placeContext.canPlace()) {
+            return InteractionResult.FAIL;
+        }
+        Level level = placeContext.getLevel();
+        BlockPos pos = placeContext.getClickedPos();
+        Block block = placeableBlock.get();
+        BlockState state = block.getStateForPlacement(placeContext);
+        if (state == null || !state.canSurvive(level, pos) || !level.isUnobstructed(state, pos, CollisionContext.of(player))) {
+            return InteractionResult.FAIL;
+        }
+        if (!level.isClientSide) {
+            level.setBlock(pos, state, 11);
+            level.gameEvent(GameEvent.BLOCK_PLACE, pos, GameEvent.Context.of(player, state));
+            if (!player.getAbilities().instabuild) {
+                context.getItemInHand().shrink(1);
+            }
+        }
+        SoundType soundType = state.getSoundType(level, pos, player);
+        level.playSound(player, pos, soundType.getPlaceSound(), SoundSource.BLOCKS, (soundType.getVolume() + 1.0F) / 2.0F, soundType.getPitch() * 0.8F);
+        return InteractionResult.sidedSuccess(level.isClientSide);
     }
 
     @Override
@@ -135,6 +186,9 @@ public class ChaoshanFoodItem extends Item {
     public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltip, TooltipFlag flag) {
         if (tooltipKey != null) {
             tooltip.add(Component.translatable(tooltipKey).withStyle(ChatFormatting.GRAY));
+        }
+        if (placeableBlock != null) {
+            tooltip.add(Component.translatable("tooltip.chaoshan_delight.placeable_hint").withStyle(ChatFormatting.DARK_AQUA));
         }
         super.appendHoverText(stack, level, tooltip, flag);
     }
