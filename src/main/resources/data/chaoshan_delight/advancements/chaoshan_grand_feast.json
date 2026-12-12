@@ -43,6 +43,7 @@
     "corn_pancake": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:corn_pancake"] } } },
     "chaoshan_pork_rice_vermicelli": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:chaoshan_pork_rice_vermicelli"] } } },
     "fenghuang_dancong_tea": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:fenghuang_dancong_tea"] } } },
-    "yashixiang_tea": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:yashixiang_tea"] } } }
+    "yashixiang_tea": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:yashixiang_tea"] } } },
+    "yashixiang_lemon_tea": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:yashixiang_lemon_tea"] } } }
   }
 }

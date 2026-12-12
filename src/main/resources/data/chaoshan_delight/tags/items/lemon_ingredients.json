@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "fruitsdelight:lemon",
+      "required": false
+    },
+    {
+      "id": "fruitsdelight:lemon_slice",
+      "required": false
+    },
+    {
+      "id": "#forge:fruits/lemon",
+      "required": false
+    },
+    {
+      "id": "#forge:crops/lemon",
+      "required": false
+    },
+    "minecraft:glow_berries",
+    "minecraft:sweet_berries"
+  ]
+}

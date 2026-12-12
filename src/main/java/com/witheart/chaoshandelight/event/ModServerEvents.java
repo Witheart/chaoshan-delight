@@ -105,6 +105,11 @@ public final class ModServerEvents {
                     new ItemStack(ModItems.YASHIXIANG_TEA.get(), 1),
                     8, 12, 0.05F
             ));
+            event.getTrades().get(3).add(new BasicItemListing(
+                    new ItemStack(Items.EMERALD, 4),
+                    new ItemStack(ModItems.YASHIXIANG_LEMON_TEA.get(), 1),
+                    8, 12, 0.05F
+            ));
             event.getTrades().get(4).add(new BasicItemListing(
                     new ItemStack(Items.EMERALD, 8),
                     new ItemStack(ModItems.CHAOSHAN_GONGFU_TEA_SET.get(), 1),

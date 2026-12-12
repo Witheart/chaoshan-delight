@@ -1,0 +1,6 @@
+{
+  "parent": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1",
+  "textures": {
+    "liquid": "chaoshan_delight:block/tea_liquid_yashixiang"
+  }
+}

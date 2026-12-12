@@ -66,6 +66,7 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.CHAOSHAN_GONGFU_TEA_SET.get());
                         output.accept(ModItems.FENGHUANG_DANCONG_TEA.get());
                         output.accept(ModItems.YASHIXIANG_TEA.get());
+                        output.accept(ModItems.YASHIXIANG_LEMON_TEA.get());
                     })
                     .build()
     );

@@ -1,64 +1,39 @@
 {
   "variants": {
-    "facing=north,servings=0": {
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0"
-    },
-    "facing=east,servings=0": {
-      "y": 90,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0"
-    },
-    "facing=south,servings=0": {
-      "y": 180,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0"
-    },
-    "facing=west,servings=0": {
-      "y": 270,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0"
-    },
-    "facing=north,servings=1": {
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1"
-    },
-    "facing=east,servings=1": {
-      "y": 90,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1"
-    },
-    "facing=south,servings=1": {
-      "y": 180,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1"
-    },
-    "facing=west,servings=1": {
-      "y": 270,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1"
-    },
-    "facing=north,servings=2": {
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2"
-    },
-    "facing=east,servings=2": {
-      "y": 90,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2"
-    },
-    "facing=south,servings=2": {
-      "y": 180,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2"
-    },
-    "facing=west,servings=2": {
-      "y": 270,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2"
-    },
-    "facing=north,servings=3": {
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3"
-    },
-    "facing=east,servings=3": {
-      "y": 90,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3"
-    },
-    "facing=south,servings=3": {
-      "y": 180,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3"
-    },
-    "facing=west,servings=3": {
-      "y": 270,
-      "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3"
-    }
+    "facing=north,servings=0,tea_type=dancong":    { "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0" },
+    "facing=east,servings=0,tea_type=dancong":     { "y": 90,  "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0" },
+    "facing=south,servings=0,tea_type=dancong":    { "y": 180, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0" },
+    "facing=west,servings=0,tea_type=dancong":     { "y": 270, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0" },
+    "facing=north,servings=0,tea_type=yashixiang": { "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0" },
+    "facing=east,servings=0,tea_type=yashixiang":  { "y": 90,  "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0" },
+    "facing=south,servings=0,tea_type=yashixiang": { "y": 180, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0" },
+    "facing=west,servings=0,tea_type=yashixiang":  { "y": 270, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage0" },
+
+    "facing=north,servings=1,tea_type=dancong":    { "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1" },
+    "facing=east,servings=1,tea_type=dancong":     { "y": 90,  "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1" },
+    "facing=south,servings=1,tea_type=dancong":    { "y": 180, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1" },
+    "facing=west,servings=1,tea_type=dancong":     { "y": 270, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1" },
+    "facing=north,servings=1,tea_type=yashixiang": { "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1_yashixiang" },
+    "facing=east,servings=1,tea_type=yashixiang":  { "y": 90,  "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1_yashixiang" },
+    "facing=south,servings=1,tea_type=yashixiang": { "y": 180, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1_yashixiang" },
+    "facing=west,servings=1,tea_type=yashixiang":  { "y": 270, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage1_yashixiang" },
+
+    "facing=north,servings=2,tea_type=dancong":    { "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2" },
+    "facing=east,servings=2,tea_type=dancong":     { "y": 90,  "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2" },
+    "facing=south,servings=2,tea_type=dancong":    { "y": 180, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2" },
+    "facing=west,servings=2,tea_type=dancong":     { "y": 270, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2" },
+    "facing=north,servings=2,tea_type=yashixiang": { "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2_yashixiang" },
+    "facing=east,servings=2,tea_type=yashixiang":  { "y": 90,  "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2_yashixiang" },
+    "facing=south,servings=2,tea_type=yashixiang": { "y": 180, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2_yashixiang" },
+    "facing=west,servings=2,tea_type=yashixiang":  { "y": 270, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage2_yashixiang" },
+
+    "facing=north,servings=3,tea_type=dancong":    { "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3" },
+    "facing=east,servings=3,tea_type=dancong":     { "y": 90,  "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3" },
+    "facing=south,servings=3,tea_type=dancong":    { "y": 180, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3" },
+    "facing=west,servings=3,tea_type=dancong":     { "y": 270, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3" },
+    "facing=north,servings=3,tea_type=yashixiang": { "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3_yashixiang" },
+    "facing=east,servings=3,tea_type=yashixiang":  { "y": 90,  "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3_yashixiang" },
+    "facing=south,servings=3,tea_type=yashixiang": { "y": 180, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3_yashixiang" },
+    "facing=west,servings=3,tea_type=yashixiang":  { "y": 270, "model": "chaoshan_delight:block/chaoshan_gongfu_tea_set_stage3_yashixiang" }
   }
 }

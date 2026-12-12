@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:glass_bottle"
+  },
+  "cookingtime": 120,
+  "experience": 0.8,
+  "ingredients": [
+    {
+      "item": "chaoshan_delight:yashixiang_tea"
+    },
+    {
+      "tag": "chaoshan_delight:lemon_ingredients"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "chaoshan_delight:yashixiang_lemon_tea",
+    "count": 1
+  }
+}

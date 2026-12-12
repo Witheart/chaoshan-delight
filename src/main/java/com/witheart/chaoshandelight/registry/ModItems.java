@@ -461,6 +461,20 @@ public final class ModItems {
             )
     );
 
+    public static final RegistryObject<Item> YASHIXIANG_LEMON_TEA = ITEMS.register(
+            "yashixiang_lemon_tea",
+            () -> new ChaoshanTeaItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.GLASS_BOTTLE)
+                            .food(new FoodProperties.Builder().nutrition(4).saturationMod(0.75F).alwaysEat().build()),
+                    2400,
+                    2400,
+                    3000,
+                    "tooltip.chaoshan_delight.yashixiang_lemon_tea"
+            )
+    );
+
     public static final RegistryObject<Item> CHAOSHAN_GONGFU_TEA_SET = ITEMS.register(
             "chaoshan_gongfu_tea_set",
             () -> new BlockItem(ModBlocks.CHAOSHAN_GONGFU_TEA_SET.get(), new Item.Properties().stacksTo(1))

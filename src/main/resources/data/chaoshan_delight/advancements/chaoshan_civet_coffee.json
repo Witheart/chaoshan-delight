@@ -1,0 +1,29 @@
+{
+  "parent": "chaoshan_delight:gongfu_tea_master",
+  "display": {
+    "icon": {
+      "item": "chaoshan_delight:yashixiang_lemon_tea"
+    },
+    "title": {
+      "translate": "advancement.chaoshan_delight.chaoshan_civet_coffee.title"
+    },
+    "description": {
+      "translate": "advancement.chaoshan_delight.chaoshan_civet_coffee.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "drank_yashixiang_lemon_tea": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "chaoshan_delight:yashixiang_lemon_tea"
+          ]
+        }
+      }
+    }
+  }
+}
