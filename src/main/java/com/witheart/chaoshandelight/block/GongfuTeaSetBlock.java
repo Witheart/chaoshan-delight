@@ -1,13 +1,16 @@
 package com.witheart.chaoshandelight.block;
 
+import com.witheart.chaoshandelight.ChaoshanDelight;
 import com.witheart.chaoshandelight.registry.ModEffects;
 import com.witheart.chaoshandelight.registry.ModItems;
 import net.minecraft.ChatFormatting;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
@@ -26,7 +29,10 @@ import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.Mirror;
 import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.state.BlockState;
@@ -74,6 +80,7 @@ public class GongfuTeaSetBlock extends Block {
     public static final EnumProperty<TeaType> TEA_TYPE = EnumProperty.create("tea_type", TeaType.class);
     private static final VoxelShape SHAPE = Block.box(1.5D, 0.0D, 1.5D, 14.5D, 6.5D, 14.5D);
     private static final ResourceLocation FD_COMFORT = new ResourceLocation("farmersdelight", "comfort");
+    private static final ResourceLocation GRAND_FEAST_ADVANCEMENT = new ResourceLocation(ChaoshanDelight.MOD_ID, "chaoshan_grand_feast");
 
     public GongfuTeaSetBlock(Properties properties) {
         super(properties);
@@ -168,6 +175,14 @@ public class GongfuTeaSetBlock extends Block {
 
             level.playSound(null, pos, SoundEvents.GENERIC_DRINK, SoundSource.PLAYERS, 0.6F, 1.1F);
             level.setBlock(pos, state.setValue(SERVINGS, servings - 1), 3);
+
+            if (player instanceof ServerPlayer serverPlayer && serverPlayer.getServer() != null) {
+                Advancement grandFeast = serverPlayer.getServer().getAdvancements().getAdvancement(GRAND_FEAST_ADVANCEMENT);
+                if (grandFeast != null) {
+                    String criterion = currentType == TeaType.YASHIXIANG ? "yashixiang_tea" : "fenghuang_dancong_tea";
+                    serverPlayer.getAdvancements().award(grandFeast, criterion);
+                }
+            }
         }
         return InteractionResult.sidedSuccess(level.isClientSide);
     }
@@ -207,6 +222,29 @@ public class GongfuTeaSetBlock extends Block {
                     0.0D
             );
         }
+    }
+
+    @Override
+    public boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
+        return PlaceableBlockSupport.canRestOnBlockBelow(level, pos);
+    }
+
+    @Override
+    public BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
+        if (direction == Direction.DOWN && !state.canSurvive(level, pos)) {
+            return Blocks.AIR.defaultBlockState();
+        }
+        return super.updateShape(state, direction, neighborState, level, pos, neighborPos);
+    }
+
+    @Override
+    public boolean hasAnalogOutputSignal(BlockState state) {
+        return true;
+    }
+
+    @Override
+    public int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos) {
+        return state.getValue(SERVINGS);
     }
 
     @Override

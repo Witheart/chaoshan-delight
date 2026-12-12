@@ -167,5 +167,15 @@
   "subtitles.chaoshan_delight.goose_death": "狮头鹅：倒下",
   "subtitles.chaoshan_delight.gosling_ambient": "小狮头鹅：叽叽叫",
   "subtitles.chaoshan_delight.gosling_hurt": "小狮头鹅：痛叫",
-  "subtitles.chaoshan_delight.gosling_death": "小狮头鹅：倒下"
+  "subtitles.chaoshan_delight.gosling_death": "小狮头鹅：倒下",
+  "tooltip.chaoshan_delight.chaoshan_beef_hotpot": "可摆在桌上或炉灶上煮沸，拿空碗右键盛取 4 碗牛肉火锅（支持比较器输出份数）。",
+  "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood_platter": "冰镇潮汕生腌拼盘，拿空碗右键盛取 4 碗潮汕生腌（支持比较器输出份数）。",
+  "jei.chaoshan_delight.info.hotpot": "右键放置于地面、桌面或点燃的炉灶/营火上（置于热源上会自动沸腾冒泡）。使用空碗右键盛取最多 4 碗「潮汕牛肉火锅（碗装）」；红石比较器可读取剩余份数。",
+  "jei.chaoshan_delight.info.claypot_congee": "右键放置于桌面或点燃的炉灶/营火上持续保温沸腾。使用空碗右键盛取最多 4 碗「潮汕砂锅粥」，吃空破坏后返还花盆。",
+  "jei.chaoshan_delight.info.raw_marinated_platter": "放置后拿空碗右键可盛取 4 碗「潮汕生腌」（食用提供力量与速度，默认有 25% 概率触发反胃）。可用红石比较器检测剩余份数。",
+  "jei.chaoshan_delight.info.gongfu_tea_set": "右键可连喝 3 杯工夫茶，立刻清除「反胃」与「粘牙」状态并同步计入「潮汕满汉全席」进度。用水瓶可续当前茶汤，手持凤凰单丛或鸭屎香茶右键可随时换茶种。",
+  "jei.chaoshan_delight.info.goose_carcass": "用屠宰工艺（Butchercraft）的屠刀右键澄海狮头鹅获得。可放上屠夫案板依次放血、剪刀拔毛、穿肠刀开膛获取鹅肝/鹅胗/鹅肠；也可直接放在农夫乐事砧板上用剪刀快捷拔毛。",
+  "jei.chaoshan_delight.info.goose_egg": "右键投掷或放入发射器（Dispenser）发射，均有 25% 概率孵出小狮头鹅（1/32 惊喜概率一次孵 4 只）。同时兼容所有 #forge:eggs 料理配方。",
+  "jei.chaoshan_delight.info.shacha_sauce": "皇牌沙茶王：既可在农夫厨锅熬制火锅、沙茶粿条等大菜，也可对着方块直接右键立起 3D 沙茶王玻璃罐。",
+  "jei.chaoshan_delight.info.fish_sauce": "潮汕优等鱼露：潮汕卤味、生腌与蚝烙的灵魂提鲜调料，也可对着方块直接右键摆出 3D 鱼露瓶，或在桌上直接饮用。"
 }

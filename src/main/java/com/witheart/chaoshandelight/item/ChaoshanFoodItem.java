@@ -1,6 +1,8 @@
 package com.witheart.chaoshandelight.item;
 
 import com.witheart.chaoshandelight.ChaoshanDelight;
+import com.witheart.chaoshandelight.config.ChaoshanConfig;
+import com.witheart.chaoshandelight.registry.ModEffects;
 import net.minecraft.ChatFormatting;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.core.BlockPos;
@@ -52,6 +54,7 @@ public class ChaoshanFoodItem extends Item {
     private final boolean rawMarinatedPoison;
     private boolean drinkable;
     private boolean placeWithoutSneak;
+    private boolean stickyTeeth;
     @Nullable
     private Supplier<Block> placeableBlock;
 
@@ -106,6 +109,11 @@ public class ChaoshanFoodItem extends Item {
 
     public ChaoshanFoodItem placeOnRightClick() {
         this.placeWithoutSneak = true;
+        return this;
+    }
+
+    public ChaoshanFoodItem appliesStickyTeeth() {
+        this.stickyTeeth = true;
         return this;
     }
 
@@ -164,7 +172,14 @@ public class ChaoshanFoodItem extends Item {
             if (extinguishesFire) {
                 entity.clearFire();
             }
-            if (rawMarinatedPoison && level.getRandom().nextFloat() < 0.25F) {
+            if (stickyTeeth) {
+                entity.addEffect(new MobEffectInstance(
+                        ModEffects.STICKY_TEETH.get(),
+                        ChaoshanConfig.getStickyTeethDurationTicks(),
+                        0
+                ));
+            }
+            if (rawMarinatedPoison && level.getRandom().nextFloat() < (float) ChaoshanConfig.getRawMarinatedNauseaChance()) {
                 entity.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 300, 0));
                 if (entity instanceof ServerPlayer serverPlayer && serverPlayer.getServer() != null) {
                     Advancement adv = serverPlayer.getServer().getAdvancements().getAdvancement(POISON_ADVANCEMENT);

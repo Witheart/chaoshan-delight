@@ -273,13 +273,12 @@ public final class ModItems {
                                     .nutrition(7)
                                     .saturationMod(0.75F)
                                     .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 1200, 0), 1.0F)
-                                    .effect(() -> new MobEffectInstance(ModEffects.STICKY_TEETH.get(), 300, 0), 1.0F)
                                     .build()),
                     null,
                     0,
                     0,
                     "tooltip.chaoshan_delight.sugar_scallion_pancake"
-            ).placeable(ModBlocks.PLACED_SUGAR_SCALLION_PANCAKE)
+            ).appliesStickyTeeth().placeable(ModBlocks.PLACED_SUGAR_SCALLION_PANCAKE)
     );
 
     public static final RegistryObject<Item> KWAY_TEOW_ROLL = ITEMS.register(

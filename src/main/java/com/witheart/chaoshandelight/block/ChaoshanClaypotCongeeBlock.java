@@ -18,7 +18,10 @@ import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.Mirror;
 import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.state.BlockState;
@@ -98,7 +101,12 @@ public class ChaoshanClaypotCongeeBlock extends Block {
 
     @Override
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
-        if (state.getValue(SERVINGS) > 0 && random.nextInt(4) == 0) {
+        if (state.getValue(SERVINGS) <= 0) {
+            return;
+        }
+        if (PlaceableBlockSupport.isHeatSource(level.getBlockState(pos.below()))) {
+            PlaceableBlockSupport.spawnSimmerEffects(level, pos, random, 0.55D);
+        } else if (random.nextInt(4) == 0) {
             double offsetX = (random.nextDouble() - 0.5D) * 0.3D;
             double offsetZ = (random.nextDouble() - 0.5D) * 0.3D;
             level.addParticle(
@@ -111,6 +119,29 @@ public class ChaoshanClaypotCongeeBlock extends Block {
                     0.0D
             );
         }
+    }
+
+    @Override
+    public boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
+        return PlaceableBlockSupport.canRestOnBlockBelow(level, pos);
+    }
+
+    @Override
+    public BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
+        if (direction == Direction.DOWN && !state.canSurvive(level, pos)) {
+            return Blocks.AIR.defaultBlockState();
+        }
+        return super.updateShape(state, direction, neighborState, level, pos, neighborPos);
+    }
+
+    @Override
+    public boolean hasAnalogOutputSignal(BlockState state) {
+        return true;
+    }
+
+    @Override
+    public int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos) {
+        return state.getValue(SERVINGS);
     }
 
     @Override

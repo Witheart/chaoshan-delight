@@ -1,6 +1,7 @@
 package com.witheart.chaoshandelight.event;
 
 import com.witheart.chaoshandelight.ChaoshanDelight;
+import com.witheart.chaoshandelight.config.ChaoshanConfig;
 import com.witheart.chaoshandelight.network.ModNetwork;
 import com.witheart.chaoshandelight.network.StickyTeethSyncPacket;
 import com.witheart.chaoshandelight.registry.ModEffects;
@@ -80,6 +81,9 @@ public final class ModServerEvents {
 
     @SubscribeEvent
     public static void onVillagerTrades(VillagerTradesEvent event) {
+        if (!ChaoshanConfig.isVillagerTradesEnabled()) {
+            return;
+        }
         if (event.getType() == VillagerProfession.FARMER) {
             event.getTrades().get(1).add(new BasicItemListing(
                     new ItemStack(Items.EMERALD, 1),
@@ -152,6 +156,9 @@ public final class ModServerEvents {
 
     @SubscribeEvent
     public static void onWandererTrades(WandererTradesEvent event) {
+        if (!ChaoshanConfig.isWandererTradesEnabled()) {
+            return;
+        }
         event.getGenericTrades().add(new BasicItemListing(
                 new ItemStack(Items.EMERALD, 3),
                 new ItemStack(ModItems.GOOSE_EGG.get(), 2),
@@ -166,7 +173,7 @@ public final class ModServerEvents {
 
     @SubscribeEvent
     public static void onLootTableLoad(LootTableLoadEvent event) {
-        if (!VILLAGE_CHEST_TABLES.contains(event.getName())) {
+        if (!ChaoshanConfig.isVillageChestLootEnabled() || !VILLAGE_CHEST_TABLES.contains(event.getName())) {
             return;
         }
         LootPool extraPool = LootPool.lootPool()

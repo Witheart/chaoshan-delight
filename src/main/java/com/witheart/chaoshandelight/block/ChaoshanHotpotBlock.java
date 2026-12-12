@@ -1,6 +1,7 @@
 package com.witheart.chaoshandelight.block;
 
 import com.witheart.chaoshandelight.registry.ModItems;
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
@@ -13,10 +14,14 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.Mirror;
 import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.state.BlockState;
@@ -27,6 +32,9 @@ import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.List;
 
 /**
  * Placeable Chaoshan beef hotpot feast block holding up to 4 servings scooped with bowls.
@@ -93,7 +101,12 @@ public class ChaoshanHotpotBlock extends Block {
 
     @Override
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
-        if (state.getValue(SERVINGS) > 0 && random.nextFloat() < 0.35F) {
+        if (state.getValue(SERVINGS) <= 0) {
+            return;
+        }
+        if (PlaceableBlockSupport.isHeatSource(level.getBlockState(pos.below()))) {
+            PlaceableBlockSupport.spawnSimmerEffects(level, pos, random, 0.62D);
+        } else if (random.nextFloat() < 0.35F) {
             double offsetX = (random.nextDouble() - 0.5D) * 0.3D;
             double offsetZ = (random.nextDouble() - 0.5D) * 0.3D;
             level.addParticle(
@@ -106,6 +119,35 @@ public class ChaoshanHotpotBlock extends Block {
                     0.0D
             );
         }
+    }
+
+    @Override
+    public boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
+        return PlaceableBlockSupport.canRestOnBlockBelow(level, pos);
+    }
+
+    @Override
+    public BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
+        if (direction == Direction.DOWN && !state.canSurvive(level, pos)) {
+            return Blocks.AIR.defaultBlockState();
+        }
+        return super.updateShape(state, direction, neighborState, level, pos, neighborPos);
+    }
+
+    @Override
+    public boolean hasAnalogOutputSignal(BlockState state) {
+        return true;
+    }
+
+    @Override
+    public int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos) {
+        return state.getValue(SERVINGS);
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, @Nullable BlockGetter level, List<Component> tooltip, TooltipFlag flag) {
+        tooltip.add(Component.translatable("tooltip.chaoshan_delight.chaoshan_beef_hotpot").withStyle(ChatFormatting.GRAY));
+        super.appendHoverText(stack, level, tooltip, flag);
     }
 
     @Override

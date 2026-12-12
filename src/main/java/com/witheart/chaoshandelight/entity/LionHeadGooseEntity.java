@@ -1,6 +1,7 @@
 package com.witheart.chaoshandelight.entity;
 
 import com.witheart.chaoshandelight.ChaoshanDelight;
+import com.witheart.chaoshandelight.config.ChaoshanConfig;
 import com.witheart.chaoshandelight.registry.ModEntities;
 import com.witheart.chaoshandelight.registry.ModItems;
 import com.witheart.chaoshandelight.registry.ModSounds;
@@ -36,8 +37,8 @@ import net.minecraft.world.entity.ai.goal.LookAtPlayerGoal;
 import net.minecraft.world.entity.ai.goal.MeleeAttackGoal;
 import net.minecraft.world.entity.ai.goal.PanicGoal;
 import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
+import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
 import net.minecraft.world.entity.ai.goal.TemptGoal;
-import net.minecraft.world.entity.ai.goal.WaterAvoidingRandomStrollGoal;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.ResetUniversalAngerTargetGoal;
 import net.minecraft.world.entity.animal.Animal;
@@ -76,7 +77,7 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
             SynchedEntityData.defineId(LionHeadGooseEntity.class, EntityDataSerializers.INT);
     private static final UniformInt PERSISTENT_ANGER_TIME = TimeUtil.rangeOfSeconds(20, 39);
 
-    public int eggTime = this.random.nextInt(6000) + 6000;
+    public int eggTime = nextEggTime();
     private int idleFlapCooldown = 140 + this.random.nextInt(180);
     private int angryHonkCooldown = 0;
     @Nullable
@@ -128,7 +129,7 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
         this.goalSelector.addGoal(3, new BreedGoal(this, 1.0D));
         this.goalSelector.addGoal(4, new TemptGoal(this, 1.1D, Ingredient.of(GOOSE_TEMPT_ITEMS), false));
         this.goalSelector.addGoal(5, new FollowParentGoal(this, 1.1D));
-        this.goalSelector.addGoal(6, new WaterAvoidingRandomStrollGoal(this, 1.0D));
+        this.goalSelector.addGoal(6, new RandomStrollGoal(this, 1.0D));
         this.goalSelector.addGoal(7, new LookAtPlayerGoal(this, Player.class, 6.0F));
         this.goalSelector.addGoal(8, new RandomLookAroundGoal(this));
 
@@ -140,7 +141,9 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
     public void aiStep() {
         super.aiStep();
         Vec3 delta = this.getDeltaMovement();
-        if (!this.onGround() && delta.y < 0.0D) {
+        if (this.isInWater() && delta.y < -0.02D) {
+            this.setDeltaMovement(delta.x, -0.02D, delta.z);
+        } else if (!this.onGround() && !this.isInWater() && delta.y < 0.0D) {
             this.setDeltaMovement(delta.multiply(1.0D, 0.6D, 1.0D));
         }
         if (!this.level().isClientSide) {
@@ -175,7 +178,7 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
                 this.playSound(SoundEvents.CHICKEN_EGG, 1.0F, (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 0.75F);
                 this.spawnAtLocation(ModItems.GOOSE_EGG.get());
                 this.triggerWingFlap(26);
-                this.eggTime = this.random.nextInt(6000) + 6000;
+                this.eggTime = nextEggTime();
             }
         }
     }
@@ -200,6 +203,12 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
         }
     }
 
+    private int nextEggTime() {
+        int min = ChaoshanConfig.getGooseEggMinTicks();
+        int max = ChaoshanConfig.getGooseEggMaxTicks();
+        return min + this.random.nextInt(Math.max(1, max - min + 1));
+    }
+
     @Override
     public boolean hurt(DamageSource source, float amount) {
         boolean result = super.hurt(source, amount);
@@ -207,9 +216,10 @@ public class LionHeadGooseEntity extends Animal implements NeutralMob {
             this.triggerWingFlap(30);
             if (source.getEntity() instanceof LivingEntity attacker
                     && !(attacker instanceof Player p && (p.isCreative() || p.isSpectator()))) {
+                double alertRadius = ChaoshanConfig.getGooseFlockAlertRadius();
                 List<LionHeadGooseEntity> nearby = this.level().getEntitiesOfClass(
                         LionHeadGooseEntity.class,
-                        this.getBoundingBox().inflate(24.0D, 10.0D, 24.0D)
+                        this.getBoundingBox().inflate(alertRadius, 10.0D, alertRadius)
                 );
                 boolean playedAlertHonk = false;
                 for (LionHeadGooseEntity other : nearby) {

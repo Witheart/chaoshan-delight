@@ -167,5 +167,15 @@
   "subtitles.chaoshan_delight.goose_death": "Lion-Head Goose dies",
   "subtitles.chaoshan_delight.gosling_ambient": "Gosling peeps",
   "subtitles.chaoshan_delight.gosling_hurt": "Gosling hurts",
-  "subtitles.chaoshan_delight.gosling_death": "Gosling dies"
+  "subtitles.chaoshan_delight.gosling_death": "Gosling dies",
+  "tooltip.chaoshan_delight.chaoshan_beef_hotpot": "Place on a table or lit stove/campfire; scoop 4 bowls with empty bowls (supports comparator output).",
+  "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood_platter": "Chilled Chaoshan raw marinated seafood platter; scoop 4 bowls with empty bowls (supports comparator output).",
+  "jei.chaoshan_delight.info.hotpot": "Right-click to place on tables or lit Farmer's Delight stoves/campfires (simmers & bubbles over heat). Scoop up to 4 bowls with empty bowls; comparators read remaining servings.",
+  "jei.chaoshan_delight.info.claypot_congee": "Place on tables or heat sources to simmer. Use empty bowls to scoop 4 servings of Claypot Congee; returns a flower pot when empty.",
+  "jei.chaoshan_delight.info.raw_marinated_platter": "Use empty bowls to scoop 4 servings of Chaoshan Raw Marinated Seafood (Strength + Speed, configurable Nausea chance).",
+  "jei.chaoshan_delight.info.gongfu_tea_set": "Right-click to drink 3 cups, clearing Nausea and Sticky Teeth and counting toward the Chaoshan Grand Feast advancement. Refill with Water Bottles or switch tea with Dancong / Yashixiang Tea.",
+  "jei.chaoshan_delight.info.goose_carcass": "Obtained via Butchercraft's Butcher Knife on a Lion-Head Goose. Process on a Butcher Block for offal (liver, gizzard, tripe), or pluck quickly with Shears on a Farmer's Delight Cutting Board.",
+  "jei.chaoshan_delight.info.goose_egg": "Throw or fire from a Dispenser for a 25% chance (1/32 for 4) to hatch goslings, or use as #forge:eggs in cooking.",
+  "jei.chaoshan_delight.info.shacha_sauce": "King Brand Shacha Sauce: essential Chaoshan condiment, and can be placed directly in 3D by right-clicking any block.",
+  "jei.chaoshan_delight.info.fish_sauce": "Chaoshan Fish Sauce: fermented umami seasoning; right-click any block to place the 3D bottle."
 }

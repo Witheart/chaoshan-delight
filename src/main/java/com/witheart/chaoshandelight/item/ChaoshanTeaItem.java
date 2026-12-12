@@ -29,6 +29,7 @@ public class ChaoshanTeaItem extends ChaoshanFoodItem {
         super(properties, Items.GLASS_BOTTLE, 0, comfortTicks, tooltipKey, false);
         this.hasteTicks = hasteTicks;
         this.speedTicks = speedTicks;
+        this.drinkable();
     }
 
     @Override
