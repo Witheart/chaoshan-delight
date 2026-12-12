@@ -1,0 +1,33 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "butchercraft"
+        }
+      ],
+      "recipe": {
+        "type": "farmersdelight:cooking",
+        "container": {
+          "item": "minecraft:bowl"
+        },
+        "cookingtime": 220,
+        "experience": 2.0,
+        "ingredients": [
+          { "item": "butchercraft:liver" },
+          { "item": "butchercraft:stomach" },
+          { "item": "butchercraft:tripe" },
+          { "item": "chaoshan_delight:fish_sauce" },
+          { "tag": "chaoshan_delight:braised_spices" }
+        ],
+        "recipe_book_tab": "meals",
+        "result": {
+          "item": "chaoshan_delight:braised_goose_offal_platter",
+          "count": 2
+        }
+      }
+    }
+  ]
+}

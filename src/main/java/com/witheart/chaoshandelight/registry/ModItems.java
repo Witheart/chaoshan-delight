@@ -193,6 +193,51 @@ public final class ModItems {
             )
     );
 
+    public static final RegistryObject<Item> BRAISED_GOOSE_HEAD_NECK = ITEMS.register(
+            "braised_goose_head_neck",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder()
+                                    .nutrition(12)
+                                    .saturationMod(0.95F)
+                                    .meat()
+                                    .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 1200, 0), 1.0F)
+                                    .build()
+                    ),
+                    null,
+                    4200,
+                    3600,
+                    "tooltip.chaoshan_delight.braised_goose_head_neck"
+            ).placeable(ModBlocks.PLACED_BRAISED_GOOSE_HEAD_NECK)
+    );
+
+    public static final RegistryObject<Item> BRAISED_GOOSE_WINGS = ITEMS.register(
+            "braised_goose_wings",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(9).saturationMod(0.85F).meat().fast().build()
+                    ),
+                    null,
+                    2400,
+                    1800,
+                    "tooltip.chaoshan_delight.braised_goose_wings"
+            ).placeable(ModBlocks.PLACED_BRAISED_GOOSE_WINGS)
+    );
+
+    public static final RegistryObject<Item> BRAISED_GOOSE_OFFAL_PLATTER = ITEMS.register(
+            "braised_goose_offal_platter",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties()
+                            .stacksTo(16)
+                            .craftRemainder(Items.BOWL)
+                            .food(new FoodProperties.Builder().nutrition(14).saturationMod(0.95F).meat().build()),
+                    Items.BOWL,
+                    4800,
+                    4800,
+                    "tooltip.chaoshan_delight.braised_goose_offal_platter"
+            ).placeable(ModBlocks.PLACED_BRAISED_GOOSE_OFFAL_PLATTER)
+    );
+
     public static final RegistryObject<Item> LION_HEAD_GOOSE_SPAWN_EGG = ITEMS.register(
             "lion_head_goose_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.LION_HEAD_GOOSE, 0x8C7B6B, 0x3A2E28, new Item.Properties())
@@ -374,6 +419,45 @@ public final class ModItems {
                     1200,
                     "tooltip.chaoshan_delight.fish_rice"
             )
+    );
+
+    public static final RegistryObject<Item> FISH_ROLL = ITEMS.register(
+            "fish_roll",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(8).saturationMod(0.85F).fast().build()
+                    ),
+                    null,
+                    1800,
+                    0,
+                    "tooltip.chaoshan_delight.fish_roll"
+            )
+    );
+
+    public static final RegistryObject<Item> FISH_DUMPLING = ITEMS.register(
+            "fish_dumpling",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(8).saturationMod(0.85F).fast().build()
+                    ),
+                    null,
+                    1800,
+                    1200,
+                    "tooltip.chaoshan_delight.fish_dumpling"
+            )
+    );
+
+    public static final RegistryObject<Item> PUNING_FRIED_TOFU = ITEMS.register(
+            "puning_fried_tofu",
+            () -> new ChaoshanFoodItem(
+                    new Item.Properties().food(
+                            new FoodProperties.Builder().nutrition(8).saturationMod(0.8F).build()
+                    ),
+                    null,
+                    1200,
+                    1800,
+                    "tooltip.chaoshan_delight.puning_fried_tofu"
+            ).placeable(ModBlocks.PLACED_PUNING_FRIED_TOFU)
     );
 
     public static final RegistryObject<Item> DUAL_FLAVOR_ZONGZI = ITEMS.register(

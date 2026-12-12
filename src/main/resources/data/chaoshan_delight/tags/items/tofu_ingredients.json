@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "rtdd:soybean", "required": false },
+    { "id": "seeddelight:acorn_tofu", "required": false },
+    { "id": "#forge:tofu", "required": false },
+    { "id": "#forge:crops/soybean", "required": false },
+    { "id": "vintagedelight:peanut", "required": false },
+    "farmersdelight:milk_bottle",
+    "minecraft:wheat_seeds"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    { "tag": "forge:raw_fishes" },
+    { "tag": "forge:raw_fishes" },
+    { "tag": "forge:raw_pork" },
+    { "item": "minecraft:brown_mushroom" },
+    { "item": "farmersdelight:onion" }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:fish_roll",
+    "count": 2
+  }
+}

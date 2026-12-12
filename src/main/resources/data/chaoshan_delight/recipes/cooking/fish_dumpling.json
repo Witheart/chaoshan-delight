@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    { "tag": "forge:raw_fishes" },
+    { "tag": "forge:raw_fishes" },
+    { "tag": "forge:raw_pork" },
+    { "item": "chaoshan_delight:fish_sauce" },
+    { "tag": "forge:eggs" }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:fish_dumpling",
+    "count": 2
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 240,
+  "experience": 1.5,
+  "ingredients": [
+    { "item": "chaoshan_delight:raw_goose" },
+    { "item": "chaoshan_delight:raw_goose" },
+    { "item": "chaoshan_delight:fish_sauce" },
+    { "item": "farmersdelight:onion" },
+    { "item": "minecraft:sugar" },
+    { "tag": "chaoshan_delight:braised_spices" }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:braised_goose_head_neck",
+    "count": 1
+  }
+}

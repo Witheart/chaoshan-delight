@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:onion",
+    "farmersdelight:cabbage_leaf",
+    "minecraft:fern",
+    "minecraft:seagrass",
+    { "id": "#forge:crops/greenonion", "required": false },
+    { "id": "#forge:herbs", "required": false }
+  ]
+}

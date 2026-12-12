@@ -126,6 +126,18 @@ public final class ModBlocks {
     public static final RegistryObject<Block> PLACED_LONGJIANG_PORK_TROTTER_RICE = registerPlaced(
             "placed_longjiang_pork_trotter_rice", WIDE_RICE_BOWL_SHAPE, ModItems.LONGJIANG_PORK_TROTTER_RICE, true, 0.30D, SoundType.DECORATED_POT, MapColor.QUARTZ
     );
+    public static final RegistryObject<Block> PLACED_PUNING_FRIED_TOFU = registerPlaced(
+            "placed_puning_fried_tofu", PLATE_OVAL_SHAPE, ModItems.PUNING_FRIED_TOFU, true, 0.24D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_BRAISED_GOOSE_HEAD_NECK = registerPlaced(
+            "placed_braised_goose_head_neck", PLATE_OVAL_SHAPE, ModItems.BRAISED_GOOSE_HEAD_NECK, true, 0.28D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_BRAISED_GOOSE_WINGS = registerPlaced(
+            "placed_braised_goose_wings", PLATE_OVAL_SHAPE, ModItems.BRAISED_GOOSE_WINGS, true, 0.24D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
+    public static final RegistryObject<Block> PLACED_BRAISED_GOOSE_OFFAL_PLATTER = registerPlaced(
+            "placed_braised_goose_offal_platter", WIDE_RICE_BOWL_SHAPE, ModItems.BRAISED_GOOSE_OFFAL_PLATTER, true, 0.26D, SoundType.DECORATED_POT, MapColor.QUARTZ
+    );
 
     private static RegistryObject<Block> registerPlaced(
             String name,

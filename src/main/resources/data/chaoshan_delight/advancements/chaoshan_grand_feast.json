@@ -43,6 +43,12 @@
     "corn_pancake": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:corn_pancake"] } } },
     "chaoshan_pork_rice_vermicelli": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:chaoshan_pork_rice_vermicelli"] } } },
     "longjiang_pork_trotter_rice": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:longjiang_pork_trotter_rice"] } } },
+    "fish_roll": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:fish_roll"] } } },
+    "fish_dumpling": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:fish_dumpling"] } } },
+    "puning_fried_tofu": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:puning_fried_tofu"] } } },
+    "braised_goose_head_neck": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:braised_goose_head_neck"] } } },
+    "braised_goose_wings": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:braised_goose_wings"] } } },
+    "braised_goose_offal_platter": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:braised_goose_offal_platter"] } } },
     "fenghuang_dancong_tea": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:fenghuang_dancong_tea"] } } },
     "yashixiang_tea": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:yashixiang_tea"] } } },
     "yashixiang_lemon_tea": { "trigger": "minecraft:consume_item", "conditions": { "item": { "items": ["chaoshan_delight:yashixiang_lemon_tea"] } } }

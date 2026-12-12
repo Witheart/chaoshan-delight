@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    { "item": "chaoshan_delight:raw_goose" },
+    { "item": "minecraft:feather" },
+    { "item": "chaoshan_delight:fish_sauce" },
+    { "tag": "chaoshan_delight:braised_spices" }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:braised_goose_wings",
+    "count": 2
+  }
+}

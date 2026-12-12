@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "butchercraft:liver", "required": false },
+    { "id": "butchercraft:stomach", "required": false },
+    { "id": "butchercraft:tripe", "required": false },
+    { "id": "butchercraft:heart", "required": false },
+    "chaoshan_delight:raw_goose"
+  ]
+}

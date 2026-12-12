@@ -44,6 +44,9 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.GOOSE_CARCASS.get());
                         output.accept(ModItems.RAW_GOOSE.get());
                         output.accept(ModItems.BRAISED_GOOSE.get());
+                        output.accept(ModItems.BRAISED_GOOSE_HEAD_NECK.get());
+                        output.accept(ModItems.BRAISED_GOOSE_WINGS.get());
+                        output.accept(ModItems.BRAISED_GOOSE_OFFAL_PLATTER.get());
 
                         // Snacks, Rice Cakes & Seafood
                         output.accept(ModItems.CHAOSHAN_RICE_ROLL.get());
@@ -52,6 +55,7 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.OYSTER_OMELETTE.get());
                         output.accept(ModItems.RED_PEACH_KUEH.get());
                         output.accept(ModItems.RADISH_CAKE.get());
+                        output.accept(ModItems.PUNING_FRIED_TOFU.get());
                         output.accept(ModItems.DUAL_FLAVOR_ZONGZI.get());
                         output.accept(ModItems.CHAOSHAN_PORK_ROLL.get());
                         output.accept(ModItems.CORN_PANCAKE.get());
@@ -61,6 +65,8 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.CLAYPOT_CONGEE_POT.get());
                         output.accept(ModItems.CLAYPOT_CONGEE.get());
                         output.accept(ModItems.FISH_RICE.get());
+                        output.accept(ModItems.FISH_ROLL.get());
+                        output.accept(ModItems.FISH_DUMPLING.get());
                         output.accept(ModItems.CHAOSHAN_RAW_MARINATED_SEAFOOD_PLATTER.get());
                         output.accept(ModItems.CHAOSHAN_RAW_MARINATED_SEAFOOD.get());
 

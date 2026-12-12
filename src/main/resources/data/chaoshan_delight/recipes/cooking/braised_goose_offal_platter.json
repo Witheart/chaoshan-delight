@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "cookingtime": 220,
+  "experience": 1.5,
+  "ingredients": [
+    { "item": "chaoshan_delight:raw_goose" },
+    { "tag": "chaoshan_delight:goose_offal_ingredients" },
+    { "item": "chaoshan_delight:fish_sauce" },
+    { "item": "farmersdelight:onion" },
+    { "tag": "chaoshan_delight:braised_spices" }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:braised_goose_offal_platter",
+    "count": 1
+  }
+}

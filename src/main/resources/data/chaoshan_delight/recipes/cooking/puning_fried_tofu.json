@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    { "tag": "chaoshan_delight:tofu_ingredients" },
+    { "tag": "chaoshan_delight:tofu_ingredients" },
+    { "tag": "chaoshan_delight:cao_zai_herbs" },
+    { "tag": "chaoshan_delight:salt_ingredients" }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "chaoshan_delight:puning_fried_tofu",
+    "count": 2
+  }
+}
