@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "chaoshan_delight:claypot_congee_pot",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "chaoshan_delight:claypot_congee_pot",
+                  "properties": {
+                    "servings": "4"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:flower_pot"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -331,6 +331,11 @@ public final class ModItems {
             () -> new BlockItem(ModBlocks.CHAOSHAN_RAW_MARINATED_SEAFOOD_PLATTER.get(), new Item.Properties().stacksTo(1))
     );
 
+    public static final RegistryObject<Item> CLAYPOT_CONGEE_POT = ITEMS.register(
+            "claypot_congee_pot",
+            () -> new BlockItem(ModBlocks.CLAYPOT_CONGEE_POT.get(), new Item.Properties().stacksTo(1))
+    );
+
     public static final RegistryObject<Item> CLAYPOT_CONGEE = ITEMS.register(
             "claypot_congee",
             () -> new ChaoshanFoodItem(

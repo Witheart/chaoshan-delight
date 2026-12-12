@@ -1,6 +1,7 @@
 package com.witheart.chaoshandelight.registry;
 
 import com.witheart.chaoshandelight.ChaoshanDelight;
+import com.witheart.chaoshandelight.block.ChaoshanClaypotCongeeBlock;
 import com.witheart.chaoshandelight.block.ChaoshanHotpotBlock;
 import com.witheart.chaoshandelight.block.ChaoshanRawMarinatedPlatterBlock;
 import com.witheart.chaoshandelight.block.GongfuTeaSetBlock;
@@ -48,6 +49,17 @@ public final class ModBlocks {
                             .mapColor(MapColor.QUARTZ)
                             .strength(0.5F)
                             .sound(SoundType.GLASS)
+                            .noOcclusion()
+            )
+    );
+
+    public static final RegistryObject<Block> CLAYPOT_CONGEE_POT = BLOCKS.register(
+            "claypot_congee_pot",
+            () -> new ChaoshanClaypotCongeeBlock(
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.TERRACOTTA_BROWN)
+                            .strength(0.6F)
+                            .sound(SoundType.DECORATED_POT)
                             .noOcclusion()
             )
     );

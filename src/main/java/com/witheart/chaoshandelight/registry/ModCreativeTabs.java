@@ -57,6 +57,7 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.SUGAR_SCALLION_PANCAKE.get());
                         output.accept(ModItems.GRASS_JELLY.get());
                         output.accept(ModItems.WHITE_SUGAR_GRASS_JELLY.get());
+                        output.accept(ModItems.CLAYPOT_CONGEE_POT.get());
                         output.accept(ModItems.CLAYPOT_CONGEE.get());
                         output.accept(ModItems.FISH_RICE.get());
                         output.accept(ModItems.CHAOSHAN_RAW_MARINATED_SEAFOOD_PLATTER.get());
