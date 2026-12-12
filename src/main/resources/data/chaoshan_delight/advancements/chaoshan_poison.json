@@ -15,23 +15,8 @@
     "announce_to_chat": true
   },
   "criteria": {
-    "ate_marinated": {
-      "trigger": "minecraft:consume_item",
-      "conditions": {
-        "item": {
-          "items": [
-            "chaoshan_delight:chaoshan_raw_marinated_seafood"
-          ]
-        }
-      }
-    },
-    "got_nausea": {
-      "trigger": "minecraft:effects_changed",
-      "conditions": {
-        "effects": {
-          "minecraft:nausea": {}
-        }
-      }
+    "poisoned_by_raw_marinated": {
+      "trigger": "minecraft:impossible"
     }
   }
 }

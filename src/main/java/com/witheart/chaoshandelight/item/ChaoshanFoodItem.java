@@ -1,10 +1,14 @@
 package com.witheart.chaoshandelight.item;
 
+import com.witheart.chaoshandelight.ChaoshanDelight;
 import net.minecraft.ChatFormatting;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
@@ -22,6 +26,7 @@ import java.util.List;
 public class ChaoshanFoodItem extends Item {
     private static final ResourceLocation FD_NOURISHMENT = new ResourceLocation("farmersdelight", "nourishment");
     private static final ResourceLocation FD_COMFORT = new ResourceLocation("farmersdelight", "comfort");
+    private static final ResourceLocation POISON_ADVANCEMENT = new ResourceLocation(ChaoshanDelight.MOD_ID, "chaoshan_poison");
 
     @Nullable
     private final Item containerItem;
@@ -30,6 +35,7 @@ public class ChaoshanFoodItem extends Item {
     @Nullable
     private final String tooltipKey;
     private final boolean extinguishesFire;
+    private final boolean rawMarinatedPoison;
 
     public ChaoshanFoodItem(
             Properties properties,
@@ -38,7 +44,7 @@ public class ChaoshanFoodItem extends Item {
             int comfortTicks,
             @Nullable String tooltipKey
     ) {
-        this(properties, containerItem, nourishmentTicks, comfortTicks, tooltipKey, false);
+        this(properties, containerItem, nourishmentTicks, comfortTicks, tooltipKey, false, false);
     }
 
     public ChaoshanFoodItem(
@@ -49,12 +55,25 @@ public class ChaoshanFoodItem extends Item {
             @Nullable String tooltipKey,
             boolean extinguishesFire
     ) {
+        this(properties, containerItem, nourishmentTicks, comfortTicks, tooltipKey, extinguishesFire, false);
+    }
+
+    public ChaoshanFoodItem(
+            Properties properties,
+            @Nullable Item containerItem,
+            int nourishmentTicks,
+            int comfortTicks,
+            @Nullable String tooltipKey,
+            boolean extinguishesFire,
+            boolean rawMarinatedPoison
+    ) {
         super(properties);
         this.containerItem = containerItem;
         this.nourishmentTicks = nourishmentTicks;
         this.comfortTicks = comfortTicks;
         this.tooltipKey = tooltipKey;
         this.extinguishesFire = extinguishesFire;
+        this.rawMarinatedPoison = rawMarinatedPoison;
     }
 
     @Override
@@ -63,6 +82,15 @@ public class ChaoshanFoodItem extends Item {
         if (!level.isClientSide) {
             if (extinguishesFire) {
                 entity.clearFire();
+            }
+            if (rawMarinatedPoison && level.getRandom().nextFloat() < 0.25F) {
+                entity.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 300, 0));
+                if (entity instanceof ServerPlayer serverPlayer && serverPlayer.getServer() != null) {
+                    Advancement adv = serverPlayer.getServer().getAdvancements().getAdvancement(POISON_ADVANCEMENT);
+                    if (adv != null) {
+                        serverPlayer.getAdvancements().award(adv, "poisoned_by_raw_marinated");
+                    }
+                }
             }
             applyOptionalEffect(entity, FD_NOURISHMENT, nourishmentTicks);
             applyOptionalEffect(entity, FD_COMFORT, comfortTicks);

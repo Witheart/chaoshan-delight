@@ -154,12 +154,13 @@ public final class ModItems {
                                     .saturationMod(0.85F)
                                     .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_BOOST, 3600, 0), 1.0F)
                                     .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 3600, 0), 1.0F)
-                                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 0.25F)
                                     .build()),
                     Items.BOWL,
                     3600,
                     0,
-                    "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood"
+                    "tooltip.chaoshan_delight.chaoshan_raw_marinated_seafood",
+                    false,
+                    true
             )
     );
 
