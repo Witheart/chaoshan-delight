@@ -1,1327 +1,2623 @@
-﻿{
-    "parent":  "minecraft:block/block",
-    "textures":  {
-                     "label":  "chaoshan_delight:block/bottle_fish_sauce_label",
-                     "neck":  "chaoshan_delight:block/bottle_fish_sauce_neck",
-                     "particle":  "chaoshan_delight:block/bottle_fish_sauce_glass",
-                     "glass":  "chaoshan_delight:block/bottle_fish_sauce_glass",
-                     "cap":  "chaoshan_delight:block/bottle_fish_sauce_cap",
-                     "label_side":  "chaoshan_delight:block/bottle_fish_sauce_label_side"
-                 },
-    "elements":  [
-                     {
-                         "from":  [
-                                      6.02,
-                                      0,
-                                      6.97
-                                  ],
-                         "to":  [
-                                    9.98,
-                                    0.45,
-                                    9.03
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.97,
-                                      0,
-                                      6.02
-                                  ],
-                         "to":  [
-                                    9.03,
-                                    0.45,
-                                    9.98
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.876,
-                                      0.002,
-                                      7.329
-                                  ],
-                         "to":  [
-                                    10.124,
-                                    0.448,
-                                    8.671
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         0,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.876,
-                                      0.004,
-                                      7.329
-                                  ],
-                         "to":  [
-                                    10.124,
-                                    0.446,
-                                    8.671
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         0,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.75,
-                                      0.45,
-                                      6.83
-                                  ],
-                         "to":  [
-                                    10.25,
-                                    1.2,
-                                    9.17
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.83,
-                                      0.45,
-                                      5.75
-                                  ],
-                         "to":  [
-                                    9.17,
-                                    1.2,
-                                    10.25
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.587,
-                                      0.452,
-                                      7.238
-                                  ],
-                         "to":  [
-                                    10.413,
-                                    1.198,
-                                    8.762
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         0.45,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.587,
-                                      0.454,
-                                      7.238
-                                  ],
-                         "to":  [
-                                    10.413,
-                                    1.196,
-                                    8.762
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         0.45,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.72,
-                                      1.2,
-                                      6.814
-                                  ],
-                         "to":  [
-                                    10.28,
-                                    6.05,
-                                    9.186
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "north":  {
-                                                     "texture":  "#label_side"
-                                                 },
-                                       "south":  {
-                                                     "texture":  "#label_side"
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#label"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "west":  {
-                                                    "texture":  "#label"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.814,
-                                      1.2,
-                                      5.72
-                                  ],
-                         "to":  [
-                                    9.186,
-                                    6.05,
-                                    10.28
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#label_side"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#label"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#label"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#label_side"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.554,
-                                      1.202,
-                                      7.228
-                                  ],
-                         "to":  [
-                                    10.446,
-                                    6.048,
-                                    8.772
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         1.2,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#label_side"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#label_side"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#label_side"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#label_side"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.554,
-                                      1.204,
-                                      7.228
-                                  ],
-                         "to":  [
-                                    10.446,
-                                    6.046,
-                                    8.772
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         1.2,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#label_side"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#label_side"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#label_side"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#label_side"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.98,
-                                      6.05,
-                                      6.99
-                                  ],
-                         "to":  [
-                                    10.02,
-                                    6.85,
-                                    9.01
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.99,
-                                      6.05,
-                                      5.98
-                                  ],
-                         "to":  [
-                                    9.01,
-                                    6.85,
-                                    10.02
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.862,
-                                      6.052,
-                                      7.287
-                                  ],
-                         "to":  [
-                                    10.138,
-                                    6.848,
-                                    8.713
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         6.05,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.862,
-                                      6.054,
-                                      7.287
-                                  ],
-                         "to":  [
-                                    10.138,
-                                    6.846,
-                                    8.713
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         6.05,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.38,
-                                      6.85,
-                                      7.222
-                                  ],
-                         "to":  [
-                                    9.62,
-                                    7.65,
-                                    8.778
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.222,
-                                      6.85,
-                                      6.38
-                                  ],
-                         "to":  [
-                                    8.778,
-                                    7.65,
-                                    9.62
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.308,
-                                      6.852,
-                                      7.406
-                                  ],
-                         "to":  [
-                                    9.692,
-                                    7.648,
-                                    8.594
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         6.85,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.308,
-                                      6.854,
-                                      7.406
-                                  ],
-                         "to":  [
-                                    9.692,
-                                    7.646,
-                                    8.594
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         6.85,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.75,
-                                      7.65,
-                                      7.425
-                                  ],
-                         "to":  [
-                                    9.25,
-                                    8.35,
-                                    8.575
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.425,
-                                      7.65,
-                                      6.75
-                                  ],
-                         "to":  [
-                                    8.575,
-                                    8.35,
-                                    9.25
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.712,
-                                      7.652,
-                                      7.524
-                                  ],
-                         "to":  [
-                                    9.288,
-                                    8.348,
-                                    8.476
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         7.65,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.712,
-                                      7.654,
-                                      7.524
-                                  ],
-                         "to":  [
-                                    9.288,
-                                    8.346,
-                                    8.476
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         7.65,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#glass"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#glass"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#glass"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.85,
-                                      8.35,
-                                      7.471
-                                  ],
-                         "to":  [
-                                    9.15,
-                                    9.35,
-                                    8.529
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "north":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "south":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#neck"
-                                              },
-                                       "west":  {
-                                                    "texture":  "#neck"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.471,
-                                      8.35,
-                                      6.85
-                                  ],
-                         "to":  [
-                                    8.529,
-                                    9.35,
-                                    9.15
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#neck"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#neck"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.815,
-                                      8.352,
-                                      7.562
-                                  ],
-                         "to":  [
-                                    9.185,
-                                    9.348,
-                                    8.438
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         8.35,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#neck"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#neck"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.815,
-                                      8.354,
-                                      7.562
-                                  ],
-                         "to":  [
-                                    9.185,
-                                    9.346,
-                                    8.438
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         8.35,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#glass"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#neck"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#neck"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.02,
-                                      9.35,
-                                      7.549
-                                  ],
-                         "to":  [
-                                    8.98,
-                                    10.25,
-                                    8.451
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "north":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "south":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#neck"
-                                              },
-                                       "west":  {
-                                                    "texture":  "#neck"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.549,
-                                      9.35,
-                                      7.02
-                                  ],
-                         "to":  [
-                                    8.451,
-                                    10.25,
-                                    8.98
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#neck"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#neck"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.99,
-                                      9.352,
-                                      7.627
-                                  ],
-                         "to":  [
-                                    9.01,
-                                    10.248,
-                                    8.373
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         9.35,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#neck"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#neck"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.99,
-                                      9.354,
-                                      7.627
-                                  ],
-                         "to":  [
-                                    9.01,
-                                    10.246,
-                                    8.373
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         9.35,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#neck"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#neck"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#neck"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#neck"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.05,
-                                      10.25,
-                                      7.563
-                                  ],
-                         "to":  [
-                                    8.95,
-                                    11.2,
-                                    8.437
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#cap"
-                                                },
-                                       "north":  {
-                                                     "texture":  "#cap"
-                                                 },
-                                       "south":  {
-                                                     "texture":  "#cap"
-                                                 },
-                                       "east":  {
-                                                    "texture":  "#cap"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#cap"
-                                              },
-                                       "west":  {
-                                                    "texture":  "#cap"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.563,
-                                      10.25,
-                                      7.05
-                                  ],
-                         "to":  [
-                                    8.437,
-                                    11.2,
-                                    8.95
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#cap"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#cap"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#cap"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#cap"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#cap"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#cap"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.021,
-                                      10.252,
-                                      7.638
-                                  ],
-                         "to":  [
-                                    8.979,
-                                    11.198,
-                                    8.362
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         10.25,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#cap"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#cap"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#cap"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#cap"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#cap"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#cap"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.021,
-                                      10.254,
-                                      7.638
-                                  ],
-                         "to":  [
-                                    8.979,
-                                    11.196,
-                                    8.362
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         8,
-                                                         10.25,
-                                                         8
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -45
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#cap"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#cap"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#cap"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#cap"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#cap"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#cap"
-                                                }
-                                   }
-                     }
-                 ]
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "label": "chaoshan_delight:block/bottle_fish_sauce_label",
+    "neck": "chaoshan_delight:block/bottle_fish_sauce_neck",
+    "particle": "chaoshan_delight:block/bottle_fish_sauce_glass",
+    "glass": "chaoshan_delight:block/bottle_fish_sauce_glass",
+    "cap": "chaoshan_delight:block/bottle_fish_sauce_cap",
+    "label_side": "chaoshan_delight:block/bottle_fish_sauce_label_side"
+  },
+  "elements": [
+    {
+      "from": [
+        6.02,
+        0,
+        6.97
+      ],
+      "to": [
+        9.98,
+        0.45,
+        9.03
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.97,
+        0,
+        6.02
+      ],
+      "to": [
+        9.03,
+        0.45,
+        9.98
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.876,
+        0.002,
+        7.329
+      ],
+      "to": [
+        10.124,
+        0.448,
+        8.671
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          0,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.876,
+        0.004,
+        7.329
+      ],
+      "to": [
+        10.124,
+        0.446,
+        8.671
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          0,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.75,
+        0.45,
+        6.83
+      ],
+      "to": [
+        10.25,
+        1.2,
+        9.17
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.83,
+        0.45,
+        5.75
+      ],
+      "to": [
+        9.17,
+        1.2,
+        10.25
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.587,
+        0.452,
+        7.238
+      ],
+      "to": [
+        10.413,
+        1.198,
+        8.762
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          0.45,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.587,
+        0.454,
+        7.238
+      ],
+      "to": [
+        10.413,
+        1.196,
+        8.762
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          0.45,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.72,
+        1.2,
+        6.814
+      ],
+      "to": [
+        10.28,
+        6.05,
+        9.186
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#label",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#label",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.814,
+        1.2,
+        5.72
+      ],
+      "to": [
+        9.186,
+        6.05,
+        10.28
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#label",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#label",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.554,
+        1.202,
+        7.228
+      ],
+      "to": [
+        10.446,
+        6.048,
+        8.772
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          1.2,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.554,
+        1.204,
+        7.228
+      ],
+      "to": [
+        10.446,
+        6.046,
+        8.772
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          1.2,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#label_side",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.98,
+        6.05,
+        6.99
+      ],
+      "to": [
+        10.02,
+        6.85,
+        9.01
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.99,
+        6.05,
+        5.98
+      ],
+      "to": [
+        9.01,
+        6.85,
+        10.02
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.862,
+        6.052,
+        7.287
+      ],
+      "to": [
+        10.138,
+        6.848,
+        8.713
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          6.05,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.862,
+        6.054,
+        7.287
+      ],
+      "to": [
+        10.138,
+        6.846,
+        8.713
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          6.05,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.38,
+        6.85,
+        7.222
+      ],
+      "to": [
+        9.62,
+        7.65,
+        8.778
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.222,
+        6.85,
+        6.38
+      ],
+      "to": [
+        8.778,
+        7.65,
+        9.62
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.308,
+        6.852,
+        7.406
+      ],
+      "to": [
+        9.692,
+        7.648,
+        8.594
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          6.85,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.308,
+        6.854,
+        7.406
+      ],
+      "to": [
+        9.692,
+        7.646,
+        8.594
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          6.85,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.75,
+        7.65,
+        7.425
+      ],
+      "to": [
+        9.25,
+        8.35,
+        8.575
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.425,
+        7.65,
+        6.75
+      ],
+      "to": [
+        8.575,
+        8.35,
+        9.25
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.712,
+        7.652,
+        7.524
+      ],
+      "to": [
+        9.288,
+        8.348,
+        8.476
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          7.65,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.712,
+        7.654,
+        7.524
+      ],
+      "to": [
+        9.288,
+        8.346,
+        8.476
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          7.65,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.85,
+        8.35,
+        7.471
+      ],
+      "to": [
+        9.15,
+        9.35,
+        8.529
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.471,
+        8.35,
+        6.85
+      ],
+      "to": [
+        8.529,
+        9.35,
+        9.15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.815,
+        8.352,
+        7.562
+      ],
+      "to": [
+        9.185,
+        9.348,
+        8.438
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8.35,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.815,
+        8.354,
+        7.562
+      ],
+      "to": [
+        9.185,
+        9.346,
+        8.438
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8.35,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "texture": "#glass",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.02,
+        9.35,
+        7.549
+      ],
+      "to": [
+        8.98,
+        10.25,
+        8.451
+      ],
+      "faces": {
+        "down": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.549,
+        9.35,
+        7.02
+      ],
+      "to": [
+        8.451,
+        10.25,
+        8.98
+      ],
+      "faces": {
+        "down": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.99,
+        9.352,
+        7.627
+      ],
+      "to": [
+        9.01,
+        10.248,
+        8.373
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          9.35,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.99,
+        9.354,
+        7.627
+      ],
+      "to": [
+        9.01,
+        10.246,
+        8.373
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          9.35,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#neck",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.05,
+        10.25,
+        7.563
+      ],
+      "to": [
+        8.95,
+        11.2,
+        8.437
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.563,
+        10.25,
+        7.05
+      ],
+      "to": [
+        8.437,
+        11.2,
+        8.95
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.021,
+        10.252,
+        7.638
+      ],
+      "to": [
+        8.979,
+        11.198,
+        8.362
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          10.25,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "down": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.021,
+        10.254,
+        7.638
+      ],
+      "to": [
+        8.979,
+        11.196,
+        8.362
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          10.25,
+          8
+        ],
+        "axis": "y",
+        "angle": -45
+      },
+      "faces": {
+        "down": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#cap",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
 }

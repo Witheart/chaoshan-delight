@@ -1,592 +1,1204 @@
-﻿{
-    "parent":  "minecraft:block/block",
-    "textures":  {
-                     "plate":  "chaoshan_delight:block/dish_bowl_celadon",
-                     "herb":  "chaoshan_delight:block/claypot_scallion",
-                     "rim":  "chaoshan_delight:block/dish_bowl_rim_blue",
-                     "tofu":  "chaoshan_delight:block/dish_fried_tofu",
-                     "particle":  "chaoshan_delight:block/dish_bowl_celadon"
-                 },
-    "elements":  [
-                     {
-                         "from":  [
-                                      2.4,
-                                      0,
-                                      3.6
-                                  ],
-                         "to":  [
-                                    13.6,
-                                    0.85,
-                                    12.4
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#plate"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#plate"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#plate"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#plate"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#plate"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#plate"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      1.6,
-                                      0.45,
-                                      4.4
-                                  ],
-                         "to":  [
-                                    14.4,
-                                    1.3,
-                                    11.6
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#plate"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#plate"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#plate"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#plate"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#plate"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#plate"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      1.6,
-                                      1.15,
-                                      4.4
-                                  ],
-                         "to":  [
-                                    14.4,
-                                    1.85,
-                                    5.35
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#rim"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#rim"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#rim"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#rim"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#rim"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#rim"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      1.6,
-                                      1.15,
-                                      10.65
-                                  ],
-                         "to":  [
-                                    14.4,
-                                    1.85,
-                                    11.6
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#rim"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#rim"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#rim"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#rim"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#rim"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#rim"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      1.6,
-                                      1.15,
-                                      5.35
-                                  ],
-                         "to":  [
-                                    2.6,
-                                    1.85,
-                                    10.65
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#rim"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#rim"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#rim"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#rim"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#rim"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#rim"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      13.4,
-                                      1.15,
-                                      5.35
-                                  ],
-                         "to":  [
-                                    14.4,
-                                    1.85,
-                                    10.65
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#rim"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#rim"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#rim"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#rim"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#rim"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#rim"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      2.6,
-                                      1.25,
-                                      5.35
-                                  ],
-                         "to":  [
-                                    13.4,
-                                    1.5,
-                                    10.65
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#plate"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#plate"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#plate"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#plate"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#plate"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#plate"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      3.5,
-                                      1.48,
-                                      6.2
-                                  ],
-                         "to":  [
-                                    6.2,
-                                    2.75,
-                                    8.9
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         5,
-                                                         2,
-                                                         7.5
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  22.5
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#tofu"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#tofu"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#tofu"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#tofu"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#tofu"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#tofu"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      6.6,
-                                      1.48,
-                                      5.9
-                                  ],
-                         "to":  [
-                                    9.3,
-                                    2.82,
-                                    8.6
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#tofu"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#tofu"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#tofu"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#tofu"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#tofu"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#tofu"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5,
-                                      1.48,
-                                      8.2
-                                  ],
-                         "to":  [
-                                    7.7,
-                                    2.68,
-                                    10.6
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#tofu"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#tofu"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#tofu"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#tofu"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#tofu"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#tofu"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      8.2,
-                                      1.48,
-                                      8
-                                  ],
-                         "to":  [
-                                    10.8,
-                                    2.78,
-                                    10.4
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         5,
-                                                         2,
-                                                         7.5
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  22.5
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#tofu"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#tofu"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#tofu"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#tofu"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#tofu"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#tofu"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      4.1,
-                                      2.72,
-                                      6.8
-                                  ],
-                         "to":  [
-                                    5.7,
-                                    3.25,
-                                    8.2
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         5,
-                                                         2.9,
-                                                         7.5
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -22.5
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#herb"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#herb"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      7.2,
-                                      2.8,
-                                      6.5
-                                  ],
-                         "to":  [
-                                    8.8,
-                                    3.35,
-                                    7.9
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#herb"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#herb"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      5.8,
-                                      2.65,
-                                      8.8
-                                  ],
-                         "to":  [
-                                    7.4,
-                                    3.2,
-                                    10
-                                ],
-                         "rotation":  {
-                                          "origin":  [
-                                                         5,
-                                                         2.9,
-                                                         7.5
-                                                     ],
-                                          "axis":  "y",
-                                          "angle":  -22.5
-                                      },
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#herb"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#herb"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      8.9,
-                                      2.75,
-                                      8.6
-                                  ],
-                         "to":  [
-                                    10.3,
-                                    3.3,
-                                    9.8
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#herb"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#herb"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      11.2,
-                                      1.48,
-                                      6.8
-                                  ],
-                         "to":  [
-                                    13.1,
-                                    2.15,
-                                    8.8
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#plate"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#plate"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#plate"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#plate"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#plate"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#plate"
-                                                }
-                                   }
-                     },
-                     {
-                         "from":  [
-                                      11.5,
-                                      2.1,
-                                      7.1
-                                  ],
-                         "to":  [
-                                    12.8,
-                                    2.25,
-                                    8.5
-                                ],
-                         "faces":  {
-                                       "down":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "east":  {
-                                                    "texture":  "#herb"
-                                                },
-                                       "up":  {
-                                                  "texture":  "#herb"
-                                              },
-                                       "south":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "north":  {
-                                                     "texture":  "#herb"
-                                                 },
-                                       "west":  {
-                                                    "texture":  "#herb"
-                                                }
-                                   }
-                     }
-                 ]
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "plate": "chaoshan_delight:block/dish_bowl_celadon",
+    "herb": "chaoshan_delight:block/claypot_scallion",
+    "rim": "chaoshan_delight:block/dish_bowl_rim_blue",
+    "tofu": "chaoshan_delight:block/dish_fried_tofu",
+    "particle": "chaoshan_delight:block/dish_bowl_celadon"
+  },
+  "elements": [
+    {
+      "from": [
+        2.4,
+        0,
+        3.6
+      ],
+      "to": [
+        13.6,
+        0.85,
+        12.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.6,
+        0.45,
+        4.4
+      ],
+      "to": [
+        14.4,
+        1.3,
+        11.6
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.6,
+        1.15,
+        4.4
+      ],
+      "to": [
+        14.4,
+        1.85,
+        5.35
+      ],
+      "faces": {
+        "down": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.6,
+        1.15,
+        10.65
+      ],
+      "to": [
+        14.4,
+        1.85,
+        11.6
+      ],
+      "faces": {
+        "down": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.6,
+        1.15,
+        5.35
+      ],
+      "to": [
+        2.6,
+        1.85,
+        10.65
+      ],
+      "faces": {
+        "down": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        13.4,
+        1.15,
+        5.35
+      ],
+      "to": [
+        14.4,
+        1.85,
+        10.65
+      ],
+      "faces": {
+        "down": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#rim",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.6,
+        1.25,
+        5.35
+      ],
+      "to": [
+        13.4,
+        1.5,
+        10.65
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        1.48,
+        6.2
+      ],
+      "to": [
+        6.2,
+        2.75,
+        8.9
+      ],
+      "rotation": {
+        "origin": [
+          5,
+          2,
+          7.5
+        ],
+        "axis": "y",
+        "angle": 22.5
+      },
+      "faces": {
+        "down": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.6,
+        1.48,
+        5.9
+      ],
+      "to": [
+        9.3,
+        2.82,
+        8.6
+      ],
+      "faces": {
+        "down": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        1.48,
+        8.2
+      ],
+      "to": [
+        7.7,
+        2.68,
+        10.6
+      ],
+      "faces": {
+        "down": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        8.2,
+        1.48,
+        8
+      ],
+      "to": [
+        10.8,
+        2.78,
+        10.4
+      ],
+      "rotation": {
+        "origin": [
+          5,
+          2,
+          7.5
+        ],
+        "axis": "y",
+        "angle": 22.5
+      },
+      "faces": {
+        "down": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#tofu",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4.1,
+        2.72,
+        6.8
+      ],
+      "to": [
+        5.7,
+        3.25,
+        8.2
+      ],
+      "rotation": {
+        "origin": [
+          5,
+          2.9,
+          7.5
+        ],
+        "axis": "y",
+        "angle": -22.5
+      },
+      "faces": {
+        "down": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.2,
+        2.8,
+        6.5
+      ],
+      "to": [
+        8.8,
+        3.35,
+        7.9
+      ],
+      "faces": {
+        "down": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.8,
+        2.65,
+        8.8
+      ],
+      "to": [
+        7.4,
+        3.2,
+        10
+      ],
+      "rotation": {
+        "origin": [
+          5,
+          2.9,
+          7.5
+        ],
+        "axis": "y",
+        "angle": -22.5
+      },
+      "faces": {
+        "down": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        8.9,
+        2.75,
+        8.6
+      ],
+      "to": [
+        10.3,
+        3.3,
+        9.8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.2,
+        1.48,
+        6.8
+      ],
+      "to": [
+        13.1,
+        2.15,
+        8.8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#plate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        2.1,
+        7.1
+      ],
+      "to": [
+        12.8,
+        2.25,
+        8.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#herb",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
 }
