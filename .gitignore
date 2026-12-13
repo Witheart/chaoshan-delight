@@ -28,3 +28,12 @@ logs/
 
 # Files from Forge MDK
 forge*changelog.txt
+
+# Local media, secrets & OS artifacts
+promo/*.mp4
+promo/raw_assets/
+.env
+.env.*
+*.local
+.DS_Store
+Thumbs.db
